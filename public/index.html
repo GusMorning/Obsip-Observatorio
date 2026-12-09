@@ -8,9 +8,11 @@
   <title>Obsip · Supervisión rural</title>
   <link rel="stylesheet" href="assets/observatorio.css">
   <link rel="stylesheet" href="assets/rural.css">
+  <link rel="stylesheet" href="assets/atlas.css">
   <script type="module" src="assets/rural.mjs"></script>
+  <script type="module" src="assets/atlas.mjs"></script>
 </head>
-<body>
+<body class="rural-atlas">
 <a class="skip" href="#principal">Ir al contenido</a>
 <header class="top">
   <div class="top-inner">
@@ -23,21 +25,46 @@
 </header>
 
 <main id="principal" class="wrap">
-  <section class="hero rural-hero">
-    <div>
-      <p class="eyebrow">PROYECTO INTEGRADOR · SERVICIOS E INNOVACIÓN EN TELECOMUNICACIONES</p>
-      <h1>Supervisión remota de <span>nodos rurales</span></h1>
-      <p>Consulta la brecha de acceso, la cobertura declarada y el despliegue de infraestructura en el Perú. Explora cómo se supervisaría un nodo FWA en la demostración.</p>
-      <nav class="hero-links" aria-label="Accesos del proyecto">
-        <a href="#peru">Explorar datos públicos</a>
-        <a href="?modo=demo#operacion">Ver simulación FWA</a>
-      </nav>
+  <section class="atlas-intro" aria-labelledby="atlas-title">
+    <div><p class="eyebrow">OBSIP / VIGILANCIA TERRITORIAL</p><h1 id="atlas-title">Atlas de<br><span>conectividad rural</span></h1></div>
+    <div class="atlas-blurb">
+      <p>Explora la cobertura móvil y los proyectos de banda ancha para contextualizar el piloto de supervisión remota de nodos rurales.</p>
+      <a href="?modo=demo#operacion">Demostración FWA ↗</a>
     </div>
-    <div class="signal-rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section id="mapa" class="atlas-section" aria-labelledby="map-title">
+    <header class="atlas-section-title"><h2 id="map-title">Perú por departamento</h2><a href="#fuentes-atlas">Fuentes y método ↓</a></header>
+    <div class="atlas-grid">
+      <article class="atlas-map-card">
+        <div class="atlas-control-row">
+          <label>Departamento<select id="atlas-region"><option value="all">Todo el Perú</option></select></label>
+          <label>Capa<select id="atlas-layer"><option value="coverage">Cobertura móvil</option><option value="projects">Localidades de proyectos</option></select></label>
+          <label>Tecnología<select id="atlas-tech"></select></label>
+          <label>Tipo de cobertura<select id="atlas-coverage"><option value="total">Total · CG + CAR</option><option value="guaranteed">Garantizada · CG</option></select></label>
+        </div>
+        <div class="atlas-map-panel">
+          <div class="atlas-map-coordinate" aria-hidden="true">PER / ADM1</div>
+          <div id="atlas-map" aria-label="Mapa interactivo de departamentos del Perú"></div>
+          <div role="group" class="atlas-zoom" aria-label="Zoom del mapa"><button id="zoom-in" type="button" aria-label="Ampliar mapa">+</button><button id="zoom-out" type="button" aria-label="Alejar mapa">−</button><button id="zoom-reset" type="button" aria-label="Restablecer encuadre">⟲</button></div>
+          <p id="atlas-hover" class="atlas-map-readout"></p>
+        </div>
+        <div class="atlas-key" id="atlas-legend"></div>
+      </article>
+      <aside class="atlas-region" aria-labelledby="atlas-region-title">
+        <div class="atlas-region-header"><p class="eyebrow" id="atlas-region-code">PERÚ</p><h3 id="atlas-region-title">Todo el Perú</h3></div>
+        <div id="atlas-detail" aria-live="polite"><p class="status">Cargando indicadores regionales…</p></div>
+      </aside>
+    </div>
+    <section class="atlas-ranking" aria-labelledby="rank-title">
+      <div class="atlas-section-title"><h3 id="rank-title">Comparación regional</h3><label>Orden<select id="atlas-order"><option value="high">Mayor a menor</option><option value="name">Alfabético</option></select></label></div>
+      <div id="atlas-rank"></div>
+    </section>
+    <details id="fuentes-atlas" class="atlas-sources"><summary>Fuentes, corte y método de cálculo</summary><div id="atlas-sources-list"></div></details>
   </section>
 
   <section id="peru" class="section" aria-labelledby="peru-title">
-    <div class="heading"><div><p class="eyebrow">PERÚ · CONTEXTO NACIONAL</p><h2 id="peru-title">Conectividad rural</h2></div></div>
+    <div class="heading"><div><p class="eyebrow">PERÚ · CONTEXTO NACIONAL</p><h2 id="peru-title">Brecha de acceso en hogares</h2></div></div>
     <div class="metrics public-summary" aria-label="Indicadores de conectividad">
       <article class="metric"><i class="state-dot stable"></i><span>Área rural</span><strong id="public-rural">—</strong><small>Hogares con servicio · INEI</small></article>
       <article class="metric"><i class="state-dot total"></i><span>Nacional</span><strong id="public-national">—</strong><small>Hogares con servicio · INEI</small></article>
@@ -138,6 +165,16 @@
   <section class="section panel validation" aria-labelledby="validation-title">
     <h2 id="validation-title">Qué se valida con el piloto</h2>
     <p>Si reunir las tres señales ayuda al operador a decidir antes y con mejor sustento qué revisar de forma remota o qué visita priorizar.</p>
+    <figure class="pilot-flow">
+      <figcaption>Flujo propuesto para diagnosticar un nodo</figcaption>
+      <div class="pilot-flow-nodes">
+        <ul><li>Alimentación y batería</li><li>Temperatura de gabinete</li><li>Latencia y pérdida</li></ul>
+        <span aria-hidden="true">→</span>
+        <div><strong>Correlación temporal</strong><small>Señales alineadas por nodo y hora de reporte.</small></div>
+        <span aria-hidden="true">→</span>
+        <div><strong>Decisión operativa</strong><small>Revisar energía, ambiente, enlace o telemetría.</small></div>
+      </div>
+    </figure>
     <div class="checks">
       <div><strong>Tiempo de decisión</strong><p>Desde la primera alerta hasta la acción inicial del operador.</p></div>
       <div><strong>Prioridad de revisión</strong><p>Coincidencia con el criterio del operador en casos documentados.</p></div>

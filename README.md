@@ -25,6 +25,18 @@ Abre [localhost:8000](http://localhost:8000). El observatorio es estático y usa
 | `public/data/market-baseline.json` | Rendimientos calculados para hitos seleccionados, con fechas de ventana y referencia |
 | `scripts/` | Actualización de artículos, noticias y metadatos de patentes |
 
+## Atlas departamental
+
+La portada ofrece un mapa interactivo con selectores de departamento, capa, tecnología y alcance de cobertura. Las cifras se construyen a partir de registros clasificados como rurales del CSV de OSIPTEL. Una localidad cuenta cuando al menos un operador declara un porcentaje mayor a cero para la tecnología y el tipo de cobertura elegidos. Las estadísticas se calculan sobre centros poblados del archivo, sin ponderar por población ni asignar cobertura a todo el territorio de la localidad.
+
+La capa de proyectos toma la hoja `2026-I` del inventario de MTC / PRONATEL. Los proyectos que abarcan más de un departamento aparecen en sus fichas y se cuentan una sola vez en el total nacional. La capa de color departamental usa los proyectos de alcance exclusivo; las fichas muestran la etapa y las notas de interrupción que publicó el MTC. Los límites simplificados provienen de geoBoundaries.
+
+Para regenerar los JSON, descarga el CSV de [OSIPTEL](https://www.datosabiertos.gob.pe/dataset/porcentaje-de-cobertura-m%C3%B3vil-por-centro-poblado-empresa-operadora-y-tecnolog%C3%ADa), el XLSX de [MTC / PRONATEL](https://www.gob.pe/institucion/mtc/informes-publicaciones/345167-estadistica-proyectos-e-intervenciones-en-telecomunicaciones-pronatel) y el enlace `simplifiedGeometryGeoJSON` del [ADM1 de geoBoundaries](https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/). Con OpenPyXL instalado, ejecuta:
+
+```bash
+python3 scripts/build-rural-atlas.py cobertura.csv proyectos.xlsx limites.geojson
+```
+
 ## Supervisión rural
 
 La portada abre con datos oficiales del Perú. Incluye las series de INEI y ERESTEL, la consulta de cobertura de OSIPTEL y el alcance de cuatro proyectos regionales del MTC. Los indicadores se presentan con su fecha y unidad.

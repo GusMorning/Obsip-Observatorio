@@ -66,7 +66,7 @@ function renderHistory(node) {
     plot(root, {
       label: reading.label + ' en ' + reading.unit,
       values, timeKey: 'timestamp', range: [Math.max(reading.range[0], minimum - pad), Math.min(reading.range[1], maximum + pad)],
-      series: [{ key: 'value', color: '#007962' }]
+      series: [{ key: 'value', color: '#8fecae' }]
     });
   } else root.replaceChildren();
   $('telemetry-table').replaceChildren(table(['Hora', reading.label + ' (' + reading.unit + ')'],
@@ -218,7 +218,7 @@ async function national() {
     plot($('national-chart'), {
       label: 'Hogares con servicio de internet: Perú y área rural, porcentajes por año.',
       values: data.series.map(row => ({ ...row, label: String(row.year), date: String(row.year) })),
-      range: [0, 100], series: [{ key: 'rural', color: '#007962' }, { key: 'national', color: '#27678a' }]
+      range: [0, 100], series: [{ key: 'rural', color: '#8fecae' }, { key: 'national', color: '#75c2f1' }]
     });
     $('national-table').replaceChildren(table(['Año', 'Área rural', 'Nacional'],
       data.series.map(row => [row.year, formatNumber(row.rural) + ' %', formatNumber(row.national) + ' %'])));

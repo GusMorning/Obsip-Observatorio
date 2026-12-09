@@ -1,0 +1,936 @@
+{
+  "technologies": [
+    "2G",
+    "3G",
+    "4G",
+    "5G"
+  ],
+  "sources": {
+    "coverage": "https://www.datosabiertos.gob.pe/dataset/porcentaje-de-cobertura-m%C3%B3vil-por-centro-poblado-empresa-operadora-y-tecnolog%C3%ADa",
+    "projects": "https://www.gob.pe/institucion/mtc/informes-publicaciones/345167-estadistica-proyectos-e-intervenciones-en-telecomunicaciones-pronatel",
+    "map": "https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/"
+  },
+  "coverageConsulted": "2026-12-08",
+  "projectPeriod": "Junio de 2026",
+  "publishedProjects": {
+    "sites": 9940,
+    "institutions": 15909
+  },
+  "projects": [
+    {
+      "name": "Amazonas - Ampliación",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "amazonas"
+      ],
+      "sites": 303,
+      "institutions": 559,
+      "schools": 293,
+      "medical": 225,
+      "police": 41,
+      "note": "Incluye el proyecto regional Amazonas y su ampliación."
+    },
+    {
+      "name": "Banda ancha regional · Apurímac",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "apurimac"
+      ],
+      "sites": 285,
+      "institutions": 668,
+      "schools": 409,
+      "medical": 225,
+      "police": 34,
+      "note": "Contrato de ampliación de velocidad."
+    },
+    {
+      "name": "Banda ancha regional · Arequipa",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "arequipa"
+      ],
+      "sites": 252,
+      "institutions": 442,
+      "schools": 268,
+      "medical": 121,
+      "police": 53,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Ayacucho",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "ayacucho"
+      ],
+      "sites": 350,
+      "institutions": 731,
+      "schools": 478,
+      "medical": 232,
+      "police": 21,
+      "note": "Contrato de ampliación de velocidad."
+    },
+    {
+      "name": "Banda ancha regional · Cusco",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "cusco"
+      ],
+      "sites": 371,
+      "institutions": 615,
+      "schools": 424,
+      "medical": 147,
+      "police": 44,
+      "note": "Contrato de ampliación de velocidad."
+    },
+    {
+      "name": "Banda ancha regional · Huancavelica",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "huancavelica"
+      ],
+      "sites": 354,
+      "institutions": 710,
+      "schools": 443,
+      "medical": 244,
+      "police": 23,
+      "note": "Contrato de ampliación de velocidad."
+    },
+    {
+      "name": "Banda ancha regional · Ica",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "ica"
+      ],
+      "sites": 81,
+      "institutions": 116,
+      "schools": 50,
+      "medical": 58,
+      "police": 8,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Junín",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "junin"
+      ],
+      "sites": 353,
+      "institutions": 558,
+      "schools": 325,
+      "medical": 221,
+      "police": 12,
+      "note": "Operación interrumpida por medida cautelar según la nota del MTC."
+    },
+    {
+      "name": "Banda ancha regional · La Libertad",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "la libertad"
+      ],
+      "sites": 730,
+      "institutions": 959,
+      "schools": 744,
+      "medical": 185,
+      "police": 30,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Lambayeque",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "lambayeque"
+      ],
+      "sites": 360,
+      "institutions": 505,
+      "schools": 379,
+      "medical": 108,
+      "police": 18,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Lima",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "lima"
+      ],
+      "sites": 291,
+      "institutions": 477,
+      "schools": 256,
+      "medical": 201,
+      "police": 20,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Moquegua",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "moquegua"
+      ],
+      "sites": 66,
+      "institutions": 107,
+      "schools": 69,
+      "medical": 29,
+      "police": 9,
+      "note": "Operación interrumpida por medida cautelar según la nota del MTC."
+    },
+    {
+      "name": "Banda ancha regional · San Martín",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "san martin"
+      ],
+      "sites": 220,
+      "institutions": 371,
+      "schools": 215,
+      "medical": 139,
+      "police": 17,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Tacna",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "tacna"
+      ],
+      "sites": 52,
+      "institutions": 103,
+      "schools": 68,
+      "medical": 24,
+      "police": 11,
+      "note": "Operación interrumpida por medida cautelar según la nota del MTC."
+    },
+    {
+      "name": "Banda ancha regional · Áncash",
+      "status": "En Operación y Mantenimiento",
+      "regions": [
+        "ancash"
+      ],
+      "sites": 481,
+      "institutions": 817,
+      "schools": 520,
+      "medical": 269,
+      "police": 28,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Huánuco",
+      "status": "En Ejecución",
+      "regions": [
+        "huanuco"
+      ],
+      "sites": 348,
+      "institutions": 516,
+      "schools": 343,
+      "medical": 159,
+      "police": 14,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Pasco",
+      "status": "En Ejecución",
+      "regions": [
+        "pasco"
+      ],
+      "sites": 264,
+      "institutions": 545,
+      "schools": 376,
+      "medical": 155,
+      "police": 14,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Puno",
+      "status": "En Ejecución",
+      "regions": [
+        "puno"
+      ],
+      "sites": 472,
+      "institutions": 962,
+      "schools": 639,
+      "medical": 285,
+      "police": 38,
+      "note": "Ejecución interrumpida por medida cautelar según la nota del MTC."
+    },
+    {
+      "name": "Banda ancha regional · Cajamarca",
+      "status": "En recepción de bienes, preliquidación financiera y actualización de perfil",
+      "regions": [
+        "cajamarca"
+      ],
+      "sites": 1181,
+      "institutions": 2106,
+      "schools": 1472,
+      "medical": 558,
+      "police": 76,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Piura",
+      "status": "En recepción de bienes, preliquidación financiera y actualización de perfil",
+      "regions": [
+        "piura"
+      ],
+      "sites": 528,
+      "institutions": 785,
+      "schools": 539,
+      "medical": 219,
+      "police": 27,
+      "note": ""
+    },
+    {
+      "name": "Banda ancha regional · Tumbes",
+      "status": "En recepción de bienes, preliquidación financiera y actualización de perfil",
+      "regions": [
+        "tumbes"
+      ],
+      "sites": 54,
+      "institutions": 81,
+      "schools": 52,
+      "medical": 24,
+      "police": 5,
+      "note": ""
+    },
+    {
+      "name": "Loreto - Creación del servicio de acceso a internet fijo en las provincias de Alto Amazonas y Datem del Marañon",
+      "status": "Viable",
+      "regions": [
+        "loreto"
+      ],
+      "sites": 379,
+      "institutions": 558,
+      "schools": 447,
+      "medical": 111,
+      "police": "-",
+      "note": ""
+    },
+    {
+      "name": "Creación del servicio de Acceso a Internet Fijo de última milla en las regiones Apurímac, Ayacucho y Junín",
+      "status": "Viable",
+      "regions": [
+        "apurimac",
+        "ayacucho",
+        "junin"
+      ],
+      "sites": 908,
+      "institutions": 1092,
+      "schools": 977,
+      "medical": 115,
+      "police": "-",
+      "note": ""
+    },
+    {
+      "name": "Creación del servicio de Acceso a Internet Fijo de última milla en las regiones Huancavelica, Húanuco y Pasco",
+      "status": "Viable",
+      "regions": [
+        "huancavelica",
+        "huanuco",
+        "pasco"
+      ],
+      "sites": 861,
+      "institutions": 990,
+      "schools": 902,
+      "medical": 88,
+      "police": "-",
+      "note": ""
+    },
+    {
+      "name": "Madre de Dios - Creacion del servicio de acceso a internet fijo en red de internet fijo en centros poblados",
+      "status": "Viable",
+      "regions": [
+        "madre de dios"
+      ],
+      "sites": 82,
+      "institutions": 144,
+      "schools": 85,
+      "medical": 59,
+      "police": "-",
+      "note": ""
+    },
+    {
+      "name": "Loreto - Creacion de una red de comunicaciones para la conectividad integral y desarrollo social del distrito de Manseriche",
+      "status": "Viable",
+      "regions": [
+        "loreto"
+      ],
+      "sites": 43,
+      "institutions": 66,
+      "schools": 52,
+      "medical": 14,
+      "police": "-",
+      "note": ""
+    },
+    {
+      "name": "Loreto - Creación de una red de comunicaciones para la conectividad integral y desarrollo social de las localidades de las cuencas de los ríos Napo-Putumayo, Huallaga, Marañón y Amazonas en el tramo Yurimaguas - Iquitos",
+      "status": "Viable",
+      "regions": [
+        "loreto"
+      ],
+      "sites": 271,
+      "institutions": 326,
+      "schools": 278,
+      "medical": 37,
+      "police": 11,
+      "note": ""
+    }
+  ],
+  "regions": [
+    {
+      "name": "Amazonas",
+      "id": "amazonas",
+      "ruralSites": 3394,
+      "coverage": {
+        "2G": [
+          852,
+          2689
+        ],
+        "3G": [
+          639,
+          2043
+        ],
+        "4G": [
+          418,
+          2643
+        ],
+        "5G": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Áncash",
+      "id": "ancash",
+      "ruralSites": 8047,
+      "coverage": {
+        "2G": [
+          2261,
+          6353
+        ],
+        "3G": [
+          1994,
+          5747
+        ],
+        "4G": [
+          1416,
+          6481
+        ],
+        "5G": [
+          8,
+          75
+        ]
+      }
+    },
+    {
+      "name": "Apurímac",
+      "id": "apurimac",
+      "ruralSites": 4425,
+      "coverage": {
+        "2G": [
+          1207,
+          3265
+        ],
+        "3G": [
+          848,
+          2779
+        ],
+        "4G": [
+          440,
+          3311
+        ],
+        "5G": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "name": "Arequipa",
+      "id": "arequipa",
+      "ruralSites": 5810,
+      "coverage": {
+        "2G": [
+          681,
+          2743
+        ],
+        "3G": [
+          463,
+          2084
+        ],
+        "4G": [
+          405,
+          2530
+        ],
+        "5G": [
+          6,
+          169
+        ]
+      }
+    },
+    {
+      "name": "Ayacucho",
+      "id": "ayacucho",
+      "ruralSites": 8144,
+      "coverage": {
+        "2G": [
+          1476,
+          5174
+        ],
+        "3G": [
+          1103,
+          4173
+        ],
+        "4G": [
+          571,
+          5467
+        ],
+        "5G": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Cajamarca",
+      "id": "cajamarca",
+      "ruralSites": 6685,
+      "coverage": {
+        "2G": [
+          1587,
+          6137
+        ],
+        "3G": [
+          2245,
+          5573
+        ],
+        "4G": [
+          1613,
+          6207
+        ],
+        "5G": [
+          10,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Callao",
+      "id": "callao",
+      "ruralSites": 0,
+      "coverage": {}
+    },
+    {
+      "name": "Cusco",
+      "id": "cusco",
+      "ruralSites": 10274,
+      "coverage": {
+        "2G": [
+          1701,
+          6584
+        ],
+        "3G": [
+          1623,
+          5643
+        ],
+        "4G": [
+          958,
+          7192
+        ],
+        "5G": [
+          5,
+          126
+        ]
+      }
+    },
+    {
+      "name": "Huancavelica",
+      "id": "huancavelica",
+      "ruralSites": 7235,
+      "coverage": {
+        "2G": [
+          1990,
+          5415
+        ],
+        "3G": [
+          1137,
+          4235
+        ],
+        "4G": [
+          750,
+          5310
+        ],
+        "5G": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Huánuco",
+      "id": "huanuco",
+      "ruralSites": 6936,
+      "coverage": {
+        "2G": [
+          1673,
+          5070
+        ],
+        "3G": [
+          1420,
+          3999
+        ],
+        "4G": [
+          981,
+          4927
+        ],
+        "5G": [
+          4,
+          9
+        ]
+      }
+    },
+    {
+      "name": "Ica",
+      "id": "ica",
+      "ruralSites": 1496,
+      "coverage": {
+        "2G": [
+          256,
+          1136
+        ],
+        "3G": [
+          403,
+          1149
+        ],
+        "4G": [
+          474,
+          1238
+        ],
+        "5G": [
+          10,
+          264
+        ]
+      }
+    },
+    {
+      "name": "Junín",
+      "id": "junin",
+      "ruralSites": 4805,
+      "coverage": {
+        "2G": [
+          785,
+          2957
+        ],
+        "3G": [
+          855,
+          2457
+        ],
+        "4G": [
+          739,
+          3240
+        ],
+        "5G": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "La Libertad",
+      "id": "la libertad",
+      "ruralSites": 3775,
+      "coverage": {
+        "2G": [
+          1153,
+          3398
+        ],
+        "3G": [
+          964,
+          2935
+        ],
+        "4G": [
+          695,
+          3422
+        ],
+        "5G": [
+          24,
+          155
+        ]
+      }
+    },
+    {
+      "name": "Lambayeque",
+      "id": "lambayeque",
+      "ruralSites": 1543,
+      "coverage": {
+        "2G": [
+          235,
+          1347
+        ],
+        "3G": [
+          648,
+          1351
+        ],
+        "4G": [
+          585,
+          1440
+        ],
+        "5G": [
+          2,
+          253
+        ]
+      }
+    },
+    {
+      "name": "Lima",
+      "id": "lima",
+      "ruralSites": 5690,
+      "coverage": {
+        "2G": [
+          1187,
+          4094
+        ],
+        "3G": [
+          787,
+          3534
+        ],
+        "4G": [
+          788,
+          3818
+        ],
+        "5G": [
+          28,
+          298
+        ]
+      }
+    },
+    {
+      "name": "Loreto",
+      "id": "loreto",
+      "ruralSites": 2600,
+      "coverage": {
+        "2G": [
+          150,
+          845
+        ],
+        "3G": [
+          154,
+          446
+        ],
+        "4G": [
+          142,
+          775
+        ],
+        "5G": [
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "name": "Madre de Dios",
+      "id": "madre de dios",
+      "ruralSites": 335,
+      "coverage": {
+        "2G": [
+          30,
+          197
+        ],
+        "3G": [
+          28,
+          131
+        ],
+        "4G": [
+          18,
+          214
+        ],
+        "5G": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Moquegua",
+      "id": "moquegua",
+      "ruralSites": 1497,
+      "coverage": {
+        "2G": [
+          209,
+          611
+        ],
+        "3G": [
+          134,
+          602
+        ],
+        "4G": [
+          134,
+          687
+        ],
+        "5G": [
+          0,
+          15
+        ]
+      }
+    },
+    {
+      "name": "Pasco",
+      "id": "pasco",
+      "ruralSites": 3098,
+      "coverage": {
+        "2G": [
+          473,
+          2015
+        ],
+        "3G": [
+          309,
+          1481
+        ],
+        "4G": [
+          267,
+          2054
+        ],
+        "5G": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Piura",
+      "id": "piura",
+      "ruralSites": 2814,
+      "coverage": {
+        "2G": [
+          524,
+          2257
+        ],
+        "3G": [
+          923,
+          2139
+        ],
+        "4G": [
+          710,
+          2483
+        ],
+        "5G": [
+          1,
+          65
+        ]
+      }
+    },
+    {
+      "name": "Puno",
+      "id": "puno",
+      "ruralSites": 10380,
+      "coverage": {
+        "2G": [
+          904,
+          6339
+        ],
+        "3G": [
+          1135,
+          5085
+        ],
+        "4G": [
+          693,
+          5956
+        ],
+        "5G": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "name": "San Martín",
+      "id": "san martin",
+      "ruralSites": 3103,
+      "coverage": {
+        "2G": [
+          534,
+          2231
+        ],
+        "3G": [
+          658,
+          1853
+        ],
+        "4G": [
+          611,
+          2708
+        ],
+        "5G": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Tacna",
+      "id": "tacna",
+      "ruralSites": 974,
+      "coverage": {
+        "2G": [
+          118,
+          501
+        ],
+        "3G": [
+          166,
+          428
+        ],
+        "4G": [
+          143,
+          510
+        ],
+        "5G": [
+          0,
+          100
+        ]
+      }
+    },
+    {
+      "name": "Tumbes",
+      "id": "tumbes",
+      "ruralSites": 164,
+      "coverage": {
+        "2G": [
+          21,
+          115
+        ],
+        "3G": [
+          34,
+          118
+        ],
+        "4G": [
+          50,
+          127
+        ],
+        "5G": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Ucayali",
+      "id": "ucayali",
+      "ruralSites": 1137,
+      "coverage": {
+        "2G": [
+          42,
+          368
+        ],
+        "3G": [
+          98,
+          285
+        ],
+        "4G": [
+          77,
+          556
+        ],
+        "5G": [
+          0,
+          5
+        ]
+      }
+    }
+  ]
+}
