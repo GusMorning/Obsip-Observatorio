@@ -2,7 +2,7 @@ const svgNS = 'http://www.w3.org/2000/svg';
 const number = new Intl.NumberFormat('es-PE', { maximumFractionDigits: 2 });
 export const formatNumber = value => number.format(value);
 
-export function plot(root, { label, values, series, integer = false, markedIndex = -1 }) {
+export function plot(root, { label, values, series, integer = false, markedIndex = -1, range, timeKey }) {
   root.replaceChildren();
   const width = 680;
   const height = 214;
@@ -11,9 +11,12 @@ export function plot(root, { label, values, series, integer = false, markedIndex
   const vertical = height - margin.top - margin.bottom;
   const yValues = series.flatMap(({ key }) => values.map(row => row[key])).filter(Number.isFinite);
   if (!yValues.length) return;
-  const minimum = integer ? 0 : Math.floor(Math.min(...yValues, 100) - 1);
-  const maximum = integer ? Math.max(4, Math.ceil(Math.max(...yValues) / 4) * 4) : Math.ceil(Math.max(...yValues, 100) + 1);
-  const x = index => margin.left + horizontal * index / Math.max(1, values.length - 1);
+  const minimum = range?.[0] ?? (integer ? 0 : Math.floor(Math.min(...yValues, 100) - 1));
+  const maximum = range?.[1] ?? (integer ? Math.max(4, Math.ceil(Math.max(...yValues) / 4) * 4) : Math.ceil(Math.max(...yValues, 100) + 1));
+  const positions = timeKey ? values.map(row => Date.parse(row[timeKey])) : values.map((_, index) => index);
+  const first = positions[0];
+  const span = positions.at(-1) - first;
+  const x = index => margin.left + (span ? horizontal * (positions[index] - first) / span : horizontal / 2);
   const y = value => margin.top + vertical * (maximum - value) / (maximum - minimum);
   const svg = document.createElementNS(svgNS, 'svg');
   function element(tag, attributes, text = '') {
@@ -43,7 +46,14 @@ export function plot(root, { label, values, series, integer = false, markedIndex
   for (const { key, color } of series) {
     const points = values.flatMap((row, index) => Number.isFinite(row[key]) ? [[x(index), y(row[key]), row]] : []);
     if (!points.length) continue;
-    element('polyline', { points: points.map(([px, py]) => `${px},${py}`).join(' '), fill: 'none', stroke: color, 'stroke-width': 2.4, 'stroke-linejoin': 'round' });
+    const segments = [[]];
+    values.forEach((row, index) => {
+      if (Number.isFinite(row[key])) segments.at(-1).push(`${x(index)},${y(row[key])}`);
+      else if (segments.at(-1).length) segments.push([]);
+    });
+    for (const segment of segments.filter(segment => segment.length > 1)) {
+      element('polyline', { points: segment.join(' '), fill: 'none', stroke: color, 'stroke-width': 2.4, 'stroke-linejoin': 'round' });
+    }
     for (const [px, py, row] of points) {
       const point = element('circle', { cx: px, cy: py, r: values.length > 50 ? 1.4 : 2.6, fill: color });
       const title = document.createElementNS(svgNS, 'title');

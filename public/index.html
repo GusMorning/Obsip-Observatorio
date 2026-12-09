@@ -3,120 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Observatorio de vigilancia tecnológica en telecomunicaciones. Evidencia 6G, hoja de ruta IMT-2030 y mercado.">
-  <title>Obsip · Observatorio 6G</title>
+  <meta name="description" content="Supervisión remota de nodos FWA en zonas rurales del Perú. Energía, ambiente, conectividad y evidencia para priorizar incidencias.">
+  <meta name="obsip-telemetry" content="data/nodos.json">
+  <title>Obsip · Supervisión rural</title>
   <link rel="stylesheet" href="assets/observatorio.css">
-  <script type="module" src="assets/observatorio.mjs"></script>
+  <link rel="stylesheet" href="assets/rural.css">
+  <script type="module" src="assets/rural.mjs"></script>
 </head>
 <body>
 <a class="skip" href="#principal">Ir al contenido</a>
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="#principal"><span class="brand-mark" aria-hidden="true">◈</span><span>Obsip <small>OBSERVATORIO</small></span></a>
-    <nav aria-label="Secciones">
-      <a href="#tendencias">Tendencias</a><a href="#evidencia">Evidencia</a><a href="#hoja-ruta">Hoja de ruta</a><a href="#mercado">Mercado</a>
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">◈</span><span>Obsip <small>OBSERVATORIO</small></span></a>
+    <nav class="workspace-tabs" aria-label="Paneles de Obsip">
+      <a href="./" aria-current="page">Supervisión rural</a><a href="observatorio.html">Observatorio mundial 6G</a>
     </nav>
     <a class="archive" href="semana-12.html">Archivo S12</a>
   </div>
 </header>
 
-<main class="wrap" id="principal">
-  <section class="hero" aria-labelledby="title">
+<main id="principal" class="wrap">
+  <section class="hero rural-hero">
     <div>
-      <p class="eyebrow">VIGILANCIA TECNOLÓGICA / TELECOMUNICACIONES</p>
-      <h1 id="title">El pulso del <span>6G</span></h1>
-      <p>De la investigación al estándar. Cruza publicaciones, patentes, ensayos y mercado para seguir la evolución hacia IMT-2030.</p>
+      <p class="eyebrow">PROYECTO INTEGRADOR · SERVICIOS E INNOVACIÓN EN TELECOMUNICACIONES</p>
+      <h1>Supervisión remota de <span>nodos rurales</span></h1>
+      <p>Reúne energía, temperatura y enlace para decidir qué revisar primero en un nodo de acceso fijo inalámbrico (FWA).</p>
+      <nav class="hero-links" aria-label="Accesos del proyecto">
+        <a href="#operacion">Supervisión de nodos</a>
+        <a href="#peru">Conectividad en el Perú ↓</a>
+      </nav>
     </div>
-    <div class="hero-actions">
-      <button id="refresh" type="button" class="primary">↻ Actualizar fuentes</button>
-      <a href="#metodo">Ver metodología</a>
+    <div class="signal-rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section class="section" id="operacion" aria-labelledby="operation-title">
+    <div class="heading">
+      <div><p class="eyebrow">OPERACIÓN FWA</p><h2 id="operation-title">Estado de los nodos</h2></div>
+      <span id="mode-badge" class="mode-badge">Esperando datos</span>
+    </div>
+    <div class="panel controls">
+      <label>Origen de datos<select id="mode">
+        <option value="field">Telemetría del proyecto</option>
+        <option value="demo">Simulación para sustentación</option>
+      </select></label>
+      <label id="region-label">Departamento<select id="region"><option value="all">Todos</option></select></label>
+      <label id="upload-label" class="upload-control">Importar captura JSON<input id="upload" type="file" accept=".json,application/json"></label>
+      <button id="refresh-fleet" type="button" class="secondary">Consultar ahora</button>
+    </div>
+    <p id="fleet-status" class="status" role="status">Consultando la fuente del proyecto…</p>
+    <div id="fleet-empty" class="panel empty-fleet" hidden>
+      <h3>Sin nodos conectados al panel</h3>
+      <p>Cuando el sistema de telemetría publique mediciones, aquí aparecerán su estado y las alertas. Puedes importar una captura del equipo o recorrer el diagnóstico con datos simulados.</p>
+      <button type="button" id="open-demo" class="secondary">Ver simulación</button>
+    </div>
+    <div class="metrics rural-metrics" id="fleet-metrics" hidden>
+      <div class="metric"><i class="state-dot total"></i><span>Nodos registrados</span><strong id="count-total">—</strong><small>Inventario de la selección</small></div>
+      <div class="metric"><i class="state-dot stable"></i><span>Sin alertas</span><strong id="count-stable">—</strong><small>Lectura reciente y completa</small></div>
+      <div class="metric"><i class="state-dot attention"></i><span>Con hallazgos</span><strong id="count-attention">—</strong><small>Alertas o datos incompletos</small></div>
+      <div class="metric"><i class="state-dot silent"></i><span>Sin reporte reciente</span><strong id="count-silent">—</strong><small>Silencio de telemetría</small></div>
+    </div>
+    <div class="operations" id="fleet-details" hidden>
+      <article class="panel inventory">
+        <div class="card-head"><div><h3>Inventario FWA</h3><p>Selecciona un nodo para revisar la evidencia.</p></div></div>
+        <div id="inventory"></div>
+      </article>
+      <article class="panel node-detail">
+        <div class="card-head"><div><h3 id="node-name">Detalle del nodo</h3><p id="node-location"></p></div><span id="node-status" class="mode-badge"></span></div>
+        <div class="telemetry-grid" id="node-readings"></div>
+        <div class="event" id="diagnostic"></div>
+        <div class="history-head"><h3>Historial de mediciones</h3>
+          <label>Variable<select id="variable">
+            <option value="lossPct">Pérdida de paquetes · %</option>
+            <option value="latencyMs">Latencia al destino · ms</option>
+            <option value="batteryPct">Batería · %</option>
+            <option value="temperatureC">Temperatura · °C</option>
+          </select></label>
+        </div>
+        <div id="telemetry-chart" class="chart"></div>
+        <p id="history-note" class="muted"></p>
+        <details class="data-details"><summary>Ver mediciones por hora</summary><div id="telemetry-table" class="table-scroll"></div></details>
+      </article>
     </div>
   </section>
-  <p id="feed-status" class="status" role="status">Cargando el catálogo de evidencia…</p>
-  <section class="filters panel" aria-label="Filtros del observatorio">
-    <label>Tecnología<select id="topic"><option value="all">Todas las tecnologías</option></select></label>
-    <label>Periodo<select id="period"><option value="12">Últimos 12 meses</option><option value="24" selected>Últimos 24 meses</option><option value="48">Últimos 48 meses</option></select></label>
-    <label class="search">Buscar evidencia<input id="search" type="search" placeholder="Título, organización o identificador"></label>
-    <button id="export" type="button" class="secondary">↓ Exportar CSV</button>
-  </section>
-  <section class="metrics" aria-label="Registros por fuente">
-    <div class="metric"><span class="dot paper"></span><span>Publicaciones</span><strong id="count-paper">—</strong><small>Artículos con identificador</small></div>
-    <div class="metric"><span class="dot patent"></span><span>Patentes</span><strong id="count-patent">—</strong><small>Documentos publicados</small></div>
-    <div class="metric"><span class="dot news"></span><span>Noticias</span><strong id="count-news">—</strong><small>Eventos y cobertura</small></div>
-    <div class="metric"><span class="dot roadmap"></span><span>Hitos</span><strong id="count-roadmap">—</strong><small>Hoja de ruta filtrada</small></div>
-  </section>
-  <section id="tendencias" class="section">
-    <div class="heading"><div><p class="eyebrow">01 / ACTIVIDAD</p><h2>Tendencias tecnológicas</h2></div></div>
+
+  <section id="peru" class="section" aria-labelledby="peru-title">
+    <div class="heading"><div><p class="eyebrow">PERÚ · CONTEXTO NACIONAL</p><h2 id="peru-title">Conectividad rural</h2></div></div>
     <div class="split">
-      <article class="panel chart-panel">
-        <div class="card-head"><div><h3>Señales por mes</h3><p>Registros de la muestra por fecha de publicación.</p></div></div>
-        <div id="trend-chart" class="chart"></div>
-        <div class="legend"><span><i class="dot paper"></i> Artículos</span><span><i class="dot patent"></i> Patentes</span><span><i class="dot news"></i> Noticias</span></div>
-        <details class="data-details"><summary>Ver conteos mensuales</summary><div id="trend-table" class="table-scroll"></div></details>
+      <article class="panel">
+        <div class="card-head"><div><h3>Hogares con servicio de internet</h3><p>ENAHO · segundo trimestre de cada año · porcentaje de hogares.</p></div></div>
+        <div id="national-chart" class="chart"></div>
+        <div class="legend"><span><i class="dot paper"></i> Área rural</span><span><i class="dot roadmap"></i> Nacional</span></div>
+        <p class="status" id="national-reading">Cargando la serie oficial…</p>
+        <details class="data-details"><summary>Ver serie del INEI</summary><div id="national-table" class="table-scroll"></div></details>
+        <p class="source"><a href="https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-tic-iit2026.pdf#page=7" target="_blank" rel="noopener noreferrer">INEI · Boletín TIC, II trimestre de 2026 · gráfico 1.7</a></p>
       </article>
-      <article class="panel radar">
-        <h3>Radar por tecnología</h3><p>Ventanas móviles comparables de 90 días. Selecciona un eje para investigarlo.</p>
-        <div id="radar-list"></div>
+      <article class="panel national-context">
+        <h3>Acceso fijo o móvil</h3>
+        <p class="muted">ERESTEL 2025 · OSIPTEL</p>
+        <div class="context-numbers">
+          <div><strong>85,8 %</strong><span>Hogares rurales</span></div>
+          <div><strong>96,0 %</strong><span>Hogares del Perú</span></div>
+        </div>
+        <p>En el área rural, el indicador pasó de 41,5 % en 2019 a 85,8 % en 2025.</p>
+        <p class="status">ERESTEL e INEI usan indicadores y periodos distintos. La continuidad del servicio se evalúa con las mediciones de cada nodo.</p>
+        <p class="source"><a href="https://www.osiptel.gob.pe/portal-del-usuario/noticias/erestel-2025-aumenta-a-96-los-hogares-peruanos-que-tienen-acceso-a-internet-fijo-o-movil/" target="_blank" rel="noopener noreferrer">OSIPTEL · ERESTEL 2025</a></p>
+        <div class="coverage">
+          <h3>Consultar cobertura local</h3>
+          <p>Busca tu centro poblado, operador y tecnología en el mapa oficial de cobertura móvil declarada.</p>
+          <a class="secondary" href="https://checatusenal.osiptel.gob.pe/" target="_blank" rel="noopener noreferrer">Abrir Checa tu señal ↗</a>
+        </div>
       </article>
     </div>
   </section>
-  <section id="evidencia" class="section">
-    <div class="heading"><div><p class="eyebrow">02 / VIGILANCIA</p><h2>Registro de evidencia</h2></div><span id="evidence-count"></span></div>
-    <div class="panel evidence-panel">
-      <div class="tabs" id="tabs" role="group" aria-label="Tipo de evidencia">
-        <button data-kind="all" aria-pressed="true">Todo</button><button data-kind="paper" aria-pressed="false">Artículos</button><button data-kind="patent" aria-pressed="false">Patentes</button><button data-kind="news" aria-pressed="false">Noticias</button>
-      </div>
-      <div id="evidence-list"></div>
-      <button id="more" type="button" class="secondary" hidden>Mostrar más</button>
+
+  <section class="section panel validation" aria-labelledby="validation-title">
+    <h2 id="validation-title">Qué se valida con el piloto</h2>
+    <p>Si reunir las tres señales ayuda al operador a decidir antes y con mejor sustento qué revisar de forma remota o qué visita priorizar.</p>
+    <div class="checks">
+      <div><strong>Tiempo de decisión</strong><p>Desde la primera alerta hasta la acción inicial del operador.</p></div>
+      <div><strong>Prioridad de revisión</strong><p>Coincidencia con el criterio del operador en casos documentados.</p></div>
+      <div><strong>Alertas descartadas</strong><p>Proporción de alertas que se descartan después de revisar el caso.</p></div>
     </div>
+    <a href="https://github.com/GusMorning/Obsip-Observatorio/blob/main/docs/semana-13/S13_Avance_1_Capstone_UNMSM.pdf">Informe del proyecto integrador · Semana 13</a>
   </section>
-  <section id="hoja-ruta" class="section">
-    <div class="heading"><div><p class="eyebrow">03 / PROSPECTIVA</p><h2>Hoja de ruta IMT‑2030</h2></div></div>
-    <div class="panel">
-      <div class="card-head"><div><h3>Gantt de hitos y fases</h3><p>Selecciona un hito para cruzar su fecha con evidencia y mercado.</p></div></div>
-      <div id="gantt" class="gantt" aria-label="Gantt de hitos IMT-2030"></div>
-      <div class="event" id="event" aria-live="polite"></div>
-    </div>
-  </section>
-  <section id="mercado" class="section">
-    <div class="heading"><div><p class="eyebrow">04 / MERCADO</p><h2>Bolsa y reacción a hitos</h2></div></div>
-    <article class="panel">
-      <div class="card-head market-head">
-        <div><h3>Trayectoria relativa</h3><p>Cierres diarios normalizados a base 100 en la primera fecha compartida.</p></div>
-        <label>Empresa<select id="symbol"><option value="ERIC">ERIC · Ericsson</option><option value="QCOM">QCOM · Qualcomm</option><option value="NOK">NOK · Nokia</option><option value="VZ">VZ · Verizon</option></select></label>
-        <label>Ventana<select id="market-window"><option value="5">±5 sesiones</option><option value="10">±10 sesiones</option><option value="20">±20 sesiones</option></select></label>
-      </div>
-      <details class="market-setup">
-        <summary>Conectar Alpha Vantage o importar cierres CSV</summary>
-        <form id="market-form">
-          <label>Clave de Alpha Vantage<input id="market-key" type="password" autocomplete="off"></label>
-          <button class="secondary" type="submit">Consultar cierres</button>
-        </form>
-        <label class="file-label">Importar CSV autorizado<input id="market-file" type="file" accept=".csv,text/csv"></label>
-        <p>Formato <code>date,symbol,close</code>. Usa fechas ISO, un precio positivo y los símbolos de la empresa o <code>NASDAQCOM</code> / <code>QQQ</code>. La clave y el archivo se usan en esta sesión.</p>
-      </details>
-      <p id="market-status" class="status" role="status"></p>
-      <div id="market-chart" class="chart"></div>
-      <div id="market-legend" class="legend" hidden></div>
-      <div id="market-widget" class="tradingview-widget-container"></div>
-      <details class="data-details" id="market-data" hidden><summary>Ver cierres y fechas</summary><div id="market-table" class="table-scroll"></div></details>
-      <div id="market-event" class="event"></div>
-      <p class="muted"><a href="https://fred.stlouisfed.org/series/NASDAQCOM" target="_blank" rel="noopener noreferrer">Nasdaq Composite en FRED ↗</a> · <a href="https://www.alphavantage.co/documentation/#daily" target="_blank" rel="noopener noreferrer">Metodología de precios Alpha Vantage ↗</a></p>
-    </article>
-  </section>
-  <details class="panel method section" id="metodo">
-    <summary>Fuentes y metodología</summary>
-    <ul>
-      <li><strong>Cobertura.</strong> El portal combina un catálogo inicial verificado con búsquedas limitadas de <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/" target="_blank" rel="noopener noreferrer">Crossref</a>, noticias de fuentes configuradas y, tras conectar credenciales en el repositorio, publicaciones de <a href="https://www.epo.org/en/searching-for-patents/data/web-services/ops" target="_blank" rel="noopener noreferrer">EPO OPS</a>. Los conteos describen la muestra y dependen de la consulta, del corte y de la cobertura de cada fuente.</li>
-      <li><strong>Patentes.</strong> Se deduplica por identificador de publicación. Una familia puede aparecer en varias jurisdicciones. Se grafican fechas de publicación, sujetas al rezago entre prioridad y divulgación. El estado legal y la esencialidad deben comprobarse por separado.</li>
-      <li><strong>Noticias.</strong> Las fichas revisadas distinguen el hecho, el tipo de fuente y su límite. Las entradas automáticas quedan por revisar. Las decisiones tomadas aquí se guardan localmente y acompañan el CSV de evidencia.</li>
-      <li><strong>Tiempo.</strong> El radar compara dos ventanas consecutivas de 90 días al último día UTC. El mes actual puede estar incompleto. El Gantt vincula por tecnología y coincidencia temporal, con un margen de 30 días antes y después del hito para la evidencia.</li>
-      <li><strong>Mercado.</strong> El evento se ancla a la primera sesión común en o después de la fecha del anuncio. Con ±N sesiones disponibles se calcula el retorno simple de cada serie y su diferencia en puntos porcentuales. Para hitos futuros o ventanas incompletas se omite el cálculo. Se trabaja con cierres sin ajuste salvo que tu CSV documente otro criterio. Coincidencia temporal, sin inferencia causal ni señal de inversión.</li>
-    </ul>
-    <p>Observatorio OVTT · Servicios e Innovación en Telecomunicaciones · UNMSM</p>
-  </details>
 </main>
-<footer class="wrap footer"><span>Obsip Observatorio</span><a href="https://github.com/GusMorning/Obsip-Observatorio">Código y entregables ↗</a></footer>
-<noscript>Activa JavaScript para usar los filtros, gráficos y fuentes.</noscript>
+<footer class="wrap footer"><span>Obsip · UNMSM</span><a href="observatorio.html">Observatorio mundial 6G →</a></footer>
+<noscript>Activa JavaScript para consultar la telemetría y los gráficos.</noscript>
 </body>
 </html>

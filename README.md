@@ -1,6 +1,6 @@
 # Obsip Observatorio
 
-Observatorio de Vigilancia Tecnológica y Prospectiva del curso Servicios e Innovación en Telecomunicaciones de la UNMSM. El portal reúne artículos, publicaciones de patentes, noticias, hitos de IMT‑2030 y contexto bursátil. El [dashboard original de la semana 12](public/semana-12.html) queda disponible como archivo.
+Observatorio de Vigilancia Tecnológica y Prospectiva del curso Servicios e Innovación en Telecomunicaciones de la UNMSM. La portada supervisa nodos rurales de acceso fijo inalámbrico (FWA) y muestra los indicadores nacionales. La segunda pestaña reúne artículos, publicaciones de patentes, noticias, hitos de IMT‑2030 y contexto bursátil. El [dashboard original de la semana 12](public/semana-12.html) queda disponible como archivo.
 
 ## Desarrollo local
 
@@ -14,13 +14,55 @@ Abre [localhost:8000](http://localhost:8000). El observatorio es estático y usa
 
 | Ruta | Contenido |
 | --- | --- |
-| `public/index.html` | Interfaz del observatorio |
+| `public/index.html` | Supervisión rural y contexto del Perú |
+| `public/observatorio.html` | Observatorio mundial 6G |
+| `public/data/nodos.json` | Fuente predeterminada del inventario y las mediciones del piloto |
+| `public/data/conectividad-peru.json` | Serie oficial INEI · ENAHO, mismo trimestre por año |
 | `public/assets/` | Estilos, lectura de fuentes, gráficos y cálculos |
 | `public/data/config.json` | Taxonomía, búsquedas y fuentes de noticias |
 | `public/data/catalogo.json` | Evidencia revisada y fases fechadas con enlaces a las fuentes |
 | `public/data/feeds.json` | Última captura de las consultas y estado por fuente |
 | `public/data/market-baseline.json` | Rendimientos calculados para hitos seleccionados, con fechas de ventana y referencia |
 | `scripts/` | Actualización de artículos, noticias y metadatos de patentes |
+
+## Supervisión rural
+
+La portada abre la telemetría del proyecto y consulta el origen cada minuto mientras la pestaña esté visible. Con el inventario vacío enseña el estado de conexión y permite importar una captura. Abre `/?modo=demo` para iniciar la sustentación con los cuatro nodos ficticios y examinar alimentación, batería, temperatura, latencia y pérdida de paquetes. La simulación y las importaciones son independientes de la fuente publicada.
+
+El atributo `content` del meta `obsip-telemetry` en `public/index.html` permite servir la telemetría desde la ruta configurada en el sistema de adquisición. La API debe devolver el mismo JSON que el archivo base. Puede ser una ruta del mismo origen o un endpoint HTTPS que admita CORS para el sitio. Mantén los secretos en el backend. En el Hosting público, publica exclusivamente información autorizada o anonimizada.
+
+### Contrato de telemetría
+
+```json
+{
+  "nodes": [
+    {
+      "id": "FWA-01",
+      "name": "Nodo piloto",
+      "region": "Ayacucho",
+      "locality": "Centro poblado del piloto",
+      "reportEverySeconds": 300,
+      "probeTarget": "Servidor de prueba del operador",
+      "limits": { "batteryPct": 25, "temperatureC": 55, "latencyMs": 150, "lossPct": 5 }
+    }
+  ],
+  "readings": [
+    {
+      "nodeId": "FWA-01",
+      "timestamp": "2026-12-08T21:30:00-05:00",
+      "mains": true,
+      "batteryPct": 86,
+      "temperatureC": 34,
+      "latencyMs": 47,
+      "lossPct": 1.5
+    }
+  ]
+}
+```
+
+`timestamp` requiere zona horaria. En cada lectura incluye al menos una señal. Los valores ausentes se muestran como **Sin dato**, y se usa la última lectura de cada nodo para decidir qué revisar. El estado **Sin reporte reciente** se asigna cuando no hay lecturas o se superan tres intervalos esperados. Los umbrales de ejemplo son provisionales y pueden sustituirse por los límites del piloto. La correlación de señales orienta al operador a revisar causas probables.
+
+La serie de INEI compara el segundo trimestre de cada año. ERESTEL se presenta con su propia definición y corte. El enlace de OSIPTEL abre el mapa oficial para consultar cobertura móvil por localidad. Las mediciones de campo del proyecto se consultan desde el origen de telemetría configurado.
 
 ## Fuentes
 

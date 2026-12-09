@@ -147,3 +147,10 @@ th { background: #f4faf6; color: var(--ink); position: sticky; top: 0; }
 .tradingview-widget-container__widget { height: calc(100% - 26px); }
 .tradingview-widget-copyright { font-size: .78rem; padding-top: .3rem; }
 .review label + label { margin-top: .45rem; }
+.workspace-tabs { padding: .24rem; gap: .28rem !important; background: #08241e; border: 1px solid #3b5e51; border-radius: 10px; }
+.workspace-tabs a { display: block; padding: .55rem .8rem; border-radius: 7px; line-height: 1.2; }
+.workspace-tabs a[aria-current="page"] { background: #baf7da; color: #143c30; font-weight: 750; }
+.section-links { display: flex; flex-wrap: wrap; gap: .5rem 1.35rem; padding: 1rem 0 0; font-size: .83rem; }
+.section-links a { text-decoration: none; }
+.section-links a:hover { text-decoration: underline; }
+.world-page .hero { margin-top: .85rem; }

@@ -1,0 +1,15 @@
+{
+  "source": "INEI · ENAHO · II trimestre 2026 · gráfico 1.7",
+  "preliminary": true,
+  "period": "II trimestre",
+  "series": [
+    {"year":2019,"national":39.5,"rural":5.0},
+    {"year":2020,"national":41.6,"rural":8.5},
+    {"year":2021,"national":52.2,"rural":19.6},
+    {"year":2022,"national":58.1,"rural":19.8},
+    {"year":2023,"national":58.7,"rural":22.3},
+    {"year":2024,"national":57.9,"rural":20.5},
+    {"year":2025,"national":60.7,"rural":23.7},
+    {"year":2026,"national":64.5,"rural":27.1}
+  ]
+}
