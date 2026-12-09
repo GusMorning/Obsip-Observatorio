@@ -1,0 +1,4507 @@
+{
+  "sources": {
+    "crossref:thz": {
+      "records": [
+        {
+          "id": "10.48175/ijarsct-41518",
+          "kind": "paper",
+          "title": "Terahertz Communication in 6G Network",
+          "date": "2026-12-06",
+          "url": "https://doi.org/10.48175/ijarsct-41518",
+          "source": "International Journal of Advanced Research in Science Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1007/s42452-026-09893-3",
+          "kind": "paper",
+          "title": "Graphene-based compact quad element triangular slot THz MIMO antenna with supervised machine learning integration for future 6G communication",
+          "date": "2026-12-01",
+          "url": "https://doi.org/10.1007/s42452-026-09893-3",
+          "source": "Discover Applied Sciences",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1364/ol.618862",
+          "kind": "paper",
+          "title": "Coverage-adaptive photonics-aided terahertz wireless communication using lens position control",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1364/ol.618862",
+          "source": "Optics Letters",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/app162110520",
+          "kind": "paper",
+          "title": "A New THZ-MIMO Antenna for Vehicular and 6G Communication Systems Applications",
+          "date": "2026-10-23",
+          "url": "https://doi.org/10.3390/app162110520",
+          "source": "Applied Sciences",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3389/fanpr.2026.1973167",
+          "kind": "paper",
+          "title": "Programmable chiral metasurfaces for 6G THz systems",
+          "date": "2026-10-23",
+          "url": "https://doi.org/10.3389/fanpr.2026.1973167",
+          "source": "Frontiers in Antennas and Propagation",
+          "organization": "Frontiers Media SA",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1364/oe.614542",
+          "kind": "paper",
+          "title": "Gap-engineered high-performance broad spectral-band plasmonic terahertz detectors for wireless communication",
+          "date": "2026-10-14",
+          "url": "https://doi.org/10.1364/oe.614542",
+          "source": "Optics Express",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.48084/etasr.18239",
+          "kind": "paper",
+          "title": "Innovative Parasitic Decoupling-Based THz MIMO Antennas for Enhanced Isolation in Advanced 6G Wireless Applications",
+          "date": "2026-10-02",
+          "url": "https://doi.org/10.48084/etasr.18239",
+          "source": "Engineering, Technology &amp; Applied Science Research",
+          "organization": "Engineering, Technology & Applied Science Research",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.18469/1810-3189.2026.29.3.7-14",
+          "kind": "paper",
+          "title": "Sub-terahertz compact high-efficiency elliptic cross-shaped radiating patch antenna design for short-range wireless communication systems",
+          "date": "2026-09-30",
+          "url": "https://doi.org/10.18469/1810-3189.2026.29.3.7-14",
+          "source": "Physics of Wave Processes and Radio Systems",
+          "organization": "Povolzhskiy State University of Telecommunications and Informatics",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/s26195991",
+          "kind": "paper",
+          "title": "Sub-THz Channel Characterization and Antenna Array Design for 6G Smart Factory Environments at 140 GHz",
+          "date": "2026-09-22",
+          "url": "https://doi.org/10.3390/s26195991",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1007/s11276-026-04204-5",
+          "kind": "paper",
+          "title": "Performance enhancement of discontinuous sleeping modes based on beam aware technique in 5G mmWave and 6G Sub-THz communication systems",
+          "date": "2026-09-05",
+          "url": "https://doi.org/10.1007/s11276-026-04204-5",
+          "source": "Wireless Networks",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1038/s44459-026-00077-4",
+          "kind": "paper",
+          "title": "Truly mobile sub-terahertz communications beyond 6G via just-in-time IMU-assisted beam management",
+          "date": "2026-09-04",
+          "url": "https://doi.org/10.1038/s44459-026-00077-4",
+          "source": "npj Wireless Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1002/mop.70768",
+          "kind": "paper",
+          "title": "Design and Performance Evaluation of a Graphene‐Based Meandered Slotted Terahertz Antenna for Ultra‐High‐Speed 6G and Terahertz Wireless Personal Area Network Applications",
+          "date": "2026-09-03",
+          "url": "https://doi.org/10.1002/mop.70768",
+          "source": "Microwave and Optical Technology Letters",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-65424-5",
+          "kind": "paper",
+          "title": "Extend-and-forward relaying through wireless frequency extension for sub-terahertz communication",
+          "date": "2026-09-02",
+          "url": "https://doi.org/10.1038/s41598-026-65424-5",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.18576/amis/200514",
+          "kind": "paper",
+          "title": "Designing Low-Latency Terahertz Communication Systems for High-Capacity 6G Networks",
+          "date": "2026-09-01",
+          "url": "https://doi.org/10.18576/amis/200514",
+          "source": "Applied Mathematics &amp; Information Sciences",
+          "organization": "Natural Sciences Publishing",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1088/2631-8695/ae8f9f",
+          "kind": "paper",
+          "title": "Design of a high-gain microstrip antenna with dielectric lens for THz 6G wireless applications",
+          "date": "2026-08-25",
+          "url": "https://doi.org/10.1088/2631-8695/ae8f9f",
+          "source": "Engineering Research Express",
+          "organization": "IOP Publishing",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.55041/ijcope.v2i8.168",
+          "kind": "paper",
+          "title": "Design and Optimization of AI-Driven Terahertz Antennas for 5G and 6G Communication Systems",
+          "date": "2026-08-21",
+          "url": "https://doi.org/10.55041/ijcope.v2i8.168",
+          "source": "International Journal of Creative and Open Research in Engineering and Management",
+          "organization": "Edtech Publishers (OPC) Private Limited",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1126/sciadv.aec4385",
+          "kind": "paper",
+          "title": "Tailored nanoporous architecture in flexible polymeric aerogel enabling ultrabroadband PHz (VL)–THz–GHz wireless communication",
+          "date": "2026-08-21",
+          "url": "https://doi.org/10.1126/sciadv.aec4385",
+          "source": "Science Advances",
+          "organization": "American Association for the Advancement of Science (AAAS)",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1002/adfm.77642",
+          "kind": "paper",
+          "title": "Broadband Silicon‐On‐Glass Reflective Dielectric Metasurface for THz Beam Steering in 6G Wireless Networks",
+          "date": "2026-08-20",
+          "url": "https://doi.org/10.1002/adfm.77642",
+          "source": "Advanced Functional Materials",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-67438-5",
+          "kind": "paper",
+          "title": "Machine learning-based design and optimization of a cross-shaped circularly polarized multiband patch MIMO antenna for 6G sub-THz communication systems",
+          "date": "2026-08-20",
+          "url": "https://doi.org/10.1038/s41598-026-67438-5",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.48084/etasr.16697",
+          "kind": "paper",
+          "title": "A High-Performance Multi-Band Fractal MIMO Antenna Design for Terahertz Communication Systems in 6G and Beyond",
+          "date": "2026-08-11",
+          "url": "https://doi.org/10.48084/etasr.16697",
+          "source": "Engineering, Technology &amp; Applied Science Research",
+          "organization": "Engineering, Technology & Applied Science Research",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.36838/ijhsr813.28",
+          "kind": "paper",
+          "title": "Adaptive Bandwidth Allocation for Sub-THz and Terahertz Wireless Links",
+          "date": "2026-07-31",
+          "url": "https://doi.org/10.36838/ijhsr813.28",
+          "source": "International Journal of High School Research",
+          "organization": "Terra Science and Education",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.22214/ijraset.2026.84210",
+          "kind": "paper",
+          "title": "Energy-Efficient Terahertz Communication for Sustainable 6G Networks",
+          "date": "2026-07-31",
+          "url": "https://doi.org/10.22214/ijraset.2026.84210",
+          "source": "International Journal for Research in Applied Science and Engineering Technology",
+          "organization": "International Journal for Research in Applied Science and Engineering Technology",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1145/3833428.3833434",
+          "kind": "paper",
+          "title": "RoboTera: Wireless Sub-Terahertz Sensing for Friction Inference in Robotic Systems",
+          "date": "2026-07-31",
+          "url": "https://doi.org/10.1145/3833428.3833434",
+          "source": "GetMobile: Mobile Computing and Communications",
+          "organization": "Association for Computing Machinery (ACM)",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-60977-x",
+          "kind": "paper",
+          "title": "Machine learning–assisted performance prediction of graphene–silicon twin-port band-notched wideband antenna for THz 6G communication systems",
+          "date": "2026-07-21",
+          "url": "https://doi.org/10.1038/s41598-026-60977-x",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.55041/isjem08197",
+          "kind": "paper",
+          "title": "Terahertz Communication Systems: A Next-Generation Solution for Ultra-High-Speed Wireless Networks",
+          "date": "2026-07-10",
+          "url": "https://doi.org/10.55041/isjem08197",
+          "source": "International Scientific Journal of Engineering and Management",
+          "organization": "Edtech Publishers (OPC) Private Limited",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.48175/ijarsct-37312",
+          "kind": "paper",
+          "title": "Design of Terahertz Hardware Architecture for Next-Generation 6G Wireless Systems",
+          "date": "2026-06-29",
+          "url": "https://doi.org/10.48175/ijarsct-37312",
+          "source": "International Journal of Advanced Research in Science Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.48175/ijarsct-37313",
+          "kind": "paper",
+          "title": "Integration of Terahertz Communication and AI for Autonomous NTN in 6G Systems",
+          "date": "2026-06-29",
+          "url": "https://doi.org/10.48175/ijarsct-37313",
+          "source": "International Journal of Advanced Research in Science Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3389/fphy.2026.1865258",
+          "kind": "paper",
+          "title": "A quad-band MEMS-switched frequency-reconfigurable slot antenna on liquid crystal polymer substrate for Sub-THz wireless communication",
+          "date": "2026-06-24",
+          "url": "https://doi.org/10.3389/fphy.2026.1865258",
+          "source": "Frontiers in Physics",
+          "organization": "Frontiers Media SA",
+          "topics": [
+            "thz"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:34.808Z",
+      "error": ""
+    },
+    "crossref:ris": {
+      "records": [
+        {
+          "id": "10.3390/telecom7060141",
+          "kind": "paper",
+          "title": "Channel Estimation for Active Reconfigurable Intelligent Surfaces Under Amplifier Compression",
+          "date": "2026-11-02",
+          "url": "https://doi.org/10.3390/telecom7060141",
+          "source": "Telecom",
+          "organization": "MDPI AG",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.58346/jowua.2026.i3.114",
+          "kind": "paper",
+          "title": "Adaptive Beamforming and Interference Nulling in Reconfigurable Intelligent Surface Assisted 6G Heterogeneous Networks",
+          "date": "2026-09-30",
+          "url": "https://doi.org/10.58346/jowua.2026.i3.114",
+          "source": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+          "organization": "SASA Publications",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s11235-026-01520-1",
+          "kind": "paper",
+          "title": "Simultaneously transmitting and reflecting reconfigurable intelligent surfaces (STAR-RIS) with hybrid wind and vibration energy harvesting",
+          "date": "2026-09-29",
+          "url": "https://doi.org/10.1007/s11235-026-01520-1",
+          "source": "Telecommunication Systems",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1186/s13638-026-02665-y",
+          "kind": "paper",
+          "title": "Active intelligent reflecting surfaces for sum-rate and coverage enhancement in B5G/6G multi-user wireless networks",
+          "date": "2026-09-22",
+          "url": "https://doi.org/10.1186/s13638-026-02665-y",
+          "source": "Journal on Wireless Communications and Networking",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.59324/ejaset.2026.4(5).06",
+          "kind": "paper",
+          "title": "The Utilization of Intelligent Reflecting Surfaces in 5G and 6G Systems: A Comprehensive Review",
+          "date": "2026-09-15",
+          "url": "https://doi.org/10.59324/ejaset.2026.4(5).06",
+          "source": "European Journal of Applied Science, Engineering and Technology",
+          "organization": "AMO Publisher",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1088/1361-6528/aea29d",
+          "kind": "paper",
+          "title": "Width-engineered graphene nanoribbon reconfigurable intelligent surfaces with an optimal quantum-confinement window for terahertz 6G beam steering: a computational study",
+          "date": "2026-09-15",
+          "url": "https://doi.org/10.1088/1361-6528/aea29d",
+          "source": "Nanotechnology",
+          "organization": "IOP Publishing",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.3390/telecom7050118",
+          "kind": "paper",
+          "title": "Toward Green 6G Networks: NOMA-Based Reconfigurable Intelligent Surfaces with Hybrid Acoustic–Magnetic Energy Harvesting",
+          "date": "2026-09-10",
+          "url": "https://doi.org/10.3390/telecom7050118",
+          "source": "Telecom",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-69294-9",
+          "kind": "paper",
+          "title": "Deep reinforcement learning-based optimization of reconfigurable intelligent surfaces (RIS) for 6G multi-user connectivity in NLOS environments",
+          "date": "2026-08-31",
+          "url": "https://doi.org/10.1038/s41598-026-69294-9",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.53365/nrfhh.199",
+          "kind": "paper",
+          "title": "Graph Neural Network-Based Intelligent Resource Allocation in RIS-Assisted 6G Networks",
+          "date": "2026-08-22",
+          "url": "https://doi.org/10.53365/nrfhh.199",
+          "source": "Natural Resources for Human Health",
+          "organization": "Auricle Global Society of Education and Research",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.4108/eetmca.8793",
+          "kind": "paper",
+          "title": "AI-Driven Beamforming Optimization for Reconfigurable Intelligent Surfaces in 6G Terahertz Networks",
+          "date": "2026-08-21",
+          "url": "https://doi.org/10.4108/eetmca.8793",
+          "source": "ICST Transactions on Mobile Communications and Applications",
+          "organization": "European Alliance for Innovation n.o.",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.5152/electrica.2026.25262",
+          "kind": "paper",
+          "title": "Simultaneously Transmitting and Reflecting Reconfigurable Intelligent Surface–Aided Orthogonal Time Frequency Space System for 6G and Beyond High-Mobility Wireless Networks",
+          "date": "2026-08-21",
+          "url": "https://doi.org/10.5152/electrica.2026.25262",
+          "source": "ELECTRICA",
+          "organization": "AVES YAYINCILIK A.Ş.",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.3390/electronics15163595",
+          "kind": "paper",
+          "title": "Low-Cost Low-Power Reflection Amplifier for Active Reconfigurable Intelligent Surfaces",
+          "date": "2026-08-13",
+          "url": "https://doi.org/10.3390/electronics15163595",
+          "source": "Electronics",
+          "organization": "MDPI AG",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-66009-y",
+          "kind": "paper",
+          "title": "RIS-shield: intelligent reflecting surface-aided physical layer security with deep reinforcement learning for 6G massive IoT",
+          "date": "2026-08-11",
+          "url": "https://doi.org/10.1038/s41598-026-66009-y",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.59543/jidmis.v3.934",
+          "kind": "paper",
+          "title": "Intelligent Reflecting Surfaces for Enhancing Physical Layer Security in 6G",
+          "date": "2026-07-23",
+          "url": "https://doi.org/10.59543/jidmis.v3.934",
+          "source": "Journal of Intelligent Decision Making and Information Science",
+          "organization": "Auricle Technologies, Pvt., Ltd.",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s11277-026-12157-3",
+          "kind": "paper",
+          "title": "AI-Enabled Reconfigurable Intelligent Surfaces for Secure 6G Networks",
+          "date": "2026-07-01",
+          "url": "https://doi.org/10.1007/s11277-026-12157-3",
+          "source": "Wireless Personal Communications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1109/jiot.2026.3674837",
+          "kind": "paper",
+          "title": "Beyond Diagonal Reconfigurable Intelligent Surfaces Enable Near-Field ISAC Systems",
+          "date": "2026-06-15",
+          "url": "https://doi.org/10.1109/jiot.2026.3674837",
+          "source": "IEEE Internet of Things Journal",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "ris",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1109/jiot.2026.3679076",
+          "kind": "paper",
+          "title": "Quantum-Enhanced Reconfigurable Intelligent Surfaces With Hierarchical AI Orchestration for Secure 6G Networks",
+          "date": "2026-06-15",
+          "url": "https://doi.org/10.1109/jiot.2026.3679076",
+          "source": "IEEE Internet of Things Journal",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:36.643Z",
+      "error": ""
+    },
+    "crossref:radio": {
+      "records": [
+        {
+          "id": "10.11591/ijict.v15i4.pp1816-1828",
+          "kind": "paper",
+          "title": "AI-powered framework for advancing 5G and 6G wireless communication",
+          "date": "2026-12-01",
+          "url": "https://doi.org/10.11591/ijict.v15i4.pp1816-1828",
+          "source": "International Journal of Informatics and Communication Technology (IJ-ICT)",
+          "organization": "Institute of Advanced Engineering and Science",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.48175/ijarsct-41178",
+          "kind": "paper",
+          "title": "Wireless Communication Technology: Evolution, Fundamental Limits and Enabling Technologies Toward 6G",
+          "date": "2026-11-27",
+          "url": "https://doi.org/10.48175/ijarsct-41178",
+          "source": "International Journal of Advanced Research in Science Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-80133-9",
+          "kind": "paper",
+          "title": "Alternating optimization for active and passive IRS-assisted B5G/6G wireless networks",
+          "date": "2026-11-23",
+          "url": "https://doi.org/10.1038/s41598-026-80133-9",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/fi18110621",
+          "kind": "paper",
+          "title": "Editorial for the Special Issue on Moving Towards 6G Wireless Technologies—2nd Edition",
+          "date": "2026-11-12",
+          "url": "https://doi.org/10.3390/fi18110621",
+          "source": "Future Internet",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s11276-026-04241-0",
+          "kind": "paper",
+          "title": "Correction: AI-driven cross-layer protocol optimization for multi-band 6G wireless communications",
+          "date": "2026-10-27",
+          "url": "https://doi.org/10.1007/s11276-026-04241-0",
+          "source": "Wireless Networks",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s11432-025-4949-3",
+          "kind": "paper",
+          "title": "Wireless large AI model: shaping the AI-empowered future of 6G and beyond",
+          "date": "2026-10-26",
+          "url": "https://doi.org/10.1007/s11432-025-4949-3",
+          "source": "Science China Information Sciences",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1088/2631-8695/aeafb2",
+          "kind": "paper",
+          "title": "A systematic review of explainable AI in B5G/6G wireless networks",
+          "date": "2026-10-22",
+          "url": "https://doi.org/10.1088/2631-8695/aeafb2",
+          "source": "Engineering Research Express",
+          "organization": "IOP Publishing",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.54254/2755-2721/2027.37793",
+          "kind": "paper",
+          "title": "The Role of Edge Computing in Future 6G Wireless Networks: A Literature Review",
+          "date": "2026-10-20",
+          "url": "https://doi.org/10.54254/2755-2721/2027.37793",
+          "source": "Applied and Computational Engineering",
+          "organization": "EWA Publishing",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.64643/ijirt209593",
+          "kind": "paper",
+          "title": "6G Network and AI: Integration Enabling Intelligent Adaptive, and Beyond 5g Wireless Systems",
+          "date": "2026-10-14",
+          "url": "https://doi.org/10.64643/ijirt209593",
+          "source": "International Journal of Innovative Research in Technology",
+          "organization": "Amplionix LLP",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/network6040088",
+          "kind": "paper",
+          "title": "Resilient 6G Optical-Wireless Convergence with Federated, Hierarchical Reinforcement Learning, and Triple Connectivity",
+          "date": "2026-10-09",
+          "url": "https://doi.org/10.3390/network6040088",
+          "source": "Network",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.33545/27075923.2026.v7.i4a.158",
+          "kind": "paper",
+          "title": "5G and beyond: Architectural evolution toward 6G-enabled wireless networks",
+          "date": "2026-10-01",
+          "url": "https://doi.org/10.33545/27075923.2026.v7.i4a.158",
+          "source": "International Journal of Circuit, Computing and Networking",
+          "organization": "Comprehensive Publications",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.69955/ajoeee.2026.v6i2.95",
+          "kind": "paper",
+          "title": "Benchmarking QoS-Aware PPO Against Classical Schedulers for 6G Radio Resource Management",
+          "date": "2026-09-14",
+          "url": "https://doi.org/10.69955/ajoeee.2026.v6i2.95",
+          "source": "Asian Journal of Electrical and Electronic Engineering",
+          "organization": "AlamBiblio Publishers",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.69955/ajoeee.2026.v6i2.96",
+          "kind": "paper",
+          "title": "Multi-Seed Failure-Aware Explainability Audit of PPO-Based 6G Radio Resource",
+          "date": "2026-09-14",
+          "url": "https://doi.org/10.69955/ajoeee.2026.v6i2.96",
+          "source": "Asian Journal of Electrical and Electronic Engineering",
+          "organization": "AlamBiblio Publishers",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s40009-026-02403-4",
+          "kind": "paper",
+          "title": "A Novel AI-Centric Framework for D2D Communication in 6G Wireless Systems",
+          "date": "2026-09-01",
+          "url": "https://doi.org/10.1007/s40009-026-02403-4",
+          "source": "National Academy Science Letters",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.30574/gjeta.2026.28.2.0215",
+          "kind": "paper",
+          "title": "DEEP REINFORCEMENT LEARNING-BASED DYNAMIC SPECTRUM ACCESS FOR 6G HETEROGENEOUS COGNITIVE RADIO NETWORKS",
+          "date": "2026-08-31",
+          "url": "https://doi.org/10.30574/gjeta.2026.28.2.0215",
+          "source": "Global Journal of Engineering and Technology Advances",
+          "organization": "GSC Online Press",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/fi18080425",
+          "kind": "paper",
+          "title": "AI-Driven Mobility Management in 5G and 6G Wireless Networks: A Survey",
+          "date": "2026-08-11",
+          "url": "https://doi.org/10.3390/fi18080425",
+          "source": "Future Internet",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.70917/ijcisim-2026-4439",
+          "kind": "paper",
+          "title": "INSIGHTS INTO QUANTUM COMPUTING FOR NEXT-GENERATION 6G WIRELESS NETWORKS",
+          "date": "2026-08-08",
+          "url": "https://doi.org/10.70917/ijcisim-2026-4439",
+          "source": "International Journal of Computer Information Systems and Industrial Management Applications",
+          "organization": "Cerebration Science Publishing Co., Limited",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1002/dac.70582",
+          "kind": "paper",
+          "title": "Secure Transmission in 6G Cognitive Radio Network",
+          "date": "2026-08-06",
+          "url": "https://doi.org/10.1002/dac.70582",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s44354-026-00041-2",
+          "kind": "paper",
+          "title": "Hybrid artificial intelligence-driven eco-energy management for carbon-neutral 6G wireless networks",
+          "date": "2026-07-29",
+          "url": "https://doi.org/10.1007/s44354-026-00041-2",
+          "source": "Discover Networks",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1007/s10586-026-06384-3",
+          "kind": "paper",
+          "title": "Optimized circular arrays for enhanced near-field beamforming in 6G wireless systems",
+          "date": "2026-07-24",
+          "url": "https://doi.org/10.1007/s10586-026-06384-3",
+          "source": "Cluster Computing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.54254/2755-2721/2026.ba35421",
+          "kind": "paper",
+          "title": "Massive MIMO and NOMA for 6G Wireless Networks: Key Technologies, Challenges, and Prospects",
+          "date": "2026-07-22",
+          "url": "https://doi.org/10.54254/2755-2721/2026.ba35421",
+          "source": "Applied and Computational Engineering",
+          "organization": "EWA Publishing",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.21275/sr26708163916",
+          "kind": "paper",
+          "title": "Next-Generation Routing Paradigms: A Technical Exploration of 5G and 6G Wireless Networks",
+          "date": "2026-07-13",
+          "url": "https://doi.org/10.21275/sr26708163916",
+          "source": "International Journal of Science and Research (IJSR)",
+          "organization": "International Journal of Science and Research",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1186/s13634-026-01328-w",
+          "kind": "paper",
+          "title": "Robust beamforming and position optimization for movable antenna enabled 6G wireless communications",
+          "date": "2026-07-01",
+          "url": "https://doi.org/10.1186/s13634-026-01328-w",
+          "source": "Journal on Advances in Signal Processing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.48175/ijarsct-37312",
+          "kind": "paper",
+          "title": "Design of Terahertz Hardware Architecture for Next-Generation 6G Wireless Systems",
+          "date": "2026-06-29",
+          "url": "https://doi.org/10.48175/ijarsct-37312",
+          "source": "International Journal of Advanced Research in Science Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/photonics13070619",
+          "kind": "paper",
+          "title": "LED-Based Polar Coded Wireless Quantum Optical Communications for 6G and Beyond",
+          "date": "2026-06-27",
+          "url": "https://doi.org/10.3390/photonics13070619",
+          "source": "Photonics",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1038/s41378-026-01363-5",
+          "kind": "paper",
+          "title": "Self-aligned assembly of piezoelectric nanorods for 6G wireless communications",
+          "date": "2026-06-25",
+          "url": "https://doi.org/10.1038/s41378-026-01363-5",
+          "source": "Microsystems &amp; Nanoengineering",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.29194/njes.29020260",
+          "kind": "paper",
+          "title": "AI-Optimized Wake-Up Radio Systems for 6G IoT",
+          "date": "2026-06-20",
+          "url": "https://doi.org/10.29194/njes.29020260",
+          "source": "Al-Nahrain Journal for Engineering Sciences",
+          "organization": "Al-Nahrain Journal for Engineering Sciences",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/app16126096",
+          "kind": "paper",
+          "title": "Quantum Deep Q-Network for Intelligent Packet Routing in 6G Heterogeneous Wireless Networks",
+          "date": "2026-06-16",
+          "url": "https://doi.org/10.3390/app16126096",
+          "source": "Applied Sciences",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:34.840Z",
+      "error": ""
+    },
+    "crossref:isac": {
+      "records": [
+        {
+          "id": "10.70267/cai.v3n8.109121",
+          "kind": "paper",
+          "title": "Research Progress and Challenges of Integrated Sensing and Communication Technology for 6G",
+          "date": "2026-12-03",
+          "url": "https://doi.org/10.70267/cai.v3n8.109121",
+          "source": "Computers and Artificial Intelligence",
+          "organization": "Zeus Press",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1007/s42417-026-02921-x",
+          "kind": "paper",
+          "title": "Integrated Sensing and Communication-Based 6G Vehicular Resource Optimization using Multi Objective Deep Federated Learning",
+          "date": "2026-11-26",
+          "url": "https://doi.org/10.1007/s42417-026-02921-x",
+          "source": "Journal of Vibration Engineering &amp; Technologies",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ai",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.3390/computers15110834",
+          "kind": "paper",
+          "title": "Integrated Sensing and Communication for 6G Networks: A Deployment Realism Perspective on Architectures, Waveforms, and Resource Optimization",
+          "date": "2026-11-14",
+          "url": "https://doi.org/10.3390/computers15110834",
+          "source": "Computers",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.54254/2755-2721/2027.38692",
+          "kind": "paper",
+          "title": "Overview of the Current Development Status and Key Technologies of 6G Integrated Sensing and Communication Technology",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.54254/2755-2721/2027.38692",
+          "source": "Applied and Computational Engineering",
+          "organization": "EWA Publishing",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.66879/jmla.2026.48",
+          "kind": "paper",
+          "title": "Toward AI-Native Integrated Sensing and Communication for 6G Networks",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.66879/jmla.2026.48",
+          "source": "Journal of Machine Learning Advances",
+          "organization": "WeaveCore Academic Press LLC",
+          "topics": [
+            "radio",
+            "ai",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.62441/actainnovations.vi.2720",
+          "kind": "paper",
+          "title": "NEURO-SYMBOLIC FEDERATED INTELLIGENCE FOR SELF-HEALING 6G NETWORKS USING INTEGRATED SENSING AND COMMUNICATION",
+          "date": "2026-10-30",
+          "url": "https://doi.org/10.62441/actainnovations.vi.2720",
+          "source": "Acta Innovations",
+          "organization": "Rotherham Press",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1360/ssi-2026-0147",
+          "kind": "paper",
+          "title": "Cooperative beamforming for STAR-RIS assisted 6G integrated sensing and communications",
+          "date": "2026-10-12",
+          "url": "https://doi.org/10.1360/ssi-2026-0147",
+          "source": "SCIENTIA SINICA Informationis",
+          "organization": "Science China Press., Co. Ltd.",
+          "topics": [
+            "radio",
+            "ris",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1038/s44172-026-00754-w",
+          "kind": "paper",
+          "title": "Communication-infrastructure-enabled ISAC for low-altitude sensing",
+          "date": "2026-09-25",
+          "url": "https://doi.org/10.1038/s44172-026-00754-w",
+          "source": "Communications Engineering",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1002/nap2.70290",
+          "kind": "paper",
+          "title": "Integrated Sensing and Communication in a Fiber‐Wireless System With Time‐Phase Synthesis Dimension Waveform",
+          "date": "2026-09-09",
+          "url": "https://doi.org/10.1002/nap2.70290",
+          "source": "Nanophotonics",
+          "organization": "Wiley",
+          "topics": [
+            "isac"
+          ]
+        },
+        {
+          "id": "10.3390/s26175653",
+          "kind": "paper",
+          "title": "Integrated Sensing and Communication for 6G V2X Networks: A Comprehensive Survey of Architectures, Security, and Multi-Modal AI",
+          "date": "2026-09-05",
+          "url": "https://doi.org/10.3390/s26175653",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.3390/s26165303",
+          "kind": "paper",
+          "title": "Optimization Scheme for Hybrid RIS-Assisted ISAC System for Controllable Communication and Sensing",
+          "date": "2026-08-21",
+          "url": "https://doi.org/10.3390/s26165303",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "ris",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.7716/aem.v15i3.3149",
+          "kind": "paper",
+          "title": "Using ISAC Waveform Joint Design Algorithm to Improve the Efficiency of Communication and Perception Fusion in 6G Environment",
+          "date": "2026-08-13",
+          "url": "https://doi.org/10.7716/aem.v15i3.3149",
+          "source": "Advanced Electromagnetics",
+          "organization": "Advanced Electromagnetics",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1364/ol.606158",
+          "kind": "paper",
+          "title": "AFDM-enabled, photonics-aided fiber-wireless fronthaul system for integrated sensing and communication",
+          "date": "2026-08-03",
+          "url": "https://doi.org/10.1364/ol.606158",
+          "source": "Optics Letters",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.593297",
+          "kind": "paper",
+          "title": "Optical switching enabling integrated sensing and communication services in 6G networks [Invited]",
+          "date": "2026-07-28",
+          "url": "https://doi.org/10.1364/jocn.593297",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1109/jiot.2026.3693228",
+          "kind": "paper",
+          "title": "Toward 6G Networks: A Survey on Integrated Sensing and Communication in Cell-Free Massive MIMO",
+          "date": "2026-07-15",
+          "url": "https://doi.org/10.1109/jiot.2026.3693228",
+          "source": "IEEE Internet of Things Journal",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.3390/s26133976",
+          "kind": "paper",
+          "title": "Covert Sensing and Communication with Vulnerable Region Control in Near-Field ISAC Systems",
+          "date": "2026-06-23",
+          "url": "https://doi.org/10.3390/s26133976",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "isac"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:43.010Z",
+      "error": ""
+    },
+    "crossref:quantum": {
+      "records": [
+        {
+          "id": "10.1364/opticaq.616175",
+          "kind": "paper",
+          "title": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
+          "date": "2026-12-08",
+          "url": "https://doi.org/10.1364/opticaq.616175",
+          "source": "Optica Quantum",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/wdz1-sbgg",
+          "kind": "paper",
+          "title": "In-memory measurement-device-independent quantum key distribution",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1103/wdz1-sbgg",
+          "source": "Physical Review A",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.14357/08696527260304",
+          "kind": "paper",
+          "title": "EFFICIENCY OF QUANTUM KEY DISTRIBUTION IN SATELLITE OPTICAL COMMUNICATIONS",
+          "date": "2026-11-15",
+          "url": "https://doi.org/10.14357/08696527260304",
+          "source": "Systems and Means of Informatics",
+          "organization": "Federal Research Center &quot;Computer Science and Control&quot; of the Russian Academy of Sciences",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1367-2630/aec1fa",
+          "kind": "paper",
+          "title": "Symmetrically simplified high-dimensional quantum key distribution",
+          "date": "2026-11-13",
+          "url": "https://doi.org/10.1088/1367-2630/aec1fa",
+          "source": "New Journal of Physics",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11277-026-12066-5",
+          "kind": "paper",
+          "title": "BVPRE-QKD: A Semi-Trusted Relay Scheme for Quantum Key Distribution Network Based on Proxy Re-Encryption",
+          "date": "2026-11-09",
+          "url": "https://doi.org/10.1007/s11277-026-12066-5",
+          "source": "Wireless Personal Communications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1142/s0218863526400199",
+          "kind": "paper",
+          "title": "Survivability of QKD–enabled optical network during link failure",
+          "date": "2026-11-04",
+          "url": "https://doi.org/10.1142/s0218863526400199",
+          "source": "Journal of Nonlinear Optical Physics &amp; Materials",
+          "organization": "World Scientific Pub Co Pte Ltd",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/68f1-cjfk",
+          "kind": "paper",
+          "title": "Quantum key distribution with entanglement-swapped photons from a quantum emitter",
+          "date": "2026-10-29",
+          "url": "https://doi.org/10.1103/68f1-cjfk",
+          "source": "Physical Review Research",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/sym18111801",
+          "kind": "paper",
+          "title": "Adaptive Optics for Free-Space Optical Communication and Quantum Key Distribution",
+          "date": "2026-10-28",
+          "url": "https://doi.org/10.3390/sym18111801",
+          "source": "Symmetry",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-76538-1",
+          "kind": "paper",
+          "title": "Quantum key distribution over a three-user fiber network with passive optical circulator",
+          "date": "2026-10-23",
+          "url": "https://doi.org/10.1038/s41598-026-76538-1",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/szl5-8dsr",
+          "kind": "paper",
+          "title": "Transmitter-device-independent quantum key distribution",
+          "date": "2026-10-22",
+          "url": "https://doi.org/10.1103/szl5-8dsr",
+          "source": "Physical Review Applied",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.604584",
+          "kind": "paper",
+          "title": "RAAN-Optimized Quantum Satellite Constellation Planning for End-to-End Key Establishment via Satellite-Ground QKD Links",
+          "date": "2026-10-19",
+          "url": "https://doi.org/10.1364/jocn.604584",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11128-026-05364-1",
+          "kind": "paper",
+          "title": "Afterpulse analysis for practical phase-matching quantum key distribution",
+          "date": "2026-10-08",
+          "url": "https://doi.org/10.1007/s11128-026-05364-1",
+          "source": "Quantum Information Processing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.608509",
+          "kind": "paper",
+          "title": "(OFC 2026) Flexible and Dynamic Secure Key Allocation in a Programmable Quantum Key Distribution Network",
+          "date": "2026-09-29",
+          "url": "https://doi.org/10.1364/jocn.608509",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/2058-9565/aea928",
+          "kind": "paper",
+          "title": "Deployed quantum key distribution network: further, longer and more users",
+          "date": "2026-09-29",
+          "url": "https://doi.org/10.1088/2058-9565/aea928",
+          "source": "Quantum Science and Technology",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.37394/232018.2026.14.54",
+          "kind": "paper",
+          "title": "A Hybrid Quantum Key Distribution Algorithm Integrating BB84 and Twin-Field QKD for Enhanced Security and Efficiency",
+          "date": "2026-09-24",
+          "url": "https://doi.org/10.37394/232018.2026.14.54",
+          "source": "WSEAS Transactions on Computer Research",
+          "organization": "World Scientific and Engineering Academy and Society (WSEAS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41534-026-01377-x",
+          "kind": "paper",
+          "title": "Fully modulator-free architecture for quantum key distribution in scalable quantum networks",
+          "date": "2026-09-24",
+          "url": "https://doi.org/10.1038/s41534-026-01377-x",
+          "source": "npj Quantum Information",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.29194/njes.29030515",
+          "kind": "paper",
+          "title": "Performance Analysis of Continuous Variable Quantum Key Distribution Over Free Space Optical Channel under Fog Conditions",
+          "date": "2026-09-20",
+          "url": "https://doi.org/10.29194/njes.29030515",
+          "source": "Al-Nahrain Journal for Engineering Sciences",
+          "organization": "Al-Nahrain Journal for Engineering Sciences",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s42005-026-02859-2",
+          "kind": "paper",
+          "title": "Witnessing quantum discord for secure quantum key distribution",
+          "date": "2026-09-15",
+          "url": "https://doi.org/10.1038/s42005-026-02859-2",
+          "source": "Communications Physics",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/2058-9565/aea01d",
+          "kind": "paper",
+          "title": "Experimental demonstration of a heterogeneous continuous-variable quantum key distribution via hybrid access network",
+          "date": "2026-09-09",
+          "url": "https://doi.org/10.1088/2058-9565/aea01d",
+          "source": "Quantum Science and Technology",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.70917/ijcisim-2026-5587",
+          "kind": "paper",
+          "title": "Trends in Quantum Key Distribution Technologies: A Systematic Review of Protocols, Network Architectures, and Deployment Challenges",
+          "date": "2026-09-07",
+          "url": "https://doi.org/10.70917/ijcisim-2026-5587",
+          "source": "International Journal of Computer Information Systems and Industrial Management Applications",
+          "organization": "Cerebration Science Publishing Co., Limited",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3389/frcmn.2026.1929455",
+          "kind": "paper",
+          "title": "Trust-aware hybrid QKD–PQC key management for quantum-safe communication networks",
+          "date": "2026-09-07",
+          "url": "https://doi.org/10.3389/frcmn.2026.1929455",
+          "source": "Frontiers in Communications and Networks",
+          "organization": "Frontiers Media SA",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.589831",
+          "kind": "paper",
+          "title": "Verifiable post-quantum authentication for QKD relays without public key infrastructure",
+          "date": "2026-08-19",
+          "url": "https://doi.org/10.1364/jocn.589831",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/opticaq.604157",
+          "kind": "paper",
+          "title": "UV-C free-space quantum key distribution",
+          "date": "2026-08-18",
+          "url": "https://doi.org/10.1364/opticaq.604157",
+          "source": "Optica Quantum",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11432-025-4878-3",
+          "kind": "paper",
+          "title": "Dynamically quantum attack detection for quantum key distribution based on deep representations",
+          "date": "2026-08-13",
+          "url": "https://doi.org/10.1007/s11432-025-4878-3",
+          "source": "Science China Information Sciences",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11432-025-4828-x",
+          "kind": "paper",
+          "title": "From quantum discord to fully reference-frame-independent quantum key distribution",
+          "date": "2026-08-13",
+          "url": "https://doi.org/10.1007/s11432-025-4828-x",
+          "source": "Science China Information Sciences",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3389/fphy.2026.1878327",
+          "kind": "paper",
+          "title": "From key distribution to direct transmission: a comprehensive review of quantum image security via QKD and QSDC",
+          "date": "2026-08-12",
+          "url": "https://doi.org/10.3389/fphy.2026.1878327",
+          "source": "Frontiers in Physics",
+          "organization": "Frontiers Media SA",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1002/andp.70265",
+          "kind": "paper",
+          "title": "Measurement‐Device‐Independent Quantum Key Distribution With Third‐Party Quantum Sources",
+          "date": "2026-08-03",
+          "url": "https://doi.org/10.1002/andp.70265",
+          "source": "Annalen der Physik",
+          "organization": "Wiley",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1002/lpor.71642",
+          "kind": "paper",
+          "title": "A Fully‐Connected Chip‐Integrated Reconfigurable Mode‐Pairing Quantum Key Distribution Network",
+          "date": "2026-08-01",
+          "url": "https://doi.org/10.1002/lpor.71642",
+          "source": "Laser &amp; Photonics Reviews",
+          "organization": "Wiley",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1063/5.0331329",
+          "kind": "paper",
+          "title": "Quantum key distribution over a metropolitan network using an integrated photonics-based prototype",
+          "date": "2026-07-21",
+          "url": "https://doi.org/10.1063/5.0331329",
+          "source": "Applied Physics Letters",
+          "organization": "AIP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/opticaq.579856",
+          "kind": "paper",
+          "title": "Versatile wavelength-division multiplexed quantum key distribution network operating simultaneously in the O and C bands",
+          "date": "2026-07-21",
+          "url": "https://doi.org/10.1364/opticaq.579856",
+          "source": "Optica Quantum",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1360/sspma-2026-0370",
+          "kind": "paper",
+          "title": "Advances in practical long-distance quantum key distribution",
+          "date": "2026-07-20",
+          "url": "https://doi.org/10.1360/sspma-2026-0370",
+          "source": "SCIENTIA SINICA Physica, Mechanica &amp; Astronomica",
+          "organization": "Science China Press., Co. Ltd.",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1109/jlt.2026.3695776",
+          "kind": "paper",
+          "title": "Evaluating Relayed and Switched Quantum Key Distribution (QKD) Network Architectures",
+          "date": "2026-07-15",
+          "url": "https://doi.org/10.1109/jlt.2026.3695776",
+          "source": "Journal of Lightwave Technology",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.601624",
+          "kind": "paper",
+          "title": "Toward mobile quantum networks: a systematic network architecture for drone-based optical entanglement distribution",
+          "date": "2026-07-15",
+          "url": "https://doi.org/10.1364/jocn.601624",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11128-026-05261-7",
+          "kind": "paper",
+          "title": "Quantum key distribution based on systematic polar coding",
+          "date": "2026-07-03",
+          "url": "https://doi.org/10.1007/s11128-026-05261-7",
+          "source": "Quantum Information Processing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.24818/issn14531305/30.2.2026.03",
+          "kind": "paper",
+          "title": "Quantum Key Distribution with Enhanced PQC Validation",
+          "date": "2026-06-30",
+          "url": "https://doi.org/10.24818/issn14531305/30.2.2026.03",
+          "source": "Informatica Economica",
+          "organization": "Bucharest University of Economic Studies",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1674-1056/ae838c",
+          "kind": "paper",
+          "title": "Security-Aware Data-Driven QKD Routing and Admission Control in SDN-Controlled Quantum-Classical Optical Networks",
+          "date": "2026-06-29",
+          "url": "https://doi.org/10.1088/1674-1056/ae838c",
+          "source": "Chinese Physics B",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s42979-026-05136-9",
+          "kind": "paper",
+          "title": "Quantum Key Distribution Using Variational Quantum Algorithms",
+          "date": "2026-06-19",
+          "url": "https://doi.org/10.1007/s42979-026-05136-9",
+          "source": "SN Computer Science",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/e28060696",
+          "kind": "paper",
+          "title": "Topology-Oblivious Random-Walk Key Relaying in Quantum Key Distribution Networks",
+          "date": "2026-06-16",
+          "url": "https://doi.org/10.3390/e28060696",
+          "source": "Entropy",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:39.919Z",
+      "error": ""
+    },
+    "crossref:ai": {
+      "records": [
+        {
+          "id": "10.26562/ijirae.2026.v1312.02",
+          "kind": "paper",
+          "title": "Air Quality Prediction using Machine Learning",
+          "date": "2026-12-07",
+          "url": "https://doi.org/10.26562/ijirae.2026.v1312.02",
+          "source": "International Journal of Innovative Research in Advanced Engineering",
+          "organization": "AM Publications",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.3390/fi18120654",
+          "kind": "paper",
+          "title": "A Multi-Dimensional Semantic Metric Standardization Framework for Evaluating AI-Native Systems in 6G Networks",
+          "date": "2026-11-26",
+          "url": "https://doi.org/10.3390/fi18120654",
+          "source": "Future Internet",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.36099/ijaac.v1i4.004",
+          "kind": "paper",
+          "title": "ICUBE5: A Conceptual Multidimensional Benchmarking Framework for AI-Native Secure 6G Edge Architectures",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.36099/ijaac.v1i4.004",
+          "source": "International Journal of AI and Advanced Computing",
+          "organization": "Addaiyan International Publishers",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.65725/jcise/2/4/009",
+          "kind": "paper",
+          "title": "MACHINE LEARNING, DEEP LEARNING, AND EXPLAINABLE AI FOR MULTI-SOURCE AIR POLLUTION FORECASTING: A REVIEW",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.65725/jcise/2/4/009",
+          "source": "RCHUB JOURNAL OF COMPUTATIONAL INTELLIGENCE SCIENCE AND ENGINEERING (JCISE)",
+          "organization": "RCHUB Publisher",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.66879/jmla.2026.48",
+          "kind": "paper",
+          "title": "Toward AI-Native Integrated Sensing and Communication for 6G Networks",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.66879/jmla.2026.48",
+          "source": "Journal of Machine Learning Advances",
+          "organization": "WeaveCore Academic Press LLC",
+          "topics": [
+            "radio",
+            "ai",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1007/s44354-026-00056-9",
+          "kind": "paper",
+          "title": "A systematic review of machine learning technologies and intelligent architectures toward AI-native 6G communication ecosystems",
+          "date": "2026-10-15",
+          "url": "https://doi.org/10.1007/s44354-026-00056-9",
+          "source": "Discover Networks",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.15662/ijeetr.2026.0805007",
+          "kind": "paper",
+          "title": "AI in Cloud-Native Architecture: Rethinking Software Design for Data-Intensive and Machine Learning Systems",
+          "date": "2026-10-15",
+          "url": "https://doi.org/10.15662/ijeetr.2026.0805007",
+          "source": "International Journal of Engineering &amp; Extended Technologies Research",
+          "organization": "Ess & Ess Research Publications",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.5750/ijme.v168ia4(s).1923",
+          "kind": "paper",
+          "title": "Intelligent Energy Optimization in Wireless Sensor Networks via Machine Learning Under 5G/6G Architectures",
+          "date": "2026-10-10",
+          "url": "https://doi.org/10.5750/ijme.v168ia4(s).1923",
+          "source": "International Journal of Maritime Engineering",
+          "organization": "University of Buckingham Press",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-74508-1",
+          "kind": "paper",
+          "title": "A low-complexity optical OFDM physical layer for AI-native 6G visible light communication networks",
+          "date": "2026-10-04",
+          "url": "https://doi.org/10.1038/s41598-026-74508-1",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.71143/sn89wx46",
+          "kind": "paper",
+          "title": "6G-Enabled Intelligent IoT: Emerging Architectures, AI-Native Networking, Digital Twins, and Security Challenges",
+          "date": "2026-09-30",
+          "url": "https://doi.org/10.71143/sn89wx46",
+          "source": "International Journal of Research and Review in Applied Science, Humanities, and Technology",
+          "organization": "SPS Educational Trust",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.62311/nesx/rp3sep-30092026",
+          "kind": "paper",
+          "title": "Machine-Verifiable Legal Transactions and Quantum-Secure Cryptographic Agility for Trusted AI-Native 6G Digital Infrastructure",
+          "date": "2026-09-30",
+          "url": "https://doi.org/10.62311/nesx/rp3sep-30092026",
+          "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+          "organization": "National Education Services",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.3390/make8100302",
+          "kind": "paper",
+          "title": "Hybrid Bi-LSTM and Deep Reinforcement Learning for AI-Native Predictive Mobility Management in High-Mobility 5G/6G Networks",
+          "date": "2026-09-28",
+          "url": "https://doi.org/10.3390/make8100302",
+          "source": "Machine Learning and Knowledge Extraction",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.61784/mjet3043",
+          "kind": "paper",
+          "title": "MACHINE LEARNING MODEL TO PREDICT SNR IN 6G IOT NETWORKS",
+          "date": "2026-09-18",
+          "url": "https://doi.org/10.61784/mjet3043",
+          "source": "Multidisciplinary Journal of Engineering and Technology",
+          "organization": "Upubscience Publisher",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1002/dac.70594",
+          "kind": "paper",
+          "title": "Federated Learning–Based Green AI for Sustainable Energy Optimization in 6G WSN",
+          "date": "2026-08-12",
+          "url": "https://doi.org/10.1002/dac.70594",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-57061-9",
+          "kind": "paper",
+          "title": "A unified machine learning framework for intelligent resource allocation toward 6G wireless communications",
+          "date": "2026-07-13",
+          "url": "https://doi.org/10.1038/s41598-026-57061-9",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:45:38.679Z",
+      "error": "HTTP 429"
+    },
+    "news:RCR Wireless News": {
+      "records": [
+        {
+          "id": "https://rcrwireless.com/20261207/6g/telcos-ai-6g-abi-research",
+          "kind": "news",
+          "title": "Telcos must enter AI economy before 6G arrives: ABI Research",
+          "date": "2026-12-07",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261207/6g/telcos-ai-6g-abi-research",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261204/network-infrastructure/qualcomm-spacex-6g",
+          "kind": "news",
+          "title": "Qualcomm sees SpaceX partnership driving cellular innovation toward 6G",
+          "date": "2026-12-04",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261204/network-infrastructure/qualcomm-spacex-6g",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261203/test-and-measurement/keysight-testing-5g-6g",
+          "kind": "news",
+          "title": "Long runway still for 4G/5G tests, says Keysight, as 6G advances",
+          "date": "2026-12-03",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261203/test-and-measurement/keysight-testing-5g-6g",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261202/private-5g/isac-gets-down-to-real-business-the-case-for-sensing-on-private-5g",
+          "kind": "news",
+          "title": "ISAC gets down to real business – the case for sensing on private 5G",
+          "date": "2026-12-02",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261202/private-5g/isac-gets-down-to-real-business-the-case-for-sensing-on-private-5g",
+          "topics": [
+            "isac"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261201/6g/nokia-mobile-6g",
+          "kind": "news",
+          "title": "Nokia expects stable mobile infrastructure market until 6G investment cycle",
+          "date": "2026-12-01",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261201/6g/nokia-mobile-6g",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261126/6g/isac-and-the-5g-version-of-the-6g-trick-to-make-networks-see",
+          "kind": "news",
+          "title": "ISAC, and the (5G version of the) 6G trick to make networks see",
+          "date": "2026-11-26",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261126/6g/isac-and-the-5g-version-of-the-6g-trick-to-make-networks-see",
+          "topics": [
+            "radio",
+            "isac"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261124/reader-forum/improving-digital-twin-fidelity-for-6g-development-reader-forum",
+          "kind": "news",
+          "title": "Improving digital twin fidelity for 6G development (Reader Forum)",
+          "date": "2026-11-24",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261124/reader-forum/improving-digital-twin-fidelity-for-6g-development-reader-forum",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261123/6g/keysight-wireless-6g",
+          "kind": "news",
+          "title": "Keysight wireless orders grow on 6G, satellite and AI infra demand",
+          "date": "2026-11-23",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261123/6g/keysight-wireless-6g",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261118/6g/viavi-6g-ai-ran-wireless-recovery",
+          "kind": "news",
+          "title": "6G, AI-RAN will drive longer-term wireless recovery, says Viavi",
+          "date": "2026-11-18",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261118/6g/viavi-6g-ai-ran-wireless-recovery",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261116/network-infrastructure/isac-on-the-5g-frontline-6g-frontier-telcos-target-defense-networks",
+          "kind": "news",
+          "title": "ISAC on the 5G frontline, 6G frontier – telcos target defense networks",
+          "date": "2026-11-16",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261116/network-infrastructure/isac-on-the-5g-frontline-6g-frontier-telcos-target-defense-networks",
+          "topics": [
+            "radio",
+            "isac"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261105/networks/ntn-native-6g-seamless-not-identical",
+          "kind": "news",
+          "title": "Seamless, not identical: what NTN-native 6G will feel like",
+          "date": "2026-11-05",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261105/networks/ntn-native-6g-seamless-not-identical",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://rcrwireless.com/20261103/network-infrastructure/towers/sba-spectrum-ai-wireless",
+          "kind": "news",
+          "title": "SBA sees spectrum, AI, and 6G extending wireless investment cycle",
+          "date": "2026-11-03",
+          "source": "RCR Wireless News",
+          "url": "https://rcrwireless.com/20261103/network-infrastructure/towers/sba-spectrum-ai-wireless",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        }
+      ],
+      "checked": "2026-12-09T03:46:44.432Z",
+      "error": ""
+    },
+    "news:6G Flagship · Oulu": {
+      "records": [
+        {
+          "id": "https://www.6gflagship.com/news/cinet-flagship-6g-research-next-phase/",
+          "kind": "news",
+          "title": "Finland’s 6G research moves to its next phase with the CINET flagship",
+          "date": "2026-11-19",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/cinet-flagship-6g-research-next-phase/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/mehdi-bennis-highly-cited-researcher/",
+          "kind": "news",
+          "title": "Seven years in the top 1%: why 6G researcher Mehdi Bennis says the future belongs to those who break disciplinary silos",
+          "date": "2026-11-18",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/mehdi-bennis-highly-cited-researcher/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-test-centre-route-to-field-trials/",
+          "kind": "news",
+          "title": "6G Test Centre shows companies the route from laboratory to field trials",
+          "date": "2026-11-12",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-test-centre-route-to-field-trials/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/resilience-and-6g-friends-or-foes/",
+          "kind": "news",
+          "title": "Resilience and 6G: friends or foes?",
+          "date": "2026-11-06",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/resilience-and-6g-friends-or-foes/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-is-coming-sooner-than-planned-industry-tells-helsinki-summit/",
+          "kind": "news",
+          "title": "6G is coming sooner than planned, industry tells Helsinki summit",
+          "date": "2026-11-03",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-is-coming-sooner-than-planned-industry-tells-helsinki-summit/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/off-grid-base-station-pilot-finland/",
+          "kind": "news",
+          "title": "6G-VERSUS Finnish pilot begins year-long testing of an energy self-sustainable mobile base station",
+          "date": "2026-11-02",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/off-grid-base-station-pilot-finland/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/eight-years-of-finnish-6g/",
+          "kind": "news",
+          "title": "Eight years of Finnish 6G",
+          "date": "2026-10-28",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/eight-years-of-finnish-6g/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-rocket-ai-ran/",
+          "kind": "news",
+          "title": "6G Flagship launches 6G-ROCKET to build AI-native radio networks",
+          "date": "2026-10-26",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-rocket-ai-ran/",
+          "topics": [
+            "radio",
+            "ai"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-test-centre-nato-innovation-range-oulu/",
+          "kind": "news",
+          "title": "6G Test Centre takes 6G demos to NATO Innovation Range event",
+          "date": "2026-10-23",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-test-centre-nato-innovation-range-oulu/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/ismict-2026-excellent-paper-award-medical-iot/",
+          "kind": "news",
+          "title": "6G medical IoT paper wins Excellent Paper Award in Osaka",
+          "date": "2026-10-19",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/ismict-2026-excellent-paper-award-medical-iot/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/aurora-6g/",
+          "kind": "news",
+          "title": "AURORA-6G teaches future 6G networks to run themselves",
+          "date": "2026-09-02",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/aurora-6g/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/university-of-oulu-raises-4-8me-to-build-6g-testing-capability-for-defence/",
+          "kind": "news",
+          "title": "University of Oulu raises 4.8M€ to build 6G testing capability for defence",
+          "date": "2026-08-18",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/university-of-oulu-raises-4-8me-to-build-6g-testing-capability-for-defence/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/university-of-oulu-eucnc-6g-summit-2026/",
+          "kind": "news",
+          "title": "The questions have evolved – 6G Flagship at EuCNC & 6G Summit 2026",
+          "date": "2026-06-11",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/university-of-oulu-eucnc-6g-summit-2026/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-fisre-finland-and-sweden-launch-joint-6g-resilience-programme/",
+          "kind": "news",
+          "title": "6G-FISRE: Finland and Sweden launch joint 6G resilience programme",
+          "date": "2026-06-10",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-fisre-finland-and-sweden-launch-joint-6g-resilience-programme/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/resilient-6g-networks/",
+          "kind": "news",
+          "title": "Building resilient 6G requires more than engineering",
+          "date": "2026-06-02",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/resilient-6g-networks/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/6g-ai-weather-data-autonomous-traffic/",
+          "kind": "news",
+          "title": "6G technologies, artificial intelligence and weather data supporting autonomous traffic",
+          "date": "2026-05-27",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/6g-ai-weather-data-autonomous-traffic/",
+          "topics": [
+            "radio",
+            "ai"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://www.6gflagship.com/news/university-of-oulu-nict-third-6g-workshop/",
+          "kind": "news",
+          "title": "University of Oulu and NICT held third joint 6G workshop",
+          "date": "2026-05-20",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/university-of-oulu-nict-third-6g-workshop/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        }
+      ],
+      "checked": "2026-12-09T03:46:46.332Z",
+      "error": ""
+    },
+    "news:SNS JU · Unión Europea": {
+      "records": [
+        {
+          "id": "https://smart-networks.europa.eu/opti-6g-final-event-1-december-2026-brunel-university-london-uxbridge-uk-online/",
+          "kind": "news",
+          "title": "OPTI-6G Final Event – 1 December 2026 – Brunel University London (Uxbridge, UK) & Online",
+          "date": "2026-12-01",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/opti-6g-final-event-1-december-2026-brunel-university-london-uxbridge-uk-online/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/instinct-final-dissemination-event-joint-sensing-and-communication-for-future-connectivity/",
+          "kind": "news",
+          "title": "INSTINCT Final Dissemination Event: Joint Sensing and Communication for Future Connectivity",
+          "date": "2026-11-24",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/instinct-final-dissemination-event-joint-sensing-and-communication-for-future-connectivity/",
+          "topics": [
+            "isac"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-path-verticals-webinar-series-topic-1-b5g-6g-for-human-wellbeing/",
+          "kind": "news",
+          "title": "6G-PATH Verticals Webinar Series – Topic 1: B5G/6G for Human Wellbeing",
+          "date": "2026-11-17",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-path-verticals-webinar-series-topic-1-b5g-6g-for-human-wellbeing/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-path-verticals-webinar-series-topic-2-b5g-6g-for-smart-cities-food-systems/",
+          "kind": "news",
+          "title": "6G-PATH Verticals Webinar Series – Topic 2: B5G/6G for Smart Cities & Food Systems",
+          "date": "2026-11-17",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-path-verticals-webinar-series-topic-2-b5g-6g-for-smart-cities-food-systems/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/europes-6g-future-sns-ju-projects-in-action/",
+          "kind": "news",
+          "title": "Europe’s 6G Future: SNS JU Projects in Action",
+          "date": "2026-11-11",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/europes-6g-future-sns-ju-projects-in-action/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-disac-final-workshop-6g-for-distributed-intelligent-sensing-and-communication-technology-transfer-workshop/",
+          "kind": "news",
+          "title": "6G-DISAC Final Workshop: 6G for Distributed Intelligent Sensing and Communication – Technology Transfer Workshop",
+          "date": "2026-11-09",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-disac-final-workshop-6g-for-distributed-intelligent-sensing-and-communication-technology-transfer-workshop/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/firsttp6g-and-6g-reference-joint-seminar-complementary-microelectronics-hardware-concepts-outstanding-results-of-the-firstto6g-and-6g-reference-joint-efforts/",
+          "kind": "news",
+          "title": "FirstTo6G and 6G-REFERENCE joint seminar: Complementary microelectronics hardware concepts: Outstanding results of the FirstTo6G and 6G-REFERENCE joint efforts",
+          "date": "2026-11-08",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/firsttp6g-and-6g-reference-joint-seminar-complementary-microelectronics-hardware-concepts-outstanding-results-of-the-firstto6g-and-6g-reference-joint-efforts/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/sns-projects-prospero-paises-6g-and-amazing-6g-launch-a-call-for-posters-for-the-3rd-winter-school-on-ai-for-6g-communications/",
+          "kind": "news",
+          "title": "SNS projects PROSPERO, PAISES-6G, and AMAZING-6G  launch a Call for Posters for the 3rd Winter School on AI for 6G Communications –",
+          "date": "2026-11-04",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/sns-projects-prospero-paises-6g-and-amazing-6g-launch-a-call-for-posters-for-the-3rd-winter-school-on-ai-for-6g-communications/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/five-sns-ju-sibling-projects-unite-to-amplify-the-impact-of-european-6g-research/",
+          "kind": "news",
+          "title": "Five SNS JU sibling projects unite to amplify the impact of European 6G research",
+          "date": "2026-11-02",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/five-sns-ju-sibling-projects-unite-to-amplify-the-impact-of-european-6g-research/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-path-training-session-4-secure-api-access-policy-enforcement/",
+          "kind": "news",
+          "title": "6G-PATH Training Session 4: Secure API Access + Policy Enforcement",
+          "date": "2026-10-26",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-path-training-session-4-secure-api-access-policy-enforcement/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/e22-million-to-turn-europes-6g-research-into-industrial-innovation/",
+          "kind": "news",
+          "title": "€22 million to turn Europe’s 6G research into industrial innovation",
+          "date": "2026-10-22",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/e22-million-to-turn-europes-6g-research-into-industrial-innovation/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/sustain-6g-webinar-a-methodology-for-defining-6g-sustainability-requirements-from-a-value-kvi-perspective/",
+          "kind": "news",
+          "title": "SUSTAIN-6G Webinar: (A methodology for) Defining 6G Sustainability Requirements from a Value/KVI Perspective",
+          "date": "2026-10-21",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/sustain-6g-webinar-a-methodology-for-defining-6g-sustainability-requirements-from-a-value-kvi-perspective/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-dali-hackathon-connect-experiment-and-share-through-the-6g-data-space/",
+          "kind": "news",
+          "title": "6G-DALI Hackathon – Connect, Experiment and Share through the 6G Data Space",
+          "date": "2026-10-15",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-dali-hackathon-connect-experiment-and-share-through-the-6g-data-space/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-kvis-sns-projects-target-values-and-survey-results-2026-new-sns-ju-white-paper-october-2026/",
+          "kind": "news",
+          "title": "6G KVIs – SNS Projects Target Values and Survey Results 2026 – New SNS JU White Paper (October 2026)",
+          "date": "2026-10-13",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-kvis-sns-projects-target-values-and-survey-results-2026-new-sns-ju-white-paper-october-2026/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-cloud-uncovered-service-oriented-ran-and-network-of-networks-in-action/",
+          "kind": "news",
+          "title": "6G-Cloud Uncovered: Service-Oriented RAN and Network of Networks in Action",
+          "date": "2026-10-02",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-cloud-uncovered-service-oriented-ran-and-network-of-networks-in-action/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-path-webinar-from-research-outputs-to-real-world-impact-on-the-29th-september-2026/",
+          "kind": "news",
+          "title": "6G PATH Webinar: &#8216;From Research Outputs to Real-World Impact’ on the 29th September 2026",
+          "date": "2026-09-23",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-path-webinar-from-research-outputs-to-real-world-impact-on-the-29th-september-2026/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/eu-taiwan-6g-joint-workshop-advancing-eu-taiwan-collaboration-through-technical-exchange/",
+          "kind": "news",
+          "title": "EU-Taiwan 6G Joint Workshop – Advancing EU-Taiwan Collaboration through Technical Exchange",
+          "date": "2026-09-22",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/eu-taiwan-6g-joint-workshop-advancing-eu-taiwan-collaboration-through-technical-exchange/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-path-launches-training-series-with-session-on-slice-management/",
+          "kind": "news",
+          "title": "6G-PATH Launches Training Series with Session on Slice Management",
+          "date": "2026-07-16",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-path-launches-training-series-with-session-on-slice-management/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-versus-venture-accelerator-deadline-has-been-extended-to-july-25/",
+          "kind": "news",
+          "title": "6G-VERSUS Venture Accelerator deadline has been extended to July 25!",
+          "date": "2026-07-16",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-versus-venture-accelerator-deadline-has-been-extended-to-july-25/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/register-for-the-6g-path-webinar-on-farming-smart-agriculture/",
+          "kind": "news",
+          "title": "Register for the 6G-PATH Webinar on Farming & Smart Agriculture",
+          "date": "2026-07-16",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/register-for-the-6g-path-webinar-on-farming-smart-agriculture/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/what-the-sns-ju-trials-pilots-brochure-n2-reveals-about-europes-6g-journey/",
+          "kind": "news",
+          "title": "What the SNS JU Trials & Pilots Brochure n°2 Reveals About Europe’s 6G Journey",
+          "date": "2026-06-26",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/what-the-sns-ju-trials-pilots-brochure-n2-reveals-about-europes-6g-journey/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/6g-goals-call-for-papers-semantic-communication-and-networking-workshop-at-the-17th-international-nof-2026/",
+          "kind": "news",
+          "title": "6G-GOALS Call for papers Semantic Communication and Networking Workshop at the 17th International NoF 2026",
+          "date": "2026-06-22",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/6g-goals-call-for-papers-semantic-communication-and-networking-workshop-at-the-17th-international-nof-2026/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        }
+      ],
+      "checked": "2026-12-09T03:46:50.468Z",
+      "error": ""
+    },
+    "crossref-history:radio:1": {
+      "records": [
+        {
+          "id": "10.1155/jece/2164804",
+          "kind": "paper",
+          "title": "Reliable Deep Learning–Assisted Spectrum Sensing for Cognitive Radio and 6G Wireless Networks",
+          "date": "2026-09-02",
+          "url": "https://doi.org/10.1155/jece/2164804",
+          "source": "Journal of Electrical and Computer Engineering",
+          "organization": "Wiley",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/s26113570",
+          "kind": "paper",
+          "title": "5G/6G Networks for Wireless Communication and IoT",
+          "date": "2026-06-04",
+          "url": "https://doi.org/10.3390/s26113570",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/s26082497",
+          "kind": "paper",
+          "title": "A Broader Survey on 6G Radio Resource Management",
+          "date": "2026-04-17",
+          "url": "https://doi.org/10.3390/s26082497",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.67518/ijadsms.vol.1.issue.3.2",
+          "kind": "paper",
+          "title": "The Role of 6G Technology in Next-Generation Wireless Communication",
+          "date": "2026-03-31",
+          "url": "https://doi.org/10.67518/ijadsms.vol.1.issue.3.2",
+          "source": "International Journal of Advanced Digital Systems and Multidisciplinary Studies",
+          "organization": "Learn eQuick",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.3390/app16073258",
+          "kind": "paper",
+          "title": "Antenna and Radio-Frequency Technologies for 5G and 6G Wireless Communications",
+          "date": "2026-03-27",
+          "url": "https://doi.org/10.3390/app16073258",
+          "source": "Applied Sciences",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.70593/deepsci.0202031",
+          "kind": "paper",
+          "title": "Artificial intelligence and machine learning in 6G wireless communication networks",
+          "date": "2026-03-27",
+          "url": "https://doi.org/10.70593/deepsci.0202031",
+          "source": "International Journal of Applied Resilience and Sustainability",
+          "organization": "Deep Science Publishing",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.63689/3005-3617.1076",
+          "kind": "paper",
+          "title": "Agentic AI in 6G Wireless Security: Methods, Applications, and Challenges",
+          "date": "2025-12-29",
+          "url": "https://doi.org/10.63689/3005-3617.1076",
+          "source": "Sustainable Machine Intelligence Journal",
+          "organization": "Sciences Force - DIGITAL COMMONS JOURNALS",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.36948/ijfmr.2025.v07i06.64678",
+          "kind": "paper",
+          "title": "Next-Generation Wireless Networks: The Vision of 6G",
+          "date": "2025-12-26",
+          "url": "https://doi.org/10.36948/ijfmr.2025.v07i06.64678",
+          "source": "International Journal For Multidisciplinary Research",
+          "organization": "International Journal for Multidisciplinary Research (IJFMR)",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.4218/etrij.2025-0033",
+          "kind": "paper",
+          "title": "Group reflection‐based reconfigurable intelligent surfaces assisted 6G wireless networks",
+          "date": "2025-12-17",
+          "url": "https://doi.org/10.4218/etrij.2025-0033",
+          "source": "ETRI Journal",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:48.105Z",
+      "error": ""
+    },
+    "crossref-history:radio:3": {
+      "records": [
+        {
+          "id": "10.24237/djes.2024.18202",
+          "kind": "paper",
+          "title": "FBMC and UFMC Multi-Waveform Design for 6G Wireless Networks",
+          "date": "2025-06-01",
+          "url": "https://doi.org/10.24237/djes.2024.18202",
+          "source": "Diyala Journal of Engineering Sciences",
+          "organization": "University of Diyala, College of Science",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1080/03772063.2025.2503345",
+          "kind": "paper",
+          "title": "Power Aware Dynamic Spectrum Assignment for 6G Wireless Systems",
+          "date": "2025-05-20",
+          "url": "https://doi.org/10.1080/03772063.2025.2503345",
+          "source": "IETE Journal of Research",
+          "organization": "Informa UK Limited",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1109/jlt.2024.3518115",
+          "kind": "paper",
+          "title": "Multi-User 6G Radio Access Networks: THz Fiber Wireless X-Haul of a Multi-Beam Millimeter Wave Antenna",
+          "date": "2025-04-01",
+          "url": "https://doi.org/10.1109/jlt.2024.3518115",
+          "source": "Journal of Lightwave Technology",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.52783/pst.1649",
+          "kind": "paper",
+          "title": "\" 6G Wireless Communication: Advancements in Signal Processing and AI Integration.\"",
+          "date": "2025-03-17",
+          "url": "https://doi.org/10.52783/pst.1649",
+          "source": "Power System Technology",
+          "organization": "Science Research Society",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.54389/lsbs7369",
+          "kind": "paper",
+          "title": "Intelligent Reflecting Surface for 6G Wireless Communication",
+          "date": "2025-02-28",
+          "url": "https://doi.org/10.54389/lsbs7369",
+          "source": "Journal of Advances in Engineering and Technology",
+          "organization": "Sri Lanka Institute of Information Technology",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.3390/computers14010015",
+          "kind": "paper",
+          "title": "A Comprehensive Exploration of 6G Wireless Communication Technologies",
+          "date": "2025-01-03",
+          "url": "https://doi.org/10.3390/computers14010015",
+          "source": "Computers",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.71465/ijictt57",
+          "kind": "paper",
+          "title": "NEXT-GENERATION WIRELESS NETWORKS: FROM 5G TO 6G IN ICT",
+          "date": "2024-12-31",
+          "url": "https://doi.org/10.71465/ijictt57",
+          "source": "International Journal of Information and Communication Technology Trends",
+          "organization": "Worldwide Educational Research Center",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s11235-024-01246-y",
+          "kind": "paper",
+          "title": "Optimized beamforming for multiuser massive MIMO 6G wireless networks",
+          "date": "2024-12-30",
+          "url": "https://doi.org/10.1007/s11235-024-01246-y",
+          "source": "Telecommunication Systems",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.52783/jisem.v10i1s.123",
+          "kind": "paper",
+          "title": "Evolution of Wireless Communication: From 5G to 6G",
+          "date": "2024-12-28",
+          "url": "https://doi.org/10.52783/jisem.v10i1s.123",
+          "source": "Journal of Information Systems Engineering and Management",
+          "organization": "Science Research Society",
+          "topics": [
+            "radio"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:51.594Z",
+      "error": ""
+    },
+    "crossref-history:radio:2": {
+      "records": [
+        {
+          "id": "10.38124/ijisrt/25oct150",
+          "kind": "paper",
+          "title": "The Race Towards 6G Wireless Networks: Importance, Technologies and Challenges",
+          "date": "2025-10-14",
+          "url": "https://doi.org/10.38124/ijisrt/25oct150",
+          "source": "International Journal of Innovative Science and Research Technology",
+          "organization": "International Journal of Innovative Science and Research Technology",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.58399/wqsf2637",
+          "kind": "paper",
+          "title": "6G Wireless Network Configuration: A Review",
+          "date": "2025-10-03",
+          "url": "https://doi.org/10.58399/wqsf2637",
+          "source": "Journal of High-Frequency Communication Technologies",
+          "organization": "Blue Martin Press",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.37391/ijeer.130301",
+          "kind": "paper",
+          "title": "Performance Analysis of Blockage Detection in 6G Wireless Networks",
+          "date": "2025-07-30",
+          "url": "https://doi.org/10.37391/ijeer.130301",
+          "source": "International Journal of Electrical and Electronics Research",
+          "organization": "FOREX Publication",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1007/s11432-024-4445-0",
+          "kind": "paper",
+          "title": "BUPTCMCC-6G-DataAI+: a generative channel dataset for 6G AI air-interface research",
+          "date": "2025-07-22",
+          "url": "https://doi.org/10.1007/s11432-024-4445-0",
+          "source": "Science China Information Sciences",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.58346/jowua.2025.i2.046",
+          "kind": "paper",
+          "title": "Multi-RAT Coordination Frameworks in 6G Wireless Architectures",
+          "date": "2025-06-30",
+          "url": "https://doi.org/10.58346/jowua.2025.i2.046",
+          "source": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+          "organization": "SASA Publications",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.55041/isjem04666",
+          "kind": "paper",
+          "title": "Antenna Technologies for 6G Wireless Communication: A Brief Review",
+          "date": "2025-06-27",
+          "url": "https://doi.org/10.55041/isjem04666",
+          "source": "International Scientific Journal of Engineering and Management",
+          "organization": "Edtech Publishers (OPC) Private Limited",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.1002/dac.70146",
+          "kind": "paper",
+          "title": "Emerging Technologies and Challenges to Move Towards 6G Wireless Network",
+          "date": "2025-06-25",
+          "url": "https://doi.org/10.1002/dac.70146",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "radio"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:49.483Z",
+      "error": ""
+    },
+    "crossref-history:thz:2": {
+      "records": [
+        {
+          "id": "10.1080/03772063.2025.2596929",
+          "kind": "paper",
+          "title": "Research on Absorptive/Reflective Terahertz 6G Communication Devices Based on Encoded Metasurfaces",
+          "date": "2025-12-08",
+          "url": "https://doi.org/10.1080/03772063.2025.2596929",
+          "source": "IETE Journal of Research",
+          "organization": "Informa UK Limited",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.65525/jaief.v1i2.9",
+          "kind": "paper",
+          "title": "Optimizing Spectrum Utilization in 6G Terahertz Communication: A Comprehensive Review",
+          "date": "2025-11-25",
+          "url": "https://doi.org/10.65525/jaief.v1i2.9",
+          "source": "Journal of Innovation and Advancement in Electronic Frontier",
+          "organization": "Swami Vivekananda University",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.4108/eetmca.8686",
+          "kind": "paper",
+          "title": "Secure and Robust AI-Driven Beamforming for Terahertz (THz) 6G Networks: A Federated Learning Approach",
+          "date": "2025-11-18",
+          "url": "https://doi.org/10.4108/eetmca.8686",
+          "source": "ICST Transactions on Mobile Communications and Applications",
+          "organization": "European Alliance for Innovation n.o.",
+          "topics": [
+            "radio",
+            "thz",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1038/s41467-025-64926-6",
+          "kind": "paper",
+          "title": "All-plasmonic sub-terahertz wireless communication link",
+          "date": "2025-11-13",
+          "url": "https://doi.org/10.1038/s41467-025-64926-6",
+          "source": "Nature Communications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/s25216717",
+          "kind": "paper",
+          "title": "Design and Performance Analysis of Sub-THz/THz Mini-Cluster Architectures for Dense Urban 5G/6G Networks",
+          "date": "2025-11-03",
+          "url": "https://doi.org/10.3390/s25216717",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.54209/elimensi.v3i03.394",
+          "kind": "paper",
+          "title": "Design of Reconfigurable Metasurface Antenna for 6G in  sub-THz band",
+          "date": "2025-09-30",
+          "url": "https://doi.org/10.54209/elimensi.v3i03.394",
+          "source": "Journal of Electrical Engineering",
+          "organization": "Cattleya Darmaya Fortuna",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.48084/etasr.11467",
+          "kind": "paper",
+          "title": "A High-Gain Array Antenna Design for 6G Terahertz Wireless Systems",
+          "date": "2025-08-02",
+          "url": "https://doi.org/10.48084/etasr.11467",
+          "source": "Engineering, Technology &amp; Applied Science Research",
+          "organization": "Engineering, Technology & Applied Science Research",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.12928/telkomnika.v23i4.26559",
+          "kind": "paper",
+          "title": "A novel-shaped THz MIMO antenna with high bandwidth for advanced 6G wireless application",
+          "date": "2025-08-01",
+          "url": "https://doi.org/10.12928/telkomnika.v23i4.26559",
+          "source": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+          "organization": "Universitas Ahmad Dahlan",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/opt6030034",
+          "kind": "paper",
+          "title": "Experimental Demonstration of Terahertz-Wave Signal Generation for 6G Communication Systems",
+          "date": "2025-07-28",
+          "url": "https://doi.org/10.3390/opt6030034",
+          "source": "Optics",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1021/acsami.5c06679",
+          "kind": "paper",
+          "title": "Colossal Intrinsic Phase-Shift in Broad sub-Terahertz Band Enabled by Magnetoelastic Coupling for 6G Communication Technology",
+          "date": "2025-07-16",
+          "url": "https://doi.org/10.1021/acsami.5c06679",
+          "source": "ACS Applied Materials &amp; Interfaces",
+          "organization": "American Chemical Society (ACS)",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.31838/njap/07.02.31",
+          "kind": "paper",
+          "title": "Design and Simulation of Terahertz Band Hardware Architecture for Ultra-Fast 6G Wireless Communication",
+          "date": "2025-07-01",
+          "url": "https://doi.org/10.31838/njap/07.02.31",
+          "source": "National Journal of Antennas and Propagation",
+          "organization": "SynthesisHub Advance Scientific Research",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:53.216Z",
+      "error": ""
+    },
+    "crossref-history:thz:3": {
+      "records": [
+        {
+          "id": "10.12928/telkomnika.v23i3.26526",
+          "kind": "paper",
+          "title": "A 6G THz MIMO antenna with high gain and wide bandwidth for high-speed wireless communication",
+          "date": "2025-06-01",
+          "url": "https://doi.org/10.12928/telkomnika.v23i3.26526",
+          "source": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+          "organization": "Universitas Ahmad Dahlan",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.12928/telkomnika.v23i3.26551",
+          "kind": "paper",
+          "title": "A multiband sub-6 THz patch antenna with high gain for IoT and 6G communication",
+          "date": "2025-06-01",
+          "url": "https://doi.org/10.12928/telkomnika.v23i3.26551",
+          "source": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+          "organization": "Universitas Ahmad Dahlan",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.22214/ijraset.2025.69864",
+          "kind": "paper",
+          "title": "Next-Generation 6G Wireless Networks: Challenges and Opportunities in Terahertz (THz) Communication and AI-Driven Signal Processing",
+          "date": "2025-04-30",
+          "url": "https://doi.org/10.22214/ijraset.2025.69864",
+          "source": "International Journal for Research in Applied Science and Engineering Technology",
+          "organization": "International Journal for Research in Applied Science and Engineering Technology",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.12928/telkomnika.v23i2.26553",
+          "kind": "paper",
+          "title": "Dual-band MIMO antenna for wideband THz communication in future 6G applications",
+          "date": "2025-04-01",
+          "url": "https://doi.org/10.12928/telkomnika.v23i2.26553",
+          "source": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+          "organization": "Universitas Ahmad Dahlan",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/electronics14050861",
+          "kind": "paper",
+          "title": "A Review of Circuits and Systems for Advanced Sub-THz Transceivers in Wireless Communication",
+          "date": "2025-02-21",
+          "url": "https://doi.org/10.3390/electronics14050861",
+          "source": "Electronics",
+          "organization": "MDPI AG",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1021/acsami.4c17606",
+          "kind": "paper",
+          "title": "Ultrathin Terahertz-Wave Absorber Based on Inorganic Materials for 6G Wireless Communications",
+          "date": "2025-01-30",
+          "url": "https://doi.org/10.1021/acsami.4c17606",
+          "source": "ACS Applied Materials &amp; Interfaces",
+          "organization": "American Chemical Society (ACS)",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.14445/23488379/ijeee-v11i12p137",
+          "kind": "paper",
+          "title": "Multi-slot Terahertz Triangular Shaped Antennas for 6G Communication System",
+          "date": "2024-12-31",
+          "url": "https://doi.org/10.14445/23488379/ijeee-v11i12p137",
+          "source": "International Journal of Electrical and Electronics Engineering",
+          "organization": "Seventh Sense Research Group Journals",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1002/lpor.202301082",
+          "kind": "paper",
+          "title": "QCL‐Based Cryogen‐Free THz Optical Wireless Communication Link",
+          "date": "2024-12-23",
+          "url": "https://doi.org/10.1002/lpor.202301082",
+          "source": "Laser &amp; Photonics Reviews",
+          "organization": "Wiley",
+          "topics": [
+            "thz"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:54.848Z",
+      "error": ""
+    },
+    "crossref-history:thz:1": {
+      "records": [
+        {
+          "id": "10.25258/ijddt.16.52s.128",
+          "kind": "paper",
+          "title": "COMPREHENSIVE TERAHERTZ (THZ) LINK-BUDGET MODELING AND ATMOSPHERIC-AWARE PROPAGATION ANALYSIS FOR HIGH-FREQUENCY 6G WIRELESS COMMUNICATION SYSTEMS",
+          "date": "2026-06-11",
+          "url": "https://doi.org/10.25258/ijddt.16.52s.128",
+          "source": "International Journal of Drug Delivery Technology",
+          "organization": "Dr. Yashwant Research Labs Pvt. Ltd.",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1038/s41467-026-69186-6",
+          "kind": "paper",
+          "title": "High-speed graphene-based sub-terahertz receivers enabling wireless communications for 6G and beyond",
+          "date": "2026-03-25",
+          "url": "https://doi.org/10.1038/s41467-026-69186-6",
+          "source": "Nature Communications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.1155/mmce/4182699",
+          "kind": "paper",
+          "title": "Micro‐Fabricated THz Antenna for Short‐Range Wireless Communication",
+          "date": "2026-03-22",
+          "url": "https://doi.org/10.1155/mmce/4182699",
+          "source": "International Journal of RF and Microwave Computer-Aided Engineering",
+          "organization": "Wiley",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
+          "id": "10.3390/s26051575",
+          "kind": "paper",
+          "title": "Photonic Terahertz for 6G Communication",
+          "date": "2026-03-02",
+          "url": "https://doi.org/10.3390/s26051575",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.21917/ijct.2026.0560",
+          "kind": "paper",
+          "title": "RAY-TRACING-BASED MODELLING AND CHARACTERIZATION OF TERAHERTZ CHANNELS FOR 6G WIRELESS COMMUNICATIONS",
+          "date": "2026-03-01",
+          "url": "https://doi.org/10.21917/ijct.2026.0560",
+          "source": "ICTACT Journal on Communication Technology",
+          "organization": "ICT Academy",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
+          "id": "10.26866/jees.2026.1.r.342",
+          "kind": "paper",
+          "title": "Sub-THz Polarization-Dependent Beam-Steerable Metasurface Antenna-in-Package for 6G Communication Constructed Using an LTCC Process",
+          "date": "2026-01-31",
+          "url": "https://doi.org/10.26866/jees.2026.1.r.342",
+          "source": "Journal of Electromagnetic Engineering and Science",
+          "organization": "Korean Institute of Electromagnetic Engineering and Science - English",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.15866/irecap.v15i6.26759",
+          "kind": "paper",
+          "title": "Integrating MIMO Innovations and AI for 6G Sub-Terahertz Communication: a Comparative Study",
+          "date": "2025-12-31",
+          "url": "https://doi.org/10.15866/irecap.v15i6.26759",
+          "source": "International Journal on Communications Antenna and Propagation (IRECAP)",
+          "organization": "Praise Worthy Prize",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:55.680Z",
+      "error": ""
+    },
+    "crossref-history:ris:1": {
+      "records": [
+        {
+          "id": "10.51584/ijrias.2026.11110134",
+          "kind": "paper",
+          "title": "Secure Embedded AI for Reconfigurable Intelligent Surfaces (RIS) in 6G networks.",
+          "date": "2026-12-02",
+          "url": "https://doi.org/10.51584/ijrias.2026.11110134",
+          "source": "International Journal of Research and Innovation in Applied Science",
+          "organization": "RSIS International",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1017/s1759078726103341",
+          "kind": "paper",
+          "title": "6G upper mid-band independently controllable dual-polarized reconfigurable intelligent surface (RIS)",
+          "date": "2026-06-08",
+          "url": "https://doi.org/10.1017/s1759078726103341",
+          "source": "International Journal of Microwave and Wireless Technologies",
+          "organization": "Cambridge University Press (CUP)",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-55292-4",
+          "kind": "paper",
+          "title": "Radar-assisted wireless sensor communications using frequency-modulated reconfigurable intelligent surfaces",
+          "date": "2026-05-27",
+          "url": "https://doi.org/10.1038/s41598-026-55292-4",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s11760-026-05172-1",
+          "kind": "paper",
+          "title": "Spectrum sensing using reconfigurable intelligent surfaces (RIS) with thermal energy harvesting",
+          "date": "2026-04-17",
+          "url": "https://doi.org/10.1007/s11760-026-05172-1",
+          "source": "Signal, Image and Video Processing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.64388/irev9i8-1714090",
+          "kind": "paper",
+          "title": "RIS-Assisted Intelligent Beamforming for Reliable Terahertz Transmission in 6G Networks",
+          "date": "2026-03-26",
+          "url": "https://doi.org/10.64388/irev9i8-1714090",
+          "source": "Iconic Research and Engineering Journals",
+          "organization": "Iconic Digital Lab",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.59247/csol.v4i1.276",
+          "kind": "paper",
+          "title": "A Hybrid Quantum-Classical Optimization Model for Reconfigurable Intelligent Surfaces  in 6G Networks",
+          "date": "2026-03-15",
+          "url": "https://doi.org/10.59247/csol.v4i1.276",
+          "source": "Control Systems and Optimization Letters",
+          "organization": "Peneliti Teknologi Teknik Indonesia",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-025-31131-w",
+          "kind": "paper",
+          "title": "Improving QoS for streaming data transmission over 6G networks using reconfigurable intelligent surfaces (RIS)",
+          "date": "2026-02-04",
+          "url": "https://doi.org/10.1038/s41598-025-31131-w",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.21608/sceee.2025.358570.1067",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surfaces: Revolutionizing Wireless Network Design",
+          "date": "2026-01-01",
+          "url": "https://doi.org/10.21608/sceee.2025.358570.1067",
+          "source": "Suez Canal Engineering, Energy and Environmental Science",
+          "organization": "Egyptian Knowledge Bank",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.62051/7x57v721",
+          "kind": "paper",
+          "title": "Corresponding Author Reconfigurable Intelligent Surfaces (RIS) for Energy-Efficient 6G Networks: Design, Optimization, and Applications",
+          "date": "2025-12-25",
+          "url": "https://doi.org/10.62051/7x57v721",
+          "source": "Transactions on Computer Science and Intelligent Systems Research",
+          "organization": "Warwick Evans Publishing",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.4218/etrij.2025-0033",
+          "kind": "paper",
+          "title": "Group reflection‐based reconfigurable intelligent surfaces assisted 6G wireless networks",
+          "date": "2025-12-17",
+          "url": "https://doi.org/10.4218/etrij.2025-0033",
+          "source": "ETRI Journal",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:57.477Z",
+      "error": ""
+    },
+    "crossref-history:ris:3": {
+      "records": [
+        {
+          "id": "10.1038/s41598-025-03468-9",
+          "kind": "paper",
+          "title": "The effect of intelligent reflecting surfaces on spectral efficiency in 6G wireless systems",
+          "date": "2025-06-02",
+          "url": "https://doi.org/10.1038/s41598-025-03468-9",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1002/ett.70164",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surfaces (RIS) and Their Role in Next‐Generation Wireless Networks: An Overview",
+          "date": "2025-05-21",
+          "url": "https://doi.org/10.1002/ett.70164",
+          "source": "Transactions on Emerging Telecommunications Technologies",
+          "organization": "Wiley",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1002/ett.70163",
+          "kind": "paper",
+          "title": "Leveraging Active and Nearly Passive Reconfigurable Intelligent Surfaces Using Deep Learning Algorithm for 6G Wireless Networks",
+          "date": "2025-05-19",
+          "url": "https://doi.org/10.1002/ett.70163",
+          "source": "Transactions on Emerging Telecommunications Technologies",
+          "organization": "Wiley",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s12243-025-01095-z",
+          "kind": "paper",
+          "title": "Reconfigurable intelligent surfaces (RIS) using NOMA with energy harvesting from vibrations for 6G",
+          "date": "2025-04-29",
+          "url": "https://doi.org/10.1007/s12243-025-01095-z",
+          "source": "Annals of Telecommunications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.15598/aeee.v23i1.240809",
+          "kind": "paper",
+          "title": "Enabling D2D Transmission Mode of Reconfigurable Intelligent Surfaces Aided in Wireless NOMA System",
+          "date": "2025-03-31",
+          "url": "https://doi.org/10.15598/aeee.v23i1.240809",
+          "source": "Advances in Electrical and Electronic Engineering",
+          "organization": "VSB - Technical University of Ostrava",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s11760-025-03996-x",
+          "kind": "paper",
+          "title": "Reconfigurable intelligent surfaces (RIS) using NOMA with thermal energy harvesting",
+          "date": "2025-03-28",
+          "url": "https://doi.org/10.1007/s11760-025-03996-x",
+          "source": "Signal, Image and Video Processing",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1002/dac.6067",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surfaces for Cost‐Effective Localization and Secure Communication in Wireless Sensor Networks",
+          "date": "2025-03-23",
+          "url": "https://doi.org/10.1002/dac.6067",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.3390/app15063252",
+          "kind": "paper",
+          "title": "6G Wireless Communications and Artificial Intelligence-Controlled Reconfigurable Intelligent Surfaces: From Supervised to Federated Learning",
+          "date": "2025-03-17",
+          "url": "https://doi.org/10.3390/app15063252",
+          "source": "Applied Sciences",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "ris",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.30574/wjarr.2025.25.2.0570",
+          "kind": "paper",
+          "title": "6G wireless networks and terahertz communications: Intelligent reflecting surfaces, MIMO, and Energy-Efficient IoT architectures",
+          "date": "2025-02-28",
+          "url": "https://doi.org/10.30574/wjarr.2025.25.2.0570",
+          "source": "World Journal of Advanced Research and Reviews",
+          "organization": "GSC Online Press",
+          "topics": [
+            "radio",
+            "thz",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.54389/lsbs7369",
+          "kind": "paper",
+          "title": "Intelligent Reflecting Surface for 6G Wireless Communication",
+          "date": "2025-02-28",
+          "url": "https://doi.org/10.54389/lsbs7369",
+          "source": "Journal of Advances in Engineering and Technology",
+          "organization": "Sri Lanka Institute of Information Technology",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1002/dac.70026",
+          "kind": "paper",
+          "title": "Impact of Metaheuristic Optimization Algorithms on Wireless Network Coverage Enhancement With Reconfigurable Intelligent Surfaces",
+          "date": "2025-02-16",
+          "url": "https://doi.org/10.1002/dac.70026",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.32985/ijeces.16.2.8",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surfaces in 6G mMIMO NOMA Networks",
+          "date": "2025-02-06",
+          "url": "https://doi.org/10.32985/ijeces.16.2.8",
+          "source": "International journal of electrical and computer engineering systems",
+          "organization": "Faculty of Electrical Engineering, Computer Science and Information Technology Osijek",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1080/00207217.2025.2450749",
+          "kind": "paper",
+          "title": "Wireless power transfer empowered by reconfigurable intelligent surfaces",
+          "date": "2025-01-16",
+          "url": "https://doi.org/10.1080/00207217.2025.2450749",
+          "source": "International Journal of Electronics",
+          "organization": "Informa UK Limited",
+          "topics": [
+            "ris"
+          ]
+        },
+        {
+          "id": "10.55041/ijsrem17080",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surfaces for RF Signal Enhancement in 5G and 6G Wireless Networks",
+          "date": "2024-12-27",
+          "url": "https://doi.org/10.55041/ijsrem17080",
+          "source": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+          "organization": "Edtech Publishers (OPC) Private Limited",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:01.993Z",
+      "error": ""
+    },
+    "crossref-history:ai:1": {
+      "records": [
+        {
+          "id": "10.1051/itmconf/20269101035",
+          "kind": "paper",
+          "title": "AI-native 6G Network based on Large Language Model (LLM)",
+          "date": "2026-09-24",
+          "url": "https://doi.org/10.1051/itmconf/20269101035",
+          "source": "ITM Web of Conferences",
+          "organization": "EDP Sciences",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.70593/deepsci.0202031",
+          "kind": "paper",
+          "title": "Artificial intelligence and machine learning in 6G wireless communication networks",
+          "date": "2026-03-27",
+          "url": "https://doi.org/10.70593/deepsci.0202031",
+          "source": "International Journal of Applied Resilience and Sustainability",
+          "organization": "Deep Science Publishing",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.64388/irev9i8-1714088",
+          "kind": "paper",
+          "title": "AI-Native Self-Optimizing Architectures for Ultra-Reliable 6G Wireless Networks",
+          "date": "2026-03-26",
+          "url": "https://doi.org/10.64388/irev9i8-1714088",
+          "source": "Iconic Research and Engineering Journals",
+          "organization": "Iconic Digital Lab",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:46:59.222Z",
+      "error": ""
+    },
+    "crossref-history:ris:2": {
+      "error": "HTTP 429"
+    },
+    "crossref-history:ai:3": {
+      "records": [
+        {
+          "id": "10.1021/acsomega.4c11669",
+          "kind": "paper",
+          "title": "Machine Learning Empowered a Graphical User Interface on Native Fluorescence to Predict Breast Cancer",
+          "date": "2025-05-14",
+          "url": "https://doi.org/10.1021/acsomega.4c11669",
+          "source": "ACS Omega",
+          "organization": "American Chemical Society (ACS)",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.54254/2755-2721/2025.22279",
+          "kind": "paper",
+          "title": "AI and Machine Learning Approaches to Adaptive Signal Processing in Future Wireless Networks",
+          "date": "2025-04-24",
+          "url": "https://doi.org/10.54254/2755-2721/2025.22279",
+          "source": "Applied and Computational Engineering",
+          "organization": "EWA Publishing",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.33899/jeh.2025.187242",
+          "kind": "paper",
+          "title": "Using AI-Powered Machine Learning Model to Measure\n   Air Quality Index (AirQ AI)",
+          "date": "2025-04-01",
+          "url": "https://doi.org/10.33899/jeh.2025.187242",
+          "source": "Journal of Education for the Humanities",
+          "organization": "University of Mosul",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.66838/sauc.6565",
+          "kind": "paper",
+          "title": "AI-Native Network Slicing and Resource Allocation in 6G Wireless Networks",
+          "date": "2025-03-31",
+          "url": "https://doi.org/10.66838/sauc.6565",
+          "source": "Street Art &amp; Urban Creativity",
+          "organization": "Global Edge Printers and Publishers",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.63397/iscsitr-ijsraiml_06_02_002",
+          "kind": "paper",
+          "title": "Cloud-Native AI: Challenges and Innovations in Deploying Large-Scale Machine Learning Models",
+          "date": "2025-03-21",
+          "url": "https://doi.org/10.63397/iscsitr-ijsraiml_06_02_002",
+          "source": "ISCSITR - INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
+          "organization": "International Society for Computer Science and Information Technology Research (ISCSITR)",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.48175/ijarsct-23056",
+          "kind": "paper",
+          "title": "Data Science, AI, Machine Learning",
+          "date": "2025-01-22",
+          "url": "https://doi.org/10.48175/ijarsct-23056",
+          "source": "International Journal of Advanced Research in Science, Communication and Technology",
+          "organization": "Naksh Solutions",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.1029/2024ea003942",
+          "kind": "paper",
+          "title": "Enhanced Forecasting and Assessment of Urban Air Quality by an Automated Machine Learning System: The AI‐Air",
+          "date": "2025-01-21",
+          "url": "https://doi.org/10.1029/2024ea003942",
+          "source": "Earth and Space Science",
+          "organization": "American Geophysical Union (AGU)",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "10.70179/jhbcj508",
+          "kind": "paper",
+          "title": "Machine Learning-Driven Optimization in 6G Telecommunications: The Role of Intelligent Wireless and Semiconductor Innovation",
+          "date": "2024-12-22",
+          "url": "https://doi.org/10.70179/jhbcj508",
+          "source": "Global Research and Development Journals",
+          "organization": "Sadguru Journals",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:02.699Z",
+      "error": ""
+    },
+    "crossref-history:ai:2": {
+      "records": [
+        {
+          "id": "10.22214/ijraset.2025.75641",
+          "kind": "paper",
+          "title": "Machine Learning for 6G Wireless Networks: Paradigms, Enablers, and the Pursuit of AI-Native Trustworthiness",
+          "date": "2025-11-30",
+          "url": "https://doi.org/10.22214/ijraset.2025.75641",
+          "source": "International Journal for Research in Applied Science and Engineering Technology",
+          "organization": "International Journal for Research in Applied Science and Engineering Technology",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.3390/s25237206",
+          "kind": "paper",
+          "title": "AI-Native PHY-Layer in 6G Orchestrated Spectrum-Aware Networks",
+          "date": "2025-11-26",
+          "url": "https://doi.org/10.3390/s25237206",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.4108/eettti.10497",
+          "kind": "paper",
+          "title": "Overview of Quantum Machine Learning for 6G",
+          "date": "2025-11-20",
+          "url": "https://doi.org/10.4108/eettti.10497",
+          "source": "EAI Endorsed Transactions on Tourism, Technology and Intelligence",
+          "organization": "European Alliance for Innovation n.o.",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.5121/ijcsit.2025.17502",
+          "kind": "paper",
+          "title": "AI-NATIVE WIRELESS NETWORKS: TRANSFORMING CONNECTIVITY, EFFICIENCY, AND AUTONOMY FOR 5G/6G AND BEYOND",
+          "date": "2025-10-28",
+          "url": "https://doi.org/10.5121/ijcsit.2025.17502",
+          "source": "International Journal of Computer Science and Information Technology",
+          "organization": "Academy and Industry Research Collaboration Center (AIRCC)",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.21917/ijct.2025.0539",
+          "kind": "paper",
+          "title": "AI POWER ALLOCATION AND USER FAIRNESS IN 6G NOMA NETWORKS USING MACHINE LEARNING",
+          "date": "2025-09-01",
+          "url": "https://doi.org/10.21917/ijct.2025.0539",
+          "source": "ICTACT Journal on Communication Technology",
+          "organization": "ICT Academy",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.14419/2v89xw95",
+          "kind": "paper",
+          "title": "The Role of Machine Learning in 6G Wireless Networks: A Comprehensive Overview",
+          "date": "2025-08-27",
+          "url": "https://doi.org/10.14419/2v89xw95",
+          "source": "International Journal of Basic and Applied Sciences",
+          "organization": "Science Publishing Corporation",
+          "topics": [
+            "radio",
+            "ai"
+          ]
+        },
+        {
+          "id": "10.63374/qitp-ijcs_05_01_005",
+          "kind": "paper",
+          "title": "Cloud-Native AI: Challenges and Innovations in Deploying Large-Scale Machine Learning Models",
+          "date": "2025-06-25",
+          "url": "https://doi.org/10.63374/qitp-ijcs_05_01_005",
+          "source": "QIT Press - International Journal of Computer Science",
+          "organization": "Quality Institute of Technology (QIT) Press",
+          "topics": [
+            "ai"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:00.592Z",
+      "error": ""
+    },
+    "crossref-history:isac:2": {
+      "records": [
+        {
+          "id": "10.1109/jiot.2025.3610631",
+          "kind": "paper",
+          "title": "Low-Latency ISAC Optimization for 6G V2X",
+          "date": "2025-12-01",
+          "url": "https://doi.org/10.1109/jiot.2025.3610631",
+          "source": "IEEE Internet of Things Journal",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.3390/signals6040051",
+          "kind": "paper",
+          "title": "Convergence of Integrated Sensing and Communication (ISAC) and Digital-Twin Technologies in Healthcare Systems: A Comprehensive Review",
+          "date": "2025-09-29",
+          "url": "https://doi.org/10.3390/signals6040051",
+          "source": "Signals",
+          "organization": "MDPI AG",
+          "topics": [
+            "isac"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:05.025Z",
+      "error": ""
+    },
+    "crossref-history:isac:3": {
+      "records": [
+        {
+          "id": "10.1002/dac.70014",
+          "kind": "paper",
+          "title": "Integrated Sensing and Communication in Next‐Generation Wireless Networks: Insights and Trends",
+          "date": "2025-02-17",
+          "url": "https://doi.org/10.1002/dac.70014",
+          "source": "International Journal of Communication Systems",
+          "organization": "Wiley",
+          "topics": [
+            "isac"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:07.572Z",
+      "error": ""
+    },
+    "crossref-history:isac:1": {
+      "records": [
+        {
+          "id": "10.1051/itmconf/20269202007",
+          "kind": "paper",
+          "title": "Exploring How Generative AI Optimizes and Applies to 6G Integrated Sensing and Communication",
+          "date": "2026-10-15",
+          "url": "https://doi.org/10.1051/itmconf/20269202007",
+          "source": "ITM Web of Conferences",
+          "organization": "EDP Sciences",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1051/itmconf/20269101025",
+          "kind": "paper",
+          "title": "Spectrum Management Technology for 6G Integrated Sensing and Communication",
+          "date": "2026-09-24",
+          "url": "https://doi.org/10.1051/itmconf/20269101025",
+          "source": "ITM Web of Conferences",
+          "organization": "EDP Sciences",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.1515/joc-2026-0007",
+          "kind": "paper",
+          "title": "Optical integrated sensing and communication (O-ISAC): a unified framework for 6G and AI-Powered intelligent networks",
+          "date": "2026-02-03",
+          "url": "https://doi.org/10.1515/joc-2026-0007",
+          "source": "Journal of Optical Communications",
+          "organization": "Walter de Gruyter GmbH",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:07.156Z",
+      "error": ""
+    },
+    "crossref-history:quantum:2": {
+      "records": [
+        {
+          "id": "10.2478/qic-2025-0027",
+          "kind": "paper",
+          "title": "Twin-Field Quantum Network Coding for Multi-Party Key Distribution",
+          "date": "2025-12-31",
+          "url": "https://doi.org/10.2478/qic-2025-0027",
+          "source": "Quantum Information &amp; Computation",
+          "organization": "Cerebration Science Publishing Co., Limited",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1080/09747338.2025.2595014",
+          "kind": "paper",
+          "title": "Quantum Key Distribution and Applications",
+          "date": "2025-12-02",
+          "url": "https://doi.org/10.1080/09747338.2025.2595014",
+          "source": "IETE Journal of Education",
+          "organization": "Informa UK Limited",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1142/s0218126626420053",
+          "kind": "paper",
+          "title": "AI-Driven Secure Network Optimization in 6G Telecommunications: Leveraging Blockchain and Quantum Key Distribution",
+          "date": "2025-11-29",
+          "url": "https://doi.org/10.1142/s0218126626420053",
+          "source": "Journal of Circuits, Systems and Computers",
+          "organization": "World Scientific Pub Co Pte Ltd",
+          "topics": [
+            "radio",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1109/jlt.2025.3606640",
+          "kind": "paper",
+          "title": "Availability-Aware Key Service With Dedicated Path Protection in Quantum Key Distribution Optical Networks",
+          "date": "2025-11-15",
+          "url": "https://doi.org/10.1109/jlt.2025.3606640",
+          "source": "Journal of Lightwave Technology",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s44287-025-00238-7",
+          "kind": "paper",
+          "title": "Towards global quantum key distribution",
+          "date": "2025-11-12",
+          "url": "https://doi.org/10.1038/s44287-025-00238-7",
+          "source": "Nature Reviews Electrical Engineering",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1367-2630/ae1864",
+          "kind": "paper",
+          "title": "Ad-hoc hybrid-heterogeneous metropolitan-range quantum key distribution network",
+          "date": "2025-11-10",
+          "url": "https://doi.org/10.1088/1367-2630/ae1864",
+          "source": "New Journal of Physics",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1742-6596/3134/1/012004",
+          "kind": "paper",
+          "title": "Review of Quantum Key Distribution on Passive Optical Networks",
+          "date": "2025-11-01",
+          "url": "https://doi.org/10.1088/1742-6596/3134/1/012004",
+          "source": "Journal of Physics: Conference Series",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/oe.562406",
+          "kind": "paper",
+          "title": "Optical-pumping attack on a quantum key distribution laser source",
+          "date": "2025-10-29",
+          "url": "https://doi.org/10.1364/oe.562406",
+          "source": "Optics Express",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/optica.567089",
+          "kind": "paper",
+          "title": "OFDM-based quantum key distribution access network reaching Nyquist limits",
+          "date": "2025-10-16",
+          "url": "https://doi.org/10.1364/optica.567089",
+          "source": "Optica",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.70080/2790-7732.1058",
+          "kind": "paper",
+          "title": "Enhancing 6G Network Security with Quantum Key Distribution: A Comprehensive Review",
+          "date": "2025-10-04",
+          "url": "https://doi.org/10.70080/2790-7732.1058",
+          "source": "Al-Esraa University College Journal for Engineering Sciences",
+          "organization": "Al-Esraa University",
+          "topics": [
+            "radio",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1140/epjqt/s40507-025-00412-8",
+          "kind": "paper",
+          "title": "Correction: Estimating the link budget of satellite-based Quantum Key Distribution (QKD) for uplink transmission through the atmosphere",
+          "date": "2025-09-16",
+          "url": "https://doi.org/10.1140/epjqt/s40507-025-00412-8",
+          "source": "EPJ Quantum Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/e27090950",
+          "kind": "paper",
+          "title": "Advances of Quantum Key Distribution and Network Nonlocality",
+          "date": "2025-09-13",
+          "url": "https://doi.org/10.3390/e27090950",
+          "source": "Entropy",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1080/09500340.2025.2551280",
+          "kind": "paper",
+          "title": "Graph attention network-based resource assignment in quantum key distribution optical communication systems",
+          "date": "2025-09-02",
+          "url": "https://doi.org/10.1080/09500340.2025.2551280",
+          "source": "Journal of Modern Optics",
+          "organization": "Informa UK Limited",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-025-13508-z",
+          "kind": "paper",
+          "title": "Decoherence-assisted quantum key distribution",
+          "date": "2025-08-25",
+          "url": "https://doi.org/10.1038/s41598-025-13508-z",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41534-025-01088-9",
+          "kind": "paper",
+          "title": "Quantum key distribution as a quantum machine learning task",
+          "date": "2025-08-12",
+          "url": "https://doi.org/10.1038/s41534-025-01088-9",
+          "source": "npj Quantum Information",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "ai",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1140/epjqt/s40507-025-00390-x",
+          "kind": "paper",
+          "title": "Optical ground station diversity for satellite quantum key distribution in Ireland",
+          "date": "2025-08-04",
+          "url": "https://doi.org/10.1140/epjqt/s40507-025-00390-x",
+          "source": "EPJ Quantum Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1109/jiot.2025.3571831",
+          "kind": "paper",
+          "title": "Computation and Key Distribution Equilibrium for Virtual Optical Network Embedding Over Elastic Optical Networks Integrated With Quantum Key Distribution",
+          "date": "2025-08-01",
+          "url": "https://doi.org/10.1109/jiot.2025.3571831",
+          "source": "IEEE Internet of Things Journal",
+          "organization": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.547793",
+          "kind": "paper",
+          "title": "Decentralized key distribution versus on-demand relaying for QKD networks",
+          "date": "2025-07-24",
+          "url": "https://doi.org/10.1364/jocn.547793",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.58496/bjn/2025/007",
+          "kind": "paper",
+          "title": "Advanced 6G Network Protection Using Quantum Key Distribution: A Systematic Review",
+          "date": "2025-07-14",
+          "url": "https://doi.org/10.58496/bjn/2025/007",
+          "source": "Babylonian Journal of Networking",
+          "organization": "Mesopotamian Academic Press",
+          "topics": [
+            "radio",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/368v-t34p",
+          "kind": "paper",
+          "title": "Broadband optical time-domain reflectometry for security analysis of quantum key distribution",
+          "date": "2025-07-07",
+          "url": "https://doi.org/10.1103/368v-t34p",
+          "source": "Physical Review Applied",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/physics.18.126",
+          "kind": "paper",
+          "title": "Quantum Dots For Reliable Quantum Key Distribution",
+          "date": "2025-06-27",
+          "url": "https://doi.org/10.1103/physics.18.126",
+          "source": "Physics",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/photonics12070645",
+          "kind": "paper",
+          "title": "Dynamic Security-Aware Resource Allocation in Quantum Key Distribution-Enabled Optical Networks",
+          "date": "2025-06-25",
+          "url": "https://doi.org/10.3390/photonics12070645",
+          "source": "Photonics",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:08.965Z",
+      "error": ""
+    },
+    "crossref-history:quantum:3": {
+      "records": [
+        {
+          "id": "10.1049/qtc2.70017",
+          "kind": "paper",
+          "title": "Quantum Key Distribution‐Adaptation‐Based Security Enhancement of Software‐Defined Optical Network via Dynamic Quantum Resource Management",
+          "date": "2025-09-30",
+          "url": "https://doi.org/10.1049/qtc2.70017",
+          "source": "IET Quantum Communication",
+          "organization": "Institution of Engineering and Technology (IET)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1002/qute.202500135",
+          "kind": "paper",
+          "title": "Dynamic Continuous Variable Quantum Key Distribution for Securing a Future Global Quantum Network",
+          "date": "2025-06-11",
+          "url": "https://doi.org/10.1002/qute.202500135",
+          "source": "Advanced Quantum Technologies",
+          "organization": "Wiley",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41534-025-01052-7",
+          "kind": "paper",
+          "title": "A measurement-device-independent quantum key distribution network using optical frequency comb",
+          "date": "2025-06-09",
+          "url": "https://doi.org/10.1038/s41534-025-01052-7",
+          "source": "npj Quantum Information",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/physrevlett.134.230801",
+          "kind": "paper",
+          "title": "Ultrabright Entanglement Based Quantum Key Distribution over a 404 km Optical Fiber",
+          "date": "2025-06-09",
+          "url": "https://doi.org/10.1103/physrevlett.134.230801",
+          "source": "Physical Review Letters",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1063/5.0273173",
+          "kind": "paper",
+          "title": "Quantum key distribution using unknown quantum states",
+          "date": "2025-06-03",
+          "url": "https://doi.org/10.1063/5.0273173",
+          "source": "AIP Advances",
+          "organization": "AIP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.553771",
+          "kind": "paper",
+          "title": "Continuous variable QKD in flexible optical networks for future quantum secure connectivity",
+          "date": "2025-05-22",
+          "url": "https://doi.org/10.1364/jocn.553771",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1145/3730575",
+          "kind": "paper",
+          "title": "Quantum Key Distribution Networks - Key Management: A Survey",
+          "date": "2025-05-07",
+          "url": "https://doi.org/10.1145/3730575",
+          "source": "ACM Computing Surveys",
+          "organization": "Association for Computing Machinery (ACM)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.38124/ijisrt/25feb845",
+          "kind": "paper",
+          "title": "Security and Efficiency in Quantum Key Distribution - A Comparative Analysis of Modern  QKD Protocols",
+          "date": "2025-04-28",
+          "url": "https://doi.org/10.38124/ijisrt/25feb845",
+          "source": "International Journal of Innovative Science and Research Technology",
+          "organization": "International Journal of Innovative Science and Research Technology",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/photonics12050418",
+          "kind": "paper",
+          "title": "Optical Link Design for Quantum Key Distribution-Integrated Optical Access Networks",
+          "date": "2025-04-27",
+          "url": "https://doi.org/10.3390/photonics12050418",
+          "source": "Photonics",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.54254/2755-2721/2025.21874",
+          "kind": "paper",
+          "title": "Integration of Quantum Key Distribution in 6G Passive WDM Optical Fronthaul Architecture",
+          "date": "2025-04-07",
+          "url": "https://doi.org/10.54254/2755-2721/2025.21874",
+          "source": "Applied and Computational Engineering",
+          "organization": "EWA Publishing",
+          "topics": [
+            "radio",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1742-6596/2980/1/012038",
+          "kind": "paper",
+          "title": "Development of Quantum Key Distribution (QKD) with E91 Protocol for Future Secure Quantum Networks",
+          "date": "2025-04-01",
+          "url": "https://doi.org/10.1088/1742-6596/2980/1/012038",
+          "source": "Journal of Physics: Conference Series",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/sym17040521",
+          "kind": "paper",
+          "title": "Loop-Back Quantum Key Distribution (QKD) for Secure and Scalable Multi-Node Quantum Networks",
+          "date": "2025-03-30",
+          "url": "https://doi.org/10.3390/sym17040521",
+          "source": "Symmetry",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.55606/jitek.v5i1.5765",
+          "kind": "paper",
+          "title": "Quantum Key Distribution (QKD) as a Wireless Telecommunications Security Solution",
+          "date": "2025-03-30",
+          "url": "https://doi.org/10.55606/jitek.v5i1.5765",
+          "source": "Jurnal Informatika Dan Tekonologi Komputer (JITEK)",
+          "organization": "Politeknik Pratama Purwokerto",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.3390/bdcc9040076",
+          "kind": "paper",
+          "title": "A Quantum Key Distribution Routing Scheme for a Zero-Trust QKD Network System: A Moving Target Defense Approach",
+          "date": "2025-03-26",
+          "url": "https://doi.org/10.3390/bdcc9040076",
+          "source": "Big Data and Cognitive Computing",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/physreva.111.022631",
+          "kind": "paper",
+          "title": "Quantum Chernoff divergence in advantage distillation for quantum key distribution and device-independent quantum key distribution",
+          "date": "2025-02-27",
+          "url": "https://doi.org/10.1103/physreva.111.022631",
+          "source": "Physical Review A",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.56294/dm2025202",
+          "kind": "paper",
+          "title": "Quantum Key Distribution For Enabling Secure Network  Function Vitalization Orchestration Over A Network",
+          "date": "2025-02-14",
+          "url": "https://doi.org/10.56294/dm2025202",
+          "source": "Data and Metadata",
+          "organization": "A & G Editor",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1140/epjqt/s40507-025-00319-4",
+          "kind": "paper",
+          "title": "Key reconciliation protocol for quantum key distribution",
+          "date": "2025-02-10",
+          "url": "https://doi.org/10.1140/epjqt/s40507-025-00319-4",
+          "source": "EPJ Quantum Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.542054",
+          "kind": "paper",
+          "title": "Comparison of distributed and centralized quantum key management systems for meshed QKD networks",
+          "date": "2025-01-30",
+          "url": "https://doi.org/10.1364/jocn.542054",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:10.239Z",
+      "error": ""
+    },
+    "crossref-history:quantum:1": {
+      "records": [
+        {
+          "id": "10.3103/s0027134926700335",
+          "kind": "paper",
+          "title": "Optical Simulator for Quantum Key Distribution",
+          "date": "2026-06-23",
+          "url": "https://doi.org/10.3103/s0027134926700335",
+          "source": "Moscow University Physics Bulletin",
+          "organization": "Allerton Press",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.56726/irjmets99491",
+          "kind": "paper",
+          "title": "Implementation of Entanglement-Based Quantum Key Distribution (QKD) in 6G Communication Infrastructures  For un-intrudable  network",
+          "date": "2026-05-30",
+          "url": "https://doi.org/10.56726/irjmets99491",
+          "source": "International Research Journal of Modernization in Engineering Technology &amp; Science",
+          "organization": "International Research Journal of Modernization in Engineering Technology and Science",
+          "topics": [
+            "radio",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.54392/irjmt26326",
+          "kind": "paper",
+          "title": "Quantum Key Distribution (QKD) Enabled Secure Model Update Exchange in Federated Learning",
+          "date": "2026-05-30",
+          "url": "https://doi.org/10.54392/irjmt26326",
+          "source": "International Research Journal of Multidisciplinary Technovation",
+          "organization": "Asian Research Association",
+          "topics": [
+            "ai",
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/ol.599787",
+          "kind": "paper",
+          "title": "Enhancing the secret key rate of CV-QKD over an optical fiber network by precoding",
+          "date": "2026-05-29",
+          "url": "https://doi.org/10.1364/ol.599787",
+          "source": "Optics Letters",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/szbp-b3ny",
+          "kind": "paper",
+          "title": "Reference-frame-independent quantum key distribution network with directly-modulated sources",
+          "date": "2026-05-11",
+          "url": "https://doi.org/10.1103/szbp-b3ny",
+          "source": "Physical Review A",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/oe.599701",
+          "kind": "paper",
+          "title": "Continuous-variable quantum key distribution network based on untrusted entanglement states of optical frequency combs",
+          "date": "2026-05-01",
+          "url": "https://doi.org/10.1364/oe.599701",
+          "source": "Optics Express",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41534-026-01198-y",
+          "kind": "paper",
+          "title": "Multi-dimensional frequency-bin entanglement-based quantum key distribution network",
+          "date": "2026-04-29",
+          "url": "https://doi.org/10.1038/s41534-026-01198-y",
+          "source": "npj Quantum Information",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.61298/pnspsc.2026..266",
+          "kind": "paper",
+          "title": "Enhancing cloud data security using quantum key distribution (QKD) and quantum cryptography",
+          "date": "2026-04-20",
+          "url": "https://doi.org/10.61298/pnspsc.2026..266",
+          "source": "Proceedings of the Nigerian Society of Physical Sciences",
+          "organization": "Flayoo Publishing House Ltd",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.61298/pnspsc.2026.3.266",
+          "kind": "paper",
+          "title": "Enhancing cloud data security using quantum key distribution (QKD) and quantum cryptography",
+          "date": "2026-04-20",
+          "url": "https://doi.org/10.61298/pnspsc.2026.3.266",
+          "source": "Proceedings of the Nigerian Society of Physical Sciences",
+          "organization": "Flayoo Publishing House Ltd",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1088/1612-202x/ae56fa",
+          "kind": "paper",
+          "title": "Optical system design for daytime free-space quantum key distribution",
+          "date": "2026-04-02",
+          "url": "https://doi.org/10.1088/1612-202x/ae56fa",
+          "source": "Laser Physics Letters",
+          "organization": "IOP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/7s7y-7xcn",
+          "kind": "paper",
+          "title": "Quantum key distribution by quantum energy teleportation",
+          "date": "2026-04-01",
+          "url": "https://doi.org/10.1103/7s7y-7xcn",
+          "source": "Physical Review A",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1140/epjqt/s40507-026-00498-8",
+          "kind": "paper",
+          "title": "Enhancing Quantum Key Distribution via McEliece-based hybrid PQC-QKD architecture",
+          "date": "2026-03-24",
+          "url": "https://doi.org/10.1140/epjqt/s40507-026-00498-8",
+          "source": "EPJ Quantum Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.55959/msu05799392.81.2620402",
+          "kind": "paper",
+          "title": "Optical Simulator For Quantum Key Distribution",
+          "date": "2026-03-23",
+          "url": "https://doi.org/10.55959/msu05799392.81.2620402",
+          "source": "Vestnik Moskovskogo Universiteta Seriya 3 Fizika Astronomiya",
+          "organization": "Moscow University Press",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/3c11-1yp3",
+          "kind": "paper",
+          "title": "Approaching the Key Rate Limit in Continuous-Variable Quantum Key Distribution Network",
+          "date": "2026-02-23",
+          "url": "https://doi.org/10.1103/3c11-1yp3",
+          "source": "Physical Review Letters",
+          "organization": "American Physical Society (APS)",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1038/s41598-026-37470-6",
+          "kind": "paper",
+          "title": "Hybrid quantum–chaotic key expansion enhances QKD rates using the Lorenz system",
+          "date": "2026-02-05",
+          "url": "https://doi.org/10.1038/s41598-026-37470-6",
+          "source": "Scientific Reports",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1515/joc-2025-0512",
+          "kind": "paper",
+          "title": "Comparative analysis of RF semi-quantum key distribution (QKD) under noisy RF channels",
+          "date": "2026-01-28",
+          "url": "https://doi.org/10.1515/joc-2025-0512",
+          "source": "Journal of Optical Communications",
+          "organization": "Walter de Gruyter GmbH",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.55041/ijsrem.ibfe006",
+          "kind": "paper",
+          "title": "Comparative study of Post-Quantum Cryptography (PQC) vs Quantum Key Distribution (QKD) in IOT ‘Smart Home’.",
+          "date": "2026-01-24",
+          "url": "https://doi.org/10.55041/ijsrem.ibfe006",
+          "source": "International Journal of Scientific Research in Engineering and Management",
+          "organization": "Edtech Publishers (OPC) Private Limited",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.13052/qi2795-0492.116",
+          "kind": "paper",
+          "title": "Hybrid Quantum Security: Integrating QKD and PQC in Brownfield Optical Networks",
+          "date": "2025-12-31",
+          "url": "https://doi.org/10.13052/qi2795-0492.116",
+          "source": "Quantum Information Technologies Journal",
+          "organization": "River Publishers",
+          "topics": [
+            "quantum"
+          ]
+        }
+      ],
+      "checked": "2026-12-09T03:47:08.581Z",
+      "error": ""
+    }
+  }
+}

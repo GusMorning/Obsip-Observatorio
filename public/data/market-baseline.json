@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-07",
+  "benchmark": "NASDAQCOM",
+  "events": {
+    "field-call:ERIC:5": {
+      "eventDate": "2026-10-15",
+      "fromDate": "2026-10-08",
+      "toDate": "2026-10-22",
+      "stock": 9.26316,
+      "reference": -4.35577
+    },
+    "field-call:ERIC:10": {
+      "eventDate": "2026-10-15",
+      "fromDate": "2026-10-01",
+      "toDate": "2026-10-29",
+      "stock": 20.88985,
+      "reference": -2.55616
+    },
+    "field-call:VZ:5": {
+      "eventDate": "2026-10-15",
+      "fromDate": "2026-10-08",
+      "toDate": "2026-10-22",
+      "stock": -2.48112,
+      "reference": -4.35577
+    },
+    "field-call:VZ:10": {
+      "eventDate": "2026-10-15",
+      "fromDate": "2026-10-01",
+      "toDate": "2026-10-29",
+      "stock": -5.04567,
+      "reference": -2.55616
+    },
+    "multivendor:ERIC:5": {
+      "eventDate": "2026-11-02",
+      "fromDate": "2026-10-26",
+      "toDate": "2026-11-09",
+      "stock": -2.66299,
+      "reference": -3.50119
+    },
+    "multivendor:ERIC:10": {
+      "eventDate": "2026-11-02",
+      "fromDate": "2026-10-19",
+      "toDate": "2026-11-16",
+      "stock": 1.6441,
+      "reference": -7.2685
+    },
+    "multivendor:ERIC:20": {
+      "eventDate": "2026-11-02",
+      "fromDate": "2026-10-05",
+      "toDate": "2026-12-01",
+      "stock": 11.49675,
+      "reference": -9.74353
+    },
+    "rapid:NOK:5": {
+      "eventDate": "2026-11-13",
+      "fromDate": "2026-11-06",
+      "toDate": "2026-11-20",
+      "stock": -10.18277,
+      "reference": -7.98103
+    },
+    "rapid:NOK:10": {
+      "eventDate": "2026-11-13",
+      "fromDate": "2026-10-30",
+      "toDate": "2026-11-30",
+      "stock": -7.59346,
+      "reference": -3.76534
+    }
+  }
+}

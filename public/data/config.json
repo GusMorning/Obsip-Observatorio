@@ -1,0 +1,15 @@
+{
+  "topics": [
+    {"id":"radio","name":"Radio 6G y espectro","query":"6G wireless radio interface","match":"\\b6\\s*g\\b|imt[ -]?2030|pre.standard"},
+    {"id":"thz","name":"Sub-THz y THz","query":"terahertz wireless communication sub-THz 6G","match":"terahertz|\\bthz\\b|100\\s*ghz|sub[ -]?thz","epo":"ti=(terahertz OR \"sub-THz\") AND (ab=wireless OR ab=communication)"},
+    {"id":"ris","name":"Superficies reconfigurables","query":"reconfigurable intelligent surfaces RIS wireless 6G","match":"reconfigurable intelligent surface|intelligent reflecting surface|\\bris[- ](assisted|enabled)|metasurface","epo":"ti=(\"reconfigurable intelligent surface\" OR \"intelligent reflecting surface\")"},
+    {"id":"ai","name":"IA para red y radio","query":"AI native air interface wireless 6G machine learning","match":"ai[ -]?native|air interface.{0,25}(ai |ai$)|machine learning|artificial intelligence|transformer[ -]based|federated learning|ia nativa","epo":"ti=(\"artificial intelligence\" OR \"machine learning\") AND (ab=wireless OR ab=\"air interface\")"},
+    {"id":"isac","name":"Sensado y comunicación (ISAC)","query":"integrated sensing and communication ISAC wireless 6G","match":"\\bisac\\b|integrated sensing and communicat|joint sensing and communicat|integrated wireless sensing","epo":"ti=(\"integrated sensing and communication\" OR \"integrated wireless sensing\")"},
+    {"id":"quantum","name":"Comunicaciones cuánticas","query":"quantum key distribution telecommunications optical network QKD","match":"quantum key distribution|\\bqkd\\b|quantum network|entanglement distribution|comunicaci[oó]n cu[aá]ntica","epo":"ti=(\"quantum key distribution\" OR \"quantum network\")"}
+  ],
+  "news": [
+    {"name":"RCR Wireless News","url":"https://www.rcrwireless.com/wp-json/wp/v2/posts"},
+    {"name":"6G Flagship · Oulu","url":"https://www.6gflagship.com/wp-json/wp/v2/posts"},
+    {"name":"SNS JU · Unión Europea","url":"https://smart-networks.europa.eu/wp-json/wp/v2/posts"}
+  ]
+}

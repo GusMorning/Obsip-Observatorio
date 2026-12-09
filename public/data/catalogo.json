@@ -1,0 +1,427 @@
+{
+  "updated": "2026-12-08",
+  "records": [
+    {
+      "id": "10.1109/access.2025.3634474",
+      "kind": "paper",
+      "title": "Native AI-Integrated RIS-THz Systems for Intelligent and Sustainable 6G RANs",
+      "date": "2025-11-18",
+      "source": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2025.3634474",
+      "topics": [
+        "radio",
+        "ai",
+        "ris",
+        "thz"
+      ],
+      "note": "Artículo de visión técnica; conecta IA, RIS y THz en la RAN."
+    },
+    {
+      "id": "10.1109/access.2026.3672355",
+      "kind": "paper",
+      "title": "RSMA-Enabled RIS-Assisted Integrated Sensing and Communication for 6G: A Comprehensive Survey",
+      "date": "2026-03-09",
+      "source": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3672355",
+      "topics": [
+        "radio",
+        "ris",
+        "isac"
+      ],
+      "note": "Revisión técnica; reúne resultados de investigación y preguntas de despliegue."
+    },
+    {
+      "id": "10.1109/access.2026.3675923",
+      "kind": "paper",
+      "title": "Machine Learning for THz-RIS Enabled 6G: Survey and Key Challenges",
+      "date": "2026-03-20",
+      "source": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3675923",
+      "topics": [
+        "radio",
+        "thz",
+        "ris",
+        "ai"
+      ]
+    },
+    {
+      "id": "10.1007/s10462-026-11610-w",
+      "kind": "paper",
+      "title": "Advancing integrated sensing and communications with RL/DRL in 6G networks: a survey",
+      "date": "2026-06-14",
+      "source": "Artificial Intelligence Review",
+      "url": "https://doi.org/10.1007/s10462-026-11610-w",
+      "topics": [
+        "radio",
+        "ai",
+        "isac"
+      ]
+    },
+    {
+      "id": "WO2025058744A1",
+      "kind": "patent",
+      "title": "Reconfigurable intelligent surface (RIS) interference management",
+      "date": "2025-03-20",
+      "source": "Google Patents · WIPO",
+      "organization": "Qualcomm",
+      "url": "https://patents.google.com/patent/WO2025058744A1/en",
+      "topics": [
+        "ris"
+      ],
+      "note": "Solicitud internacional publicada. Describe mecanismos para gestionar la interferencia con RIS."
+    },
+    {
+      "id": "WO2026095861A1",
+      "kind": "patent",
+      "title": "Multimodal transformer-based ISAC data enhanced beam selection",
+      "date": "2026-05-07",
+      "source": "Google Patents · WIPO",
+      "organization": "Ericsson",
+      "url": "https://patents.google.com/patent/WO2026095861A1/en",
+      "topics": [
+        "ai",
+        "isac"
+      ],
+      "note": "Solicitud internacional publicada. Usa datos de sensado y un transformer para selección de haz."
+    },
+    {
+      "id": "WO2026104030A1",
+      "kind": "patent",
+      "title": "Devices and methods for integrated sensing and communication in a mobile network",
+      "date": "2026-05-21",
+      "source": "Google Patents · WIPO",
+      "organization": "Huawei",
+      "url": "https://patents.google.com/patent/WO2026104030A1/en",
+      "topics": [
+        "isac"
+      ]
+    },
+    {
+      "id": "WO2026147039A1",
+      "kind": "patent",
+      "title": "Method and apparatus for beam tracking in a wireless communication system",
+      "date": "2026-07-09",
+      "source": "Google Patents · WIPO",
+      "organization": "Samsung Electronics",
+      "url": "https://patents.google.com/patent/WO2026147039A1/en",
+      "topics": [
+        "radio"
+      ],
+      "note": "Seguimiento de haces en redes inalámbricas. La ficha se clasifica en radio por su aportación principal."
+    },
+    {
+      "id": "US20260058882A1",
+      "kind": "patent",
+      "title": "Communication method and apparatus",
+      "date": "2026-02-26",
+      "source": "Google Patents · USPTO",
+      "organization": "Xiaomi",
+      "url": "https://patents.google.com/patent/US20260058882A1/en",
+      "topics": [
+        "ai"
+      ],
+      "note": "Solicitud publicada sobre supervisión de la inferencia de IA en la interfaz aérea."
+    },
+    {
+      "id": "qualcomm-ericsson-prototipos",
+      "kind": "news",
+      "title": "Ericsson y Qualcomm validan prototipos de radio y preparan demostraciones en MWC",
+      "date": "2026-02-27",
+      "source": "Ericsson · fuente primaria",
+      "organization": "Ericsson, Qualcomm",
+      "url": "https://www.ericsson.com/en/news/2026/2/ericsson-qualcomm-advance-6g-toward-commercialization",
+      "topics": [
+        "radio",
+        "ai"
+      ],
+      "review": "Revisada",
+      "note": "Prototipos de laboratorio en 6–8 GHz y propuestas de estudio para Release 20. El anuncio describe alineamiento técnico entre los socios."
+    },
+    {
+      "id": "verizon-ericsson-campo",
+      "kind": "news",
+      "title": "Verizon y Ericsson reportan una llamada preestándar 6G en 7 GHz",
+      "date": "2026-10-15",
+      "source": "Ericsson · fuente primaria",
+      "organization": "Ericsson, Verizon",
+      "url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+      "secondary": "https://www.lightreading.com/6g/verizon-and-ericsson-make-first-6g-call-outside-in-7ghz-band",
+      "topics": [
+        "radio"
+      ],
+      "review": "Corroborada",
+      "note": "Ensayo de cobertura exterior e interior en un sitio real. Light Reading cubrió el mismo evento; ambos enlaces representan una señal."
+    },
+    {
+      "id": "mediatek-ericsson-campo",
+      "kind": "news",
+      "title": "MediaTek y Ericsson reportan un ensayo multivendedor pre‑6G con T‑Mobile US",
+      "date": "2026-11-02",
+      "source": "MediaTek · fuente primaria",
+      "organization": "MediaTek, Ericsson, T-Mobile US",
+      "url": "https://www.mediatek.com/press-room/mediatek-and-ericsson-achieve-worlds-first-successful-multi-vendor-pre-6g-joint-field-trial-with-t-mobile-us?hs_amp=true",
+      "topics": [
+        "radio"
+      ],
+      "review": "Revisada",
+      "note": "El ensayo usó 400 MHz de ancho de canal; las cifras de rendimiento provienen de los participantes."
+    },
+    {
+      "id": "nokia-isac-rapid",
+      "kind": "news",
+      "title": "Nokia anuncia un contrato para desarrollar y probar un prototipo ISAC",
+      "date": "2026-11-13",
+      "source": "Nokia · fuente primaria",
+      "organization": "Nokia",
+      "url": "https://www.nokia.com/newsroom/en-us/nokia-federal-solutions-awarded-department-of-war-rapid-contract-to-advance-multi-domain-threat-awareness/",
+      "topics": [
+        "isac"
+      ],
+      "review": "Revisada",
+      "note": "El anuncio documenta la adjudicación y el alcance de la futura demostración; aún carece de resultados de ensayo."
+    },
+    {
+      "id": "WO2026149671A1",
+      "kind": "patent",
+      "title": "Quantum key distribution system and method",
+      "date": "2026-07-16",
+      "source": "Google Patents · WIPO",
+      "organization": "Huawei Technologies Düsseldorf",
+      "url": "https://patents.google.com/patent/WO2026149671A1/en",
+      "topics": [
+        "quantum"
+      ],
+      "note": "Solicitud internacional publicada sobre un sistema óptico para distribución cuántica de claves."
+    },
+    {
+      "id": "toshiba-ciena-qkd",
+      "kind": "news",
+      "title": "Toshiba y Ciena prueban QKD y cifrado óptico en una red comercial",
+      "date": "2026-08-05",
+      "source": "Toshiba · fuente primaria",
+      "organization": "Toshiba, Ciena, Quantum Corridor",
+      "url": "https://news.toshiba.com/press-releases/press-release-details/2026/Quantum-Corridor-Ciena-and-Toshiba-Complete-Worlds-First-1-6-Tb-s-Quantum-Safe-Optical-Encryption-Milestone-on-Live-Commercial-Network/default.aspx",
+      "topics": [
+        "quantum"
+      ],
+      "review": "Revisada",
+      "note": "La prueba híbrida combinó QKD y criptografía poscuántica. Es evidencia de transporte óptico y seguridad, con alcance distinto al de la interfaz aérea 6G."
+    },
+    {
+      "id": "WO2026112113A1",
+      "kind": "patent",
+      "title": "Tbps data throughput at THz freq using chiplet architecture",
+      "date": "2026-05-28",
+      "source": "Google Patents · WIPO",
+      "organization": "Attotude",
+      "url": "https://patents.google.com/patent/WO2026112113A1/en",
+      "topics": [
+        "thz"
+      ]
+    },
+    {
+      "id": "WO2026059758A1",
+      "kind": "patent",
+      "title": "Digital twin-assisted sensing node activation for wireless sensing",
+      "date": "2026-03-19",
+      "source": "Google Patents · WIPO",
+      "organization": "Qualcomm",
+      "url": "https://patents.google.com/patent/WO2026059758A1/en",
+      "topics": [
+        "isac"
+      ]
+    },
+    {
+      "id": "WO2026131780A1",
+      "kind": "patent",
+      "title": "Improved QKD receiver and QKD system comprising the same",
+      "date": "2026-06-25",
+      "source": "Google Patents · WIPO",
+      "organization": "ID Quantique",
+      "url": "https://patents.google.com/patent/WO2026131780A1/en",
+      "topics": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "US20260180624A1",
+      "kind": "patent",
+      "title": "Method and apparatus for configuring communication using intelligent surface",
+      "date": "2026-06-25",
+      "source": "Google Patents · USPTO",
+      "organization": "Samsung Electronics",
+      "url": "https://patents.google.com/patent/US20260180624A1/en",
+      "topics": [
+        "ris"
+      ]
+    },
+    {
+      "id": "WO2025230963A1",
+      "kind": "patent",
+      "title": "Reconfigurable intelligent surface devices",
+      "date": "2025-11-06",
+      "source": "Google Patents · WIPO",
+      "organization": "Corning",
+      "url": "https://patents.google.com/patent/WO2025230963A1/en",
+      "topics": [
+        "ris"
+      ]
+    },
+    {
+      "id": "WO2025099702A1",
+      "kind": "patent",
+      "title": "Configuring a reconfigurable intelligent surface controller",
+      "date": "2025-05-15",
+      "source": "Google Patents · WIPO",
+      "organization": "Lenovo",
+      "url": "https://patents.google.com/patent/WO2025099702A1/en",
+      "topics": [
+        "ris"
+      ]
+    },
+    {
+      "id": "US20260205989A1",
+      "kind": "patent",
+      "title": "Reconfigurable intelligent surface state signaling and configuration for positioning and sensing",
+      "date": "2026-07-16",
+      "source": "Google Patents · USPTO",
+      "organization": "Qualcomm",
+      "url": "https://patents.google.com/patent/US20260205989A1/en",
+      "topics": [
+        "ris",
+        "isac"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "itu-framework",
+      "title": "UIT-R · Marco IMT-2030",
+      "start": "2023-11-01",
+      "end": "2023-11-30",
+      "precision": "mes",
+      "type": "documentado",
+      "topics": [],
+      "symbols": [],
+      "url": "https://www.itu.int/rec/R-REC-M.2160-0-202311-I/en",
+      "note": "Recomendación M.2160. Define el marco de referencia y seis escenarios de uso."
+    },
+    {
+      "id": "itu-thz",
+      "title": "UIT-R · Factibilidad por encima de 100 GHz",
+      "start": "2024-05-01",
+      "end": "2024-05-31",
+      "precision": "mes",
+      "type": "documentado",
+      "topics": [
+        "thz"
+      ],
+      "symbols": [],
+      "url": "https://www.itu.int/pub/R-REP-M.2541-2024",
+      "note": "Informe M.2541 sobre propagación, tecnologías habilitadoras y factibilidad."
+    },
+    {
+      "id": "itu-requirements",
+      "title": "UIT-R · Borrador de requisitos técnicos",
+      "start": "2026-02-01",
+      "end": "2026-02-28",
+      "precision": "mes",
+      "type": "documentado",
+      "topics": [],
+      "symbols": [],
+      "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/pages/default.aspx",
+      "note": "WP 5D completó el borrador del informe de requisitos mínimos de desempeño."
+    },
+    {
+      "id": "mwc-proto",
+      "title": "Ericsson / Qualcomm · prototipos",
+      "start": "2026-02-27",
+      "end": "2026-02-27",
+      "precision": "día",
+      "type": "documentado",
+      "topics": [
+        "radio",
+        "ai"
+      ],
+      "symbols": [
+        "ERIC",
+        "QCOM"
+      ],
+      "url": "https://www.ericsson.com/en/news/2026/2/ericsson-qualcomm-advance-6g-toward-commercialization",
+      "note": "Anuncio de validación de laboratorio previo a MWC. Fecha del anuncio, hora de negociación sin verificar."
+    },
+    {
+      "id": "field-call",
+      "title": "Ericsson / Verizon · prueba en campo",
+      "start": "2026-10-15",
+      "end": "2026-10-15",
+      "precision": "día",
+      "type": "documentado",
+      "topics": [
+        "radio"
+      ],
+      "symbols": [
+        "ERIC",
+        "VZ"
+      ],
+      "url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+      "note": "Anuncio sobre el ensayo preestándar en 7 GHz en Concord, California."
+    },
+    {
+      "id": "multivendor",
+      "title": "MediaTek / Ericsson · ensayo conjunto",
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "precision": "día",
+      "type": "documentado",
+      "topics": [
+        "radio"
+      ],
+      "symbols": [
+        "ERIC"
+      ],
+      "url": "https://www.mediatek.com/press-room/mediatek-and-ericsson-achieve-worlds-first-successful-multi-vendor-pre-6g-joint-field-trial-with-t-mobile-us?hs_amp=true",
+      "note": "Anuncio de ensayo multivendedor pre-6G; el comunicado identifica a participantes y condiciones."
+    },
+    {
+      "id": "rapid",
+      "title": "Nokia · anuncio de prototipo ISAC",
+      "start": "2026-11-13",
+      "end": "2026-11-13",
+      "precision": "día",
+      "type": "documentado",
+      "topics": [
+        "isac"
+      ],
+      "symbols": [
+        "NOK"
+      ],
+      "url": "https://www.nokia.com/newsroom/en-us/nokia-federal-solutions-awarded-department-of-war-rapid-contract-to-advance-multi-domain-threat-awareness/",
+      "note": "Adjudicación publicada para el desarrollo y validación de capacidades ISAC."
+    },
+    {
+      "id": "itu-rit",
+      "title": "UIT · recepción de candidaturas RIT",
+      "start": "2027-02-01",
+      "end": "2029-02-28",
+      "precision": "mes",
+      "type": "previsto",
+      "topics": [],
+      "symbols": [],
+      "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/pages/default.aspx",
+      "note": "Ventana programada de febrero de 2027 a febrero de 2029. El gráfico representa meses completos."
+    },
+    {
+      "id": "release21",
+      "title": "3GPP · trabajo normativo Release 21",
+      "start": "2027-03-01",
+      "end": "2029-03-31",
+      "precision": "mes",
+      "type": "previsto",
+      "topics": [],
+      "symbols": [],
+      "url": "https://cdn.atis.org/atis.org/2026/04/16110914/Combined-Slides_3GPP-Webinar-R20_2026.pdf#page=20",
+      "note": "Fechas de referencia del plan presentado en el webinar de 3GPP / ATIS. Consulta el portal de Releases para cambios de calendario."
+    }
+  ]
+}
