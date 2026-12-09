@@ -1,0 +1,141 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.8cm,top=1.75cm,bottom=1.7cm]{geometry}
+\usepackage{xcolor,tabularx,booktabs,array,tikz,hyperref,fancyhdr,enumitem,multicol}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{accent}{HTML}{E4B600}\definecolor{ink}{HTML}{181818}\definecolor{muted}{HTML}{555555}
+\AtBeginDocument{\shorthandoff{<>"}}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=*,topsep=2pt,itemsep=1pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\scriptsize OVTT | Capstone Project}\fancyhead[R]{\scriptsize Semana 13 | Avance 1}\fancyfoot[C]{\scriptsize\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\tagline}[1]{\colorbox{accent}{\strut\hspace{5pt}\textbf{#1}\hspace{5pt}}}
+\newcommand{\sect}[1]{\vspace{4pt}{\large\bfseries #1}\par\vspace{1pt}\hrule\vspace{4pt}}
+\begin{document}
+\tagline{UNMSM -- FIEE}\hfill\textbf{2026-II}
+\vspace{7mm}
+{\LARGE\bfseries Conectividad inteligente y sostenible para comunidades rurales del Perú\par}
+\vspace{2mm}{\large Capstone Project | Avance 1: problema y oportunidad de innovación\par}
+\rule{\linewidth}{1.1pt}
+\begin{tabularx}{\linewidth}{@{}p{2.4cm}X@{}}
+Asignatura & Servicios e Innovación en Telecomunicaciones\\
+Docente & Mg. Jesús Otto Villanueva Napurí\\
+Equipo & \textit{[Completar integrantes]}\\
+Fecha & 19 de noviembre de 2026\\
+Estado & \textbf{Propuesta conceptual; problema local y usuarios por validar}\\
+\end{tabularx}
+\sect{1. Resumen de la oportunidad}
+La vigilancia tecnológica desarrollada en la semana 12 identificó, dentro del marco IMT-2030, la \textbf{conectividad ubicua} como uno de los seis escenarios de uso contemplados por la Unión Internacional de Telecomunicaciones (UIT) [1]. Este hallazgo justifica investigar nuevas arquitecturas de conectividad, pero \textbf{no demuestra por sí solo} una necesidad cuantificada en una localidad peruana ni la disponibilidad comercial de 6G. Se plantea, por ello, una oportunidad de innovación: diseñar un \textbf{servicio modular de conectividad y supervisión remota}, con tecnologías disponibles en una primera fase y una ruta de evolución hacia capacidades futuras.
+
+\sect{2. Identificación y delimitación del problema}
+\textbf{Problema preliminar.} En comunidades rurales con infraestructura de acceso limitada o intermitente, la provisión y supervisión de servicios digitales puede enfrentar restricciones de cobertura, energía, mantenimiento y costos de operación. La magnitud, ubicación y causas de estas restricciones \textbf{deben verificarse} para seleccionar un caso real; no se atribuyen aquí cifras de brecha digital sin una fuente estadística específica.
+
+\begin{tabularx}{\linewidth}{@{}p{3.0cm}X@{}}\toprule
+Dimensión & Pregunta de diagnóstico y evidencia necesaria\\\midrule
+Población objetivo & ¿Qué comunidad, institución o conjunto de usuarios enfrenta la limitación? Registro geográfico y entrevistas.\\
+Conectividad & ¿Qué cobertura, disponibilidad, velocidad y latencia existen? Mediciones de campo y datos oficiales.\\
+Operación & ¿Cuántas interrupciones ocurren y cuánto tarda su detección? Bitácoras del operador o responsable local.\\
+Sostenibilidad & ¿Qué fuentes de energía, repuestos y capacidades de mantenimiento existen? Inventario y entrevistas.\\\bottomrule
+\end{tabularx}
+
+\textbf{Formulación del problema.} ¿Cómo diseñar un servicio de conectividad rural modular y supervisable que responda a necesidades comprobadas de una comunidad peruana, reduzca barreras de operación y pueda evolucionar con las futuras tecnologías de telecomunicaciones?
+
+\sect{3. Trazabilidad desde el OVTT}
+\begin{tabularx}{\linewidth}{@{}p{3.15cm}X p{3.4cm}@{}}\toprule
+Hallazgo documentado & Implicación para el proyecto & Límite de la evidencia\\\midrule
+IMT-2030 contempla conectividad ubicua [1] & Priorizar inclusión y cobertura como objetivo de diseño. & No implica despliegue 6G en Perú.\\
+IMT-2030 incorpora sostenibilidad como consideración transversal [1] & Incorporar energía y mantenimiento al análisis. & No cuantifica ahorro local.\\
+El OVTT propone monitorear madurez y estándares [2] & Planificar evolución técnica por fases. & No sustituye validación de usuarios.\\\bottomrule
+\end{tabularx}
+
+\newpage
+\sect{4. Usuarios, necesidades e hipótesis}
+\begin{tabularx}{\linewidth}{@{}p{3.3cm}X@{}}\toprule
+Actor potencial & Necesidad por validar\\\midrule
+Usuarios de la comunidad & Acceso estable a servicios digitales relevantes (educación, salud, trámites o comunicaciones).\\
+Responsable técnico local & Diagnóstico temprano de fallas, mantenimiento sencillo y visibilidad de la red.\\
+Operador o institución aliada & Costos previsibles, despliegue escalable y cumplimiento normativo.\\\bottomrule
+\end{tabularx}
+
+\textbf{Hipótesis de necesidad (H1).} Una solución con monitoreo remoto y alarmas operativas puede reducir el tiempo necesario para detectar interrupciones frente a una operación sin telemetría. \textbf{Validación:} medir tiempos de detección en pruebas comparables; definir umbral de éxito antes del ensayo.
+
+\textbf{Hipótesis de adopción (H2).} Los responsables locales consideran útil una interfaz de estado y alertas si permite priorizar mantenimiento. \textbf{Validación:} entrevistas semiestructuradas y prueba de tareas con usuarios, sin asumir aceptación previa.
+
+\sect{5. Metodología de innovación propuesta}
+\begin{center}
+\begin{tikzpicture}[>=Latex, node distance=2.5mm, every node/.style={font=\scriptsize}, b/.style={draw=ink,rounded corners=2pt,minimum height=12mm,align=center,text width=27mm,fill=accent!13}]
+\node[b] (a) {\textbf{Empatizar}\ entrevistas};
+\node[b,right=of a] (b) {\textbf{Definir}\ problema};
+\node[b,right=of b] (c) {\textbf{Idear}\ alternativas};
+\node[b,right=of c] (d) {\textbf{Prototipar}\ servicio mínimo};
+\node[b,right=of d] (e) {\textbf{Probar}\ indicadores};
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (c)--(d);\draw[->] (d)--(e);
+\end{tikzpicture}
+\end{center}
+\textbf{Design Thinking.} Aplicar los cinco modos de Stanford d.school [3] para comprender necesidades, reformular el problema y probar soluciones con usuarios. Las entrevistas aún no se han realizado.
+
+\textbf{Lean Startup.} Formular hipótesis falsables y construir un producto mínimo viable (MVP) orientado a demostrar detección de fallas y utilidad de alertas. Registrar resultados observados, no expectativas como si fueran mediciones.
+
+\textbf{Scrum.} Organizar iteraciones cortas para levantar requisitos, prototipar monitoreo, integrar comunicaciones y ejecutar pruebas. Las fechas y responsables se asignarán después de conformar el equipo.
+
+\sect{6. Oportunidad y propuesta de valor preliminar}
+\textbf{Oportunidad.} Integrar conectividad de acceso, gestión remota y criterios de sostenibilidad en una propuesta adaptable a las condiciones de una localidad concreta. La innovación se evalúa como \textbf{integración de servicio y operación}, no como afirmación de haber desarrollado una red 6G.
+
+\begin{tabularx}{\linewidth}{@{}p{3.0cm}X@{}}\toprule
+Componente conceptual & Función prevista\\\midrule
+Acceso de red & Selección de tecnología existente según cobertura, demanda y regulación local.\\
+Supervisión & Recolección de disponibilidad, estado energético y eventos de falla.\\
+Panel de operación & Indicadores y alertas para personal técnico autorizado.\\
+Ruta evolutiva & Evaluación futura de capacidades IMT-2030 cuando existan estándares y soluciones maduras.\\\bottomrule
+\end{tabularx}
+
+\newpage
+\sect{7. Objetivos y alcance del Capstone}
+\textbf{Objetivo general.} Formular y validar conceptualmente una propuesta de servicio modular de conectividad y supervisión para un caso rural peruano, sustentada en vigilancia tecnológica y necesidades verificadas.
+
+\textbf{Objetivos específicos.}
+\begin{itemize}
+\item Seleccionar una localidad y documentar su situación de conectividad con fuentes y mediciones reproducibles.
+\item Identificar actores, necesidades y restricciones mediante entrevistas y revisión documental.
+\item Comparar al menos dos alternativas de arquitectura de acceso y operación con criterios técnicos y ambientales.
+\item Definir indicadores de disponibilidad, detección de fallas, consumo y experiencia del usuario para una prueba de concepto.
+\end{itemize}
+
+\textbf{Dentro del alcance:} definición del problema, análisis de actores, arquitectura preliminar, plan de validación y evaluación de alternativas. \textbf{Fuera del alcance actual:} afirmar cobertura 6G, desplegar una red comercial, estimar ahorros sin medición o certificar cumplimiento normativo sin análisis.
+
+\sect{8. Alineación con los ODS y criterios de éxito}
+\begin{tabularx}{\linewidth}{@{}p{2.5cm}X@{}}\toprule
+ODS & Contribución esperada (sujeta a validación)\\\midrule
+ODS 9 & Infraestructura de comunicaciones resiliente y posibilidad de innovación local.\\
+ODS 10 & Reducción de barreras de acceso a servicios digitales en población desatendida.\\
+ODS 13 & Consideración de consumo energético, vida útil y mantenimiento de equipos.\\\bottomrule
+\end{tabularx}
+
+\textbf{Criterios de aceptación para la siguiente fase:} (i) localidad y actores identificados; (ii) al menos una fuente oficial y una evidencia primaria para el problema; (iii) hipótesis y métricas predefinidas; (iv) alternativas técnicas comparables; (v) riesgos y restricciones documentados.
+
+\sect{9. Actividades siguientes y brechas de evidencia}
+\begin{tabularx}{\linewidth}{@{}p{1.4cm}X p{4.0cm}@{}}\toprule
+Fase & Actividad & Producto verificable\\\midrule
+S13 & Delimitar comunidad y problema & Ficha de contexto + entrevistas planificadas\\
+S14 & Diseñar arquitectura y evaluar viabilidad & Diagrama, costos, normativa, flujo financiero\\
+S15 & Integrar informe y portafolio & Informe técnico y evidencias del OVTT\\\bottomrule
+\end{tabularx}
+
+\textbf{Limitación central.} Este avance es una \textit{propuesta de formulación}, no un diagnóstico de campo terminado. Antes de entregar una versión definitiva deben añadirse localidad, testimonios, datos de cobertura y equipo responsable. La viabilidad cuantitativa corresponde al avance de semana 14.
+
+\sect{Referencias y fuentes de apoyo}
+{\footnotesize
+[1] UIT-R (2023). \textit{Recomendación M.2160-0: Framework and overall objectives of the future development of IMT for 2030 and beyond}. \url{https://www.itu.int/rec/R-REC-M.2160/}.
+
+[2] OVTT del curso (2026). \textit{Dashboard de tendencias tecnológicas hacia 6G}, entregable de semana 12; documento de trabajo del equipo.
+
+[3] Stanford d.school. \textit{Design Thinking Bootleg}. \url{https://dschool.stanford.edu/tools/design-thinking-bootleg}.
+
+[4] PMI (2021). \textit{A Guide to the Project Management Body of Knowledge (PMBOK Guide)}, 7.a ed.; referencia metodológica indicada en el sílabo.
+
+[5] UNMSM--FIEE (2026). \textit{Sílabo de Servicios e Innovación en Telecomunicaciones}, semanas 13--16.
+}
+\end{document}

@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array,amsmath,amssymb,xcolor,tikz,hyperref,fancyhdr,enumitem}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\AtBeginDocument{\shorthandoff{<>}}
+\definecolor{accent}{HTML}{E4B600}
+\definecolor{ink}{HTML}{181818}
+\definecolor{muted}{HTML}{555555}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize OVTT | Prospectiva 6G}\fancyhead[R]{\footnotesize Semana 12}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\tagline}[1]{\colorbox{accent}{\strut\hspace{5pt}\textbf{#1}\hspace{5pt}}}
+\newcommand{\pending}{\textit{Pendiente de levantamiento y verificación}}
+\begin{document}
+\tagline{UNMSM -- FIEE}\hfill \textbf{2026-II}
+\vspace{12mm}
+{\LARGE\bfseries Dashboard de tendencias tecnológicas hacia 6G\par}
+\vspace{2mm}{\large Entregable OVTT -- Semana 12\par}
+\rule{\linewidth}{1.2pt}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+Asignatura & Servicios e Innovación en Telecomunicaciones\\
+Docente & Mg. Jesús Otto Villanueva Napurí\\
+Integrantes & \textit{[Completar nombres]}\\
+Fecha & \textit{[Completar fecha de entrega]}\\
+Periodo de vigilancia & \textit{[Indicar fecha inicial y final de consulta]}\\
+\end{tabularx}
+\vspace{5mm}
+\section*{1. Objetivo y alcance}
+Identificar, clasificar y comunicar tendencias tecnológicas relacionadas con redes 6G, evaluando su grado de madurez, sus limitaciones y sus implicaciones potenciales para el Perú. El tablero se organiza en cuatro ejes: comunicaciones en bandas sub-THz/THz, superficies inteligentes reconfigurables (RIS), inteligencia artificial nativa de red y comunicaciones cuánticas. La inclusión de un eje en el tablero no implica que sea parte confirmada de un estándar 6G.
+
+\section*{2. Método de vigilancia tecnológica}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{3.3cm}X@{}}\toprule
+Elemento & Criterio operativo\\\midrule
+Fuentes & ITU-R, 3GPP, IEEE Xplore, Scopus, WIPO PATENTSCOPE y documentos técnicos originales.\\
+Búsqueda & Consultas por tecnología y sinónimos; registrar cadena exacta, filtros, fecha y fuente.\\
+Ventana temporal & \pending.\\
+Inclusión & Documentos pertinentes, con autoría, fecha y enlace verificables; eliminar duplicados.\\
+Indicadores & Publicaciones/año, patentes/año, hitos normativos, madurez tecnológica y restricciones de sostenibilidad.\\
+Limitación & Conteos de distintas bases no son directamente comparables sin normalización.\\\bottomrule
+\end{tabularx}
+
+\section*{3. Arquitectura del dashboard}
+\begin{center}
+\begin{tikzpicture}[node distance=8mm, >=Latex, every node/.style={font=\small}, block/.style={draw=ink,rounded corners=2pt,align=center,minimum height=11mm,text width=37mm,fill=white}]
+\node[block] (a) {Fuentes verificables\\Artículos, patentes, estándares};
+\node[block,right=of a] (b) {Depuración\\Fechas, duplicados, etiquetas};
+\node[block,right=of b] (c) {Indicadores\\Series, hitos, evidencia};
+\node[block,below=of b,fill=accent!22,text width=50mm] (d) {Dashboard y escenarios\\Tendencias + incertidumbre + Perú};
+\draw[->,thick] (a)--(b);\draw[->,thick] (b)--(c);\draw[->,thick] (c.south)|-(d.east);
+\end{tikzpicture}
+\end{center}
+
+\section*{4. Panel de indicadores}
+\textbf{Estado del levantamiento:} los valores cuantitativos se dejan expresamente sin completar hasta ejecutar la búsqueda reproducible.
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}\toprule
+Eje tecnológico & Publicaciones & Patentes & Hito verificable\\\midrule
+Sub-THz / THz & N/D & N/D & Por documentar\\
+RIS & N/D & N/D & Por documentar\\
+IA nativa de red & N/D & N/D & Por documentar\\
+Comunicaciones cuánticas & N/D & N/D & Por documentar\\\bottomrule
+\end{tabularx}
+\vspace{2mm}
+\textit{N/D: no determinado; no representa cero.}
+
+\begin{figure}[ht]
+\centering\fbox{\parbox[c][42mm][c]{0.89\linewidth}{\centering\textbf{Gráfico 1. Evolución anual por eje tecnológico}\\[3mm]Insertar serie de publicaciones o patentes con fuente, consulta, periodo y fecha de extracción.\\[2mm]\small No trazar curvas sin datos auditables.}}
+\caption{Espacio reservado para serie temporal del dashboard.}\label{fig:series}
+\end{figure}
+
+\section*{5. Interpretación prospectiva}
+\begin{tabularx}{\linewidth}{@{}p{29mm}X X@{}}\toprule
+Tecnología & Potencial de aplicación & Barrera o incertidumbre principal\\\midrule
+Sub-THz / THz & Enlaces de gran capacidad en escenarios específicos. & Atenuación, obstáculos, cobertura y costo de hardware.\\
+RIS & Adaptación de la propagación en entornos complejos. & Control, canal, integración y validación en campo.\\
+IA nativa de red & Automatización, optimización y operación predictiva. & Robustez, explicabilidad, consumo y seguridad.\\
+Cuántica & Distribución de claves y seguridad en ciertos enlaces. & Infraestructura especializada, distancia y costo.\\\bottomrule
+\end{tabularx}
+
+\textbf{Escenario A -- adopción selectiva:} despliegue inicial de funciones avanzadas en entornos industriales, laboratorios y corredores de alta demanda.\\
+\textbf{Escenario B -- adopción inclusiva:} avances en eficiencia, arquitectura y costo facilitan aplicaciones en conectividad regional.\\
+\textbf{Escenario C -- adopción limitada:} restricciones económicas, energéticas y regulatorias retrasan el despliegue fuera de zonas de alta rentabilidad.
+
+Estos son escenarios cualitativos de trabajo, no pronósticos ni probabilidades estimadas.
+
+\section*{6. Relevancia para el Perú y sostenibilidad}
+La pertinencia de cada tecnología debe contrastarse con necesidades de cobertura, brecha digital, disponibilidad de infraestructura, acceso al espectro y capacidad de inversión. Para cada caso se propone evaluar: (i) energía consumida por unidad de tráfico, (ii) infraestructura y materiales requeridos, (iii) mantenibilidad, (iv) costo total de propiedad y (v) beneficio social frente a soluciones existentes. No se presupone que 6G sea automáticamente más sostenible o más inclusivo.
+
+\section*{7. Conclusiones y próximos pasos}
+El valor del dashboard radica en distinguir \textbf{evidencia observada}, \textbf{potencial tecnológico} e \textbf{incertidumbre}. Antes de emitir una priorización definitiva se requiere completar las consultas bibliométricas y de patentes, verificar hitos normativos, normalizar indicadores y actualizar el tablero con fecha de corte. La comparación para el Perú deberá justificarse frente a alternativas 4G, 5G y redes de acceso existentes.
+
+\section*{8. Referencias y trazabilidad}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item ITU-R, \emph{Recommendation M.2160-0: Framework and overall objectives of the future development of IMT for 2030 and beyond}, 2023. \url{https://www.itu.int/rec/R-REC-M.2160/}
+\item 3GPP, \emph{Specifications and Technologies}. \url{https://www.3gpp.org/}
+\item IEEE Xplore Digital Library. \url{https://ieeexplore.ieee.org/}
+\item WIPO, \emph{PATENTSCOPE}. \url{https://patentscope.wipo.int/}
+\item ITU, \emph{IMT towards 2030 and beyond}. \url{https://www.itu.int/}
+\end{enumerate}
+\textbf{Bitácora de evidencia por completar:} autor/título, DOI o URL, año, base consultada, consulta exacta, fecha de acceso, indicador extraído y observaciones. Las referencias anteriores son puntos de partida; no sustituyen la extracción de datos ni la verificación de cada afirmación cuantitativa.
+\end{document}
