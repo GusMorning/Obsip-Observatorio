@@ -209,6 +209,9 @@ async function national() {
     const data = await response.json();
     if (!Array.isArray(data.series) || data.series.length < 2) throw new Error('La serie oficial está incompleta.');
     const recent = data.series.at(-1);
+    $('public-rural').textContent = formatNumber(recent.rural) + ' %';
+    $('public-national').textContent = formatNumber(recent.national) + ' %';
+    $('public-gap').textContent = formatNumber(recent.national - recent.rural) + ' pp';
     const previous = data.series.at(-2);
     const change = recent.rural - previous.rural;
     const variation = (change >= 0 ? '+' : '−') + formatNumber(Math.abs(change));
@@ -253,6 +256,6 @@ setInterval(() => {
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden && mode() === 'field' && state.imported === null) refresh();
 });
-if (parameter.get('modo') === 'demo') $('mode').value = 'demo';
+if (parameter.get('modo') === 'demo' || location.hash === '#operacion') $('operacion').open = true;
 switchMode();
 national();

@@ -27,7 +27,9 @@ Abre [localhost:8000](http://localhost:8000). El observatorio es estático y usa
 
 ## Supervisión rural
 
-La portada abre la telemetría del proyecto y consulta el origen cada minuto mientras la pestaña esté visible. Con el inventario vacío enseña el estado de conexión y permite importar una captura. Abre `/?modo=demo` para iniciar la sustentación con los cuatro nodos ficticios y examinar alimentación, batería, temperatura, latencia y pérdida de paquetes. La simulación y las importaciones son independientes de la fuente publicada.
+La portada abre con datos oficiales del Perú. Incluye las series de INEI y ERESTEL, la consulta de cobertura de OSIPTEL y el alcance de cuatro proyectos regionales del MTC. Los indicadores se presentan con su fecha y unidad.
+
+Abre `/?modo=demo#operacion` para mostrar cuatro nodos ficticios en la sustentación. En ese apartado también puedes importar una captura. Si seleccionas la fuente de campo, se consulta el origen cada minuto mientras la pestaña esté visible. Las mediciones simuladas quedan dentro de la demostración.
 
 El atributo `content` del meta `obsip-telemetry` en `public/index.html` permite servir la telemetría desde la ruta configurada en el sistema de adquisición. La API debe devolver el mismo JSON que el archivo base. Puede ser una ruta del mismo origen o un endpoint HTTPS que admita CORS para el sitio. Mantén los secretos en el backend. En el Hosting público, publica exclusivamente información autorizada o anonimizada.
 
