@@ -2,6 +2,10 @@
 
 Observatorio de Vigilancia Tecnológica y Prospectiva del curso Servicios e Innovación en Telecomunicaciones de la UNMSM. Proyecto reúne el atlas departamental del Perú, la supervisión de nodos rurales FWA y una simulación de conectividad e incidencias hasta 2035. Observatorio presenta un globo interactivo con artículos, patentes, noticias, hitos de IMT‑2030 y contexto bursátil. El [dashboard original de la semana 12](public/semana-12.html) queda disponible como archivo.
 
+## Portafolio del Capstone
+
+El [portafolio digital](docs/capstone/README.md) reúne la [hoja de ruta tecnológica](docs/capstone/roadmap.md), la [matriz TRL](docs/capstone/matriz-trl.md), el [dashboard de tendencias](docs/capstone/dashboard.md), el informe final y los avances del curso. Enlaza las demostraciones y las fichas de fuentes del sitio publicado.
+
 ## Desarrollo local
 
 Desde la raíz del repositorio:
