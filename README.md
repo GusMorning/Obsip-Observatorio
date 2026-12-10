@@ -78,6 +78,19 @@ El atributo `content` del meta `obsip-telemetry` en `public/index.html` permite 
 
 La serie de INEI compara el segundo trimestre de cada año. ERESTEL se presenta con su propia definición y corte. El enlace de OSIPTEL abre el mapa oficial para consultar cobertura móvil por localidad. Las mediciones de campo del proyecto se consultan desde el origen de telemetría configurado.
 
+## Nodo rural simulado
+
+En la portada pulsa **Simular una incidencia FWA** o abre `/#nodo-simulado`. El simulador representa sensores RS485, el gateway RUT241, los canales principal y LTE, el receptor Mosquitto y el tablero del operador. Cada botón de avance produce un minuto de prueba. Los escenarios son repetibles.
+
+- **Contrato de datos.** Nueve campos JSON en `nodo/FWA-DEMO-01/telemetria`. El reloj de prueba comienza a las 12:00 UTC y cada muestra conserva su hora original.
+- **Corte de energía.** La tensión externa cae mientras el gateway opera con respaldo simulado. La prueba carece de un modelo de autonomía.
+- **Falla del enlace principal.** La prueba FWA pierde paquetes y la telemetría sigue por LTE.
+- **Temperatura y silencio.** La temperatura aumenta antes del silencio. Cuando faltan reportes, el operador conserva la última evidencia y la causa figura como indeterminada.
+- **Pérdida de canales.** El gateway sigue muestreando, escribe al búfer y recupera las lecturas cuando vuelve una ruta. La gráfica distingue muestras recuperadas de las recibidas a tiempo.
+- **Duplicados.** El botón de reenvío representa una posible repetición de QoS 1. El consumidor deduplica por nodo y hora de origen.
+
+La demostración se ejecuta en el navegador. No inicia Mosquitto ni Grafana, ni establece una sesión MQTT o TLS. Los umbrales iniciales son supuestos de demostración.
+
 ## Fuentes
 
 - **Artículos y noticias.** El botón de actualización consulta Crossref y las fuentes de noticias configuradas. La captura que se sirve junto al portal funciona si una fuente falla. Una búsqueda por tecnología obtiene una muestra ordenada por relevancia. Se excluyen artículos sin fecha completa y se deduplican por DOI. El radar compara ventanas consecutivas de 90 días. Los recuentos describen el corpus observado.

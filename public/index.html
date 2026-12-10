@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="assets/observatorio.css">
   <link rel="stylesheet" href="assets/rural.css">
   <link rel="stylesheet" href="assets/atlas.css">
+  <link rel="stylesheet" href="assets/nodo-simulado.css">
   <script type="module" src="assets/rural.mjs"></script>
+  <script type="module" src="assets/nodo-simulado.mjs"></script>
   <script type="module" src="assets/atlas.mjs"></script>
 </head>
 <body class="rural-atlas">
@@ -29,7 +31,7 @@
     <div><p class="eyebrow">OBSIP / VIGILANCIA TERRITORIAL</p><h1 id="atlas-title">Atlas de<br><span>conectividad rural</span></h1></div>
     <div class="atlas-blurb">
       <p>Explora la cobertura móvil y los proyectos de banda ancha para contextualizar el piloto de supervisión remota de nodos rurales.</p>
-      <a href="?modo=demo#operacion">Demostración FWA ↗</a>
+      <a href="#nodo-simulado">Simular una incidencia FWA</a>
     </div>
   </section>
 
@@ -109,6 +111,52 @@
     </dl>
     <p class="muted">Las cifras corresponden a esos cuatro proyectos. El anuncio describe el despliegue y su alcance a la fecha de publicación.</p>
     <p class="source"><a href="https://www.gob.pe/institucion/mtc/noticias/1407476-proyectos-regionales-de-banda-ancha-amplian-el-acceso-a-internet-en-mas-de-1600-localidades-de-cuatro-regiones-del-pais" target="_blank" rel="noopener noreferrer">MTC · Proyectos regionales de banda ancha</a></p>
+  </section>
+
+  <section class="section sim-node" id="nodo-simulado" aria-labelledby="sim-title">
+    <div class="sim-heading">
+      <div><p class="eyebrow">PROYECTO / SUPERVISIÓN FWA</p><h2 id="sim-title">Nodo simulado</h2></div>
+      <span>FWA-DEMO-01</span>
+    </div>
+    <p>Explora el recorrido de una muestra y qué puede inferir el operador cuando se interrumpe la telemetría. Cada paso equivale a un minuto simulado.</p>
+    <div class="sim-controls">
+      <label>Caso de prueba<select id="sim-scenario"></select></label>
+      <button id="sim-step" type="button" class="secondary">Avanzar 1 min</button>
+      <button id="sim-play" type="button" class="secondary" aria-pressed="false">Reproducir</button>
+      <button id="sim-reset" type="button" class="secondary">Reiniciar</button>
+      <output id="sim-clock" aria-label="Minuto simulado"></output>
+    </div>
+
+    <ol class="sim-flow" aria-label="Flujo de telemetría del nodo">
+      <li><span>Medición</span><strong>Sensores RS485</strong><small>Tensión, corriente, temperatura y humedad</small><output id="sim-sensors"></output></li>
+      <li><span>Adquisición</span><strong>Teltonika RUT241</strong><small>Gateway y búfer local</small><output id="sim-gateway"></output></li>
+      <li><span>Transporte</span><strong>Principal / LTE</strong><small>Modelo de conmutación y MQTT 5.0</small><output id="sim-path"></output></li>
+      <li><span>Recepción</span><strong>Mosquitto</strong><small>Broker y deduplicación en el consumidor</small><output id="sim-broker"></output></li>
+      <li><span>Decisión</span><strong>Grafana / operador</strong><small>Tablero y reglas de interpretación</small><output id="sim-operator"></output></li>
+    </ol>
+    <p class="sim-note">Componentes modelados en el navegador. La sonda de latencia y pérdida mide el enlace FWA aunque la telemetría viaje por LTE. MQTT 5.0, QoS 1 y TLS corresponden a la arquitectura propuesta.</p>
+
+    <div class="sim-inspection">
+      <article class="sim-block">
+        <h3>Lo que ve el operador</h3>
+        <div id="sim-diagnosis" class="sim-diagnosis" role="status"></div>
+        <p id="sim-delivery" class="sim-note"></p>
+        <label>Serie recibida<select id="sim-variable"></select></label>
+        <div class="chart" id="sim-chart"></div>
+        <p class="sim-note">Hora de la muestra en UTC. Los puntos con borde naranja se recibieron después, desde el búfer.</p>
+      </article>
+      <article class="sim-block">
+        <h3>Inspector de telemetría</h3>
+        <p class="sim-note"><code id="sim-topic"></code></p>
+        <p id="sim-payload-state"></p>
+        <pre id="sim-json" aria-label="Última muestra JSON generada"></pre>
+        <button id="sim-resend" type="button" class="secondary">Repetir último envío · QoS 1</button>
+        <details class="sim-log">
+          <summary>Bitácora de la prueba</summary>
+          <ol id="sim-events"></ol>
+        </details>
+      </article>
+    </div>
   </section>
 
   <details class="section monitor-demo" id="operacion">
