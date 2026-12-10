@@ -27,8 +27,11 @@ OBSIP documenta la conectividad rural en el Perú, vigila la evolución de 6G e 
 
 | Entrega | Archivos |
 | --- | --- |
-| Semana 12 · Vigilancia tecnológica y prospectiva | [Informe PDF](../semana-12/semana12_dashboard_6g.pdf), [fuente LaTeX](../semana-12/semana12_dashboard_6g.tex), [borrador LaTeX](../semana-12/semana12_dashboard_6g_borrador.tex) y [dashboard histórico](https://ovtt-observatorio.web.app/semana-12.html). |
-| Semana 13 · Primer avance | [Avance conceptual PDF](../semana-13/semana13_avance1_capstone.pdf), [fuente LaTeX](../semana-13/semana13_avance1_capstone.tex) y [avance de supervisión remota PDF](../semana-13/S13_Avance_1_Capstone_UNMSM.pdf). |
-| Entrega final | [Informe final con figuras](informe-final.md), [roadmap](roadmap.md), [matriz TRL](matriz-trl.md) y [dashboard de tendencias](dashboard.md). |
+| Semana 12 · Vigilancia tecnológica y prospectiva | [Dashboard de vigilancia sobre 6G e IMT-2030 · PDF del Grupo 09](../semana-12/dashboard-6g-imt2030-grupo-09.pdf). [Versión de archivo](../semana-12/semana12_dashboard_6g.pdf), [fuente LaTeX](../semana-12/semana12_dashboard_6g.tex), [borrador](../semana-12/semana12_dashboard_6g_borrador.tex) y [dashboard histórico](https://ovtt-observatorio.web.app/semana-12.html). |
+| Semana 13 · Entregable 1 | [Definición del problema y oportunidad · PDF del Grupo 09](../semana-13/avance-1-capstone-grupo-09.pdf). [Versión de archivo](../semana-13/S13_Avance_1_Capstone_UNMSM.pdf), [avance conceptual](../semana-13/semana13_avance1_capstone.pdf) y [fuente LaTeX](../semana-13/semana13_avance1_capstone.tex). |
+| Semana 14 · Entregable 2 | [Diseño de la solución y evaluación de viabilidad · PDF del Grupo 09](../semana-14/entregable-2-grupo-09.pdf). |
+| Entrega final | [Informe final · PDF del Grupo 09](informe-final-grupo-09.pdf), [versión Markdown con figuras](informe-final.md), [roadmap](roadmap.md), [matriz TRL](matriz-trl.md) y [dashboard de tendencias](dashboard.md). |
+
+Los PDF públicos conservan la autoría, las figuras y la paginación de los documentos entregados. Se retiraron los códigos de matrícula de las portadas.
 
 [Volver al repositorio](../../README.md)

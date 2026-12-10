@@ -2,7 +2,7 @@
 
 Servicios e Innovación en Telecomunicaciones · Universidad Nacional Mayor de San Marcos
 
-[Volver al portafolio](README.md)
+[Volver al portafolio](README.md) · [Informe final en PDF](informe-final-grupo-09.pdf)
 
 ## Resumen
 Este trabajo contiene los productos del observatorio de vigilancia tecnológica (OVTT) en un proyecto de innovación para supervisar a distancia nodos de acceso fijo inalámbrico (FWA) en zonas rurales del Perú. Parte de un problema operativo, la revisión separada de los datos de energía, temperatura y conectividad, y de un dashboard de vigilancia sobre 6G e IMT-2030 que llevó a enfocar la propuesta en el mantenimiento de la red existente. Se describe una arquitectura por capas MQTT, gateway con canal alterno celular, reglas de umbral y tablero que evalúa su viabilidad técnica, normativa, económica y de sostenibilidad. Para un piloto de 30 nodos con inversión inicial de S/ 74 528, el escenario base arroja un VAN de S/ 46 830 y una TIR de 40,3 % a tres años, mientras que el escenario pesimista es negativo. El resultado depende de dos parámetros que solo un operador puede confirmar, y el proyecto permanece en TRL 2 provisional.
