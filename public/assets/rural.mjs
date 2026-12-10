@@ -1,5 +1,6 @@
 import { plot, formatNumber } from './charts.mjs';
-import { demoSnapshot, diagnose, parseSnapshot, signals, statuses } from './rural-data.mjs';
+import { updateTerritoryTelemetry } from './territory.mjs';
+import { demoSnapshot, diagnose, observationMetrics, parseSnapshot, signals, statuses } from './rural-data.mjs';
 
 const $ = id => document.getElementById(id);
 const parameter = new URLSearchParams(location.search);
@@ -46,6 +47,8 @@ function readingValue(row, key) {
   const value = row?.[key];
   if (value == null) return 'Sin dato';
   if (key === 'mains') return value ? 'Presente' : 'Interrumpida';
+  if (typeof value === 'boolean') return value ? 'Activo' : 'Caído';
+  if (typeof value === 'string') return value;
   return formatNumber(value) + ' ' + signals[key].unit;
 }
 function renderHistory(node) {
@@ -66,7 +69,7 @@ function renderHistory(node) {
     plot(root, {
       label: reading.label + ' en ' + reading.unit,
       values, timeKey: 'timestamp', range: [Math.max(reading.range[0], minimum - pad), Math.min(reading.range[1], maximum + pad)],
-      series: [{ key: 'value', color: '#8fecae' }]
+      series: [{ key: 'value', color: '#60cdff' }]
     });
   } else root.replaceChildren();
   $('telemetry-table').replaceChildren(table(['Hora', reading.label + ' (' + reading.unit + ')'],
@@ -78,7 +81,9 @@ function renderNode(node, diagnosis) {
     (node.probeTarget ? ' · Destino: ' + node.probeTarget : '');
   $('node-status').textContent = statuses[diagnosis.state];
   $('node-status').className = 'mode-badge node-' + diagnosis.state;
-  $('node-readings').replaceChildren(...Object.keys(signals).map(key => {
+  const core = ['mains', 'batteryPct', 'temperatureC', 'latencyMs', 'lossPct'];
+  $('node-readings').replaceChildren(...Object.keys(signals).filter(key =>
+    core.includes(key) || node.history.some(row => row[key] != null)).map(key => {
     const tile = element('div', undefined, 'reading');
     tile.append(element('span', signals[key].label), element('strong', readingValue(diagnosis.last, key)));
     return tile;
@@ -92,12 +97,35 @@ function renderNode(node, diagnosis) {
     list.append(...diagnosis.findings.map(finding => element('li', finding)));
     diagnostic.append(list);
   }
-  diagnostic.append(element('p', diagnosis.action));
+  if (diagnosis.hypothesis) {
+    const hypothesis = element('div', undefined, 'report-hypothesis');
+    hypothesis.append(element('strong', diagnosis.hypothesis.title), element('p', diagnosis.hypothesis.evidence),
+      element('p', diagnosis.hypothesis.response));
+    diagnostic.append(hypothesis);
+  } else {
+    diagnostic.append(element('p', diagnosis.action));
+  }
+  const summary = observationMetrics(node);
+  const metrics = [
+    ['Completitud de reportes', summary.expected ? formatNumber(summary.received / summary.expected * 100) + ' %' : 'Sin datos',
+      summary.expected ? summary.received + ' de ' + summary.expected + ' intervalos en la ventana observada, hasta 72 h' : 'Ventana de hasta 72 horas'],
+    ['Disponibilidad observada del enlace', summary.samples ? formatNumber(summary.available / summary.samples * 100) + ' %' : 'Sin datos',
+      summary.available + ' de ' + summary.samples + ' muestras con estado explícito este mes'],
+    ['Tiempo medio de recuperación', summary.recoveryMinutes == null ? 'Sin datos' : formatNumber(summary.recoveryMinutes) + ' min',
+      summary.recoveries + (summary.recoveries === 1 ? ' episodio observado y cerrado este mes' : ' episodios observados y cerrados este mes')]
+  ];
+  $('node-continuity').replaceChildren(...metrics.map(([label, value, note]) => {
+    const item = element('article');
+    item.append(element('h4', label), element('strong', value), element('p', note));
+    return item;
+  }));
   renderHistory(node);
 }
 function renderFleet(restoreFocus = false) {
   const selectedRegion = $('region').value;
   const all = dataset();
+  updateTerritoryTelemetry(all, mode() === 'demo' ? 'Simulación en supervisión FWA' :
+    state.imported !== null ? 'Captura importada' : 'Fuente del proyecto');
   const filtered = selectedRegion === 'all' ? all : all.filter(item => 'region:' + item.region === selectedRegion);
   $('mode-badge').textContent = mode() === 'demo' ? 'Simulación' : state.imported !== null ? 'Captura importada' :
     state.lastRead ? 'Fuente del proyecto' : state.loaded ? 'Fuente sin conectar' : 'Esperando datos';
@@ -177,7 +205,7 @@ function switchMode() {
   $('refresh-fleet').disabled = false;
   if (mode() === 'demo') {
     state.demo = parseSnapshot(demoSnapshot());
-    status('Demostración con cuatro nodos ficticios. Los casos y valores solo sirven para probar el flujo de diagnóstico.');
+    status('Demostración con cinco nodos ficticios. Los casos y valores solo sirven para probar el flujo de diagnóstico.');
   } else if (state.imported !== null) status('Captura de campo importada. Los datos se conservan solo en esta sesión.');
   changeRegions();
   renderFleet();
@@ -230,6 +258,32 @@ async function national() {
   }
 }
 
+$('export-node-log').addEventListener('click', () => {
+  const node = dataset().find(item => item.id === state.selected);
+  if (!node) return;
+  const now = Date.now();
+  const { history, ...inventory } = node;
+  const snapshot = {
+    source: mode() === 'demo' ? 'Simulación' : state.imported !== null ? 'Captura importada' : 'Fuente del proyecto',
+    generatedAt: new Date(now).toISOString(),
+    nodes: [{ ...inventory, ...inventory.position, position: undefined }],
+    readings: history.map(({ time, ...reading }) => ({ nodeId: node.id, ...reading })),
+    diagnosis: diagnose(node, now),
+    observations: observationMetrics(node, now),
+  };
+  const file = new Blob([JSON.stringify(snapshot, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(file);
+  const download = Object.assign(element('a'), { href: url, download: 'obsip-bitacora-' + node.id + '.json' });
+  download.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+for (const link of document.querySelectorAll('a[href="#operacion"]')) {
+  link.addEventListener('click', () => { $('operacion').open = true; });
+}
+window.addEventListener('hashchange', () => {
+  if (location.hash === '#operacion') $('operacion').open = true;
+});
+
 $('mode').addEventListener('change', switchMode);
 $('region').addEventListener('change', () => renderFleet());
 $('open-demo').addEventListener('click', () => {
@@ -256,6 +310,7 @@ setInterval(() => {
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden && mode() === 'field' && state.imported === null) refresh();
 });
-if (parameter.get('modo') === 'demo' || location.hash === '#operacion') $('operacion').open = true;
+$('mode').value = parameter.get('modo') === 'demo' ? 'demo' : 'field';
+if (mode() === 'demo' || location.hash === '#operacion') $('operacion').open = true;
 switchMode();
 national();

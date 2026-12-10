@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("space-grotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --panel: #111112;
+  --ink: #eef6fb;
+  --muted: #adbfcf;
+  --line: #2b4151;
+  --accent: #9ae7ff;
+  --accent-light: #10283b;
+  --accent-strong: #47befb;
+  --paper: #79d5ff;
+  --patent: #b7a1eb;
+  --news: #72b9ef;
+  --roadmap: #8ebcd8;
+  --shadow: none;
+  --gutter: clamp(1rem, 3vw, 3.5rem);
+  font-family: "Space Grotesk", Inter, system-ui, sans-serif;
+}
+:focus-visible { outline: 2px solid #e4f8ff; outline-offset: 3px; }
+.skip { background: var(--panel); }
+button:disabled { cursor: default; }
+
+.masthead { padding-inline: var(--gutter); background: var(--bg); }
+.masthead-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 64px;
+  border-bottom: 1px solid #557083;
+}
+.masthead nav { display: flex; gap: clamp(1.1rem, 3.4vw, 3.5rem); align-self: stretch; }
+.masthead a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
+.masthead a:hover { color: var(--accent); }
+.masthead-brand { justify-self: start; font-size: clamp(1.35rem, 2.2vw, 2.15rem); line-height: 1; }
+.masthead-sources { justify-self: end; }
+.masthead nav a { border-bottom: 4px solid transparent; padding-top: 4px; }
+.masthead nav a[aria-current="page"] { border-bottom-color: var(--accent-strong); font-weight: 600; }
+.masthead nav a, .masthead-sources { font-size: clamp(.875rem, 1.55vw, 1.35rem); }
+
+.panel, .metric, .monitor-demo { border-radius: 2px; }
+.panel, .metric, .monitor-demo, .inventory-item, .checks div, .infrastructure-counts div, .event { background: var(--panel); }
+.metric { border-width: 1px 0 0; }
+select, input, .review textarea, .upload-control input, th { background: var(--panel); color: var(--ink); border-color: var(--line); }
+select, input, .review textarea { border-radius: 2px; }
+.secondary, .tabs button, .radar-row { background: transparent; border-color: var(--line); color: var(--ink); border-radius: 2px; }
+.secondary:hover, .tabs button:hover, .radar-row:hover { background: var(--accent-light); }
+.tabs button[aria-pressed="true"], .inventory-item[aria-pressed="true"] { background: var(--accent-light); border-color: var(--accent-strong); color: var(--ink); }
+.primary, .primary:hover { background: var(--accent); color: var(--bg); border-radius: 2px; }
+.chip { color: var(--bg); }
+.checks div, .context-numbers > div { border-left-color: var(--accent-strong); }
+.chart .axisline { stroke: var(--muted); }
+.track { background: repeating-linear-gradient(to right, var(--panel) 0, var(--panel) calc(var(--year-step) - 1px), var(--line) var(--year-step)); }
+.track button[data-type="previsto"] { background: var(--roadmap); }
+.section-links a:hover { color: var(--accent); }
+
+.world .world-page { width: min(1350px, calc(100% - var(--gutter) * 2)); }
+.world .filters { border-width: 1px 0; padding-inline: 0; background: transparent; }
+.world .heading h2 { font-weight: 500; }
+@media (max-width: 440px) {
+  .masthead-inner { min-height: 56px; }
+  .masthead nav { gap: .85rem; }
+}

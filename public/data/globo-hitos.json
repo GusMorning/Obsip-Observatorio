@@ -1,0 +1,124 @@
+[
+  {
+    "id": "lima",
+    "city": "Lima",
+    "country": "Perú",
+    "coordinates": [
+      -77.04,
+      -12.05
+    ],
+    "category": "Contexto nacional",
+    "headline": "Acceso a internet en hogares rurales",
+    "summary": "ERESTEL 2025 registró acceso fijo o móvil en el 85,8 % de los hogares rurales, frente al 96,0 % del total nacional.",
+    "source": "OSIPTEL · ERESTEL 2025",
+    "url": "https://www.osiptel.gob.pe/portal-del-usuario/noticias/erestel-2025-aumenta-a-96-los-hogares-peruanos-que-tienen-acceso-a-internet-fijo-o-movil/",
+    "action": "territory"
+  },
+  {
+    "id": "concord",
+    "city": "Concord",
+    "country": "Estados Unidos",
+    "coordinates": [
+      -122.03,
+      37.98
+    ],
+    "category": "Ensayo en campo",
+    "date": "2026-10-15",
+    "headline": "Llamada preestándar en 7 GHz",
+    "summary": "Ericsson y Verizon validaron una llamada exterior desde un sitio comercial en California.",
+    "source": "Ericsson / Verizon",
+    "url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+    "milestone": "field-call"
+  },
+  {
+    "id": "plano",
+    "city": "Plano",
+    "country": "Estados Unidos",
+    "coordinates": [
+      -96.7,
+      33.02
+    ],
+    "category": "Demostración",
+    "date": "2026-02-27",
+    "headline": "Robótica y video en un ensayo pre-6G",
+    "summary": "Ericsson mostró un prototipo por aire en su sede de Texas con un robot y transmisión de video.",
+    "source": "Ericsson",
+    "url": "https://www.ericsson.com/en/press-releases/2026/2/u-s--at-the-forefront-with-worlds-first-live-6g-trial-by-ericsson-in-texas-powering-ai-robotics-and-real-time-video-streaming"
+  },
+  {
+    "id": "barcelona",
+    "city": "Barcelona",
+    "country": "España",
+    "coordinates": [
+      2.17,
+      41.39
+    ],
+    "category": "Demostración anunciada",
+    "date": "2026-03-02",
+    "headline": "Prototipos en MWC 2026",
+    "summary": "Ericsson anunció demostraciones con Apple y MediaTek sobre sistemas prototipo y espectro compartido entre 5G y 6G.",
+    "source": "Ericsson · MWC",
+    "url": "https://www.ericsson.com/en/news/2026/2/ericsson-to-demo-6g-with-apple-mediatek-at-mwc-2026"
+  },
+  {
+    "id": "ginebra",
+    "city": "Ginebra",
+    "country": "Suiza",
+    "coordinates": [
+      6.14,
+      46.2
+    ],
+    "category": "Normalización · programado",
+    "date": "2027-02-12",
+    "headline": "Taller de interfaces terrestres IMT-2030",
+    "summary": "La UIT programó un taller sobre requisitos, criterios de evaluación y propuestas de interfaces candidatas.",
+    "source": "UIT-R",
+    "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/Pages/ws-20270212.aspx",
+    "milestone": "itu-rit"
+  },
+  {
+    "id": "oulu",
+    "city": "Oulu",
+    "country": "Finlandia",
+    "coordinates": [
+      25.47,
+      65.01
+    ],
+    "category": "Investigación",
+    "date": "2026-11-12",
+    "headline": "Del laboratorio a las pruebas de campo",
+    "summary": "El 6G Test Centre de la Universidad de Oulu describe su proceso desde las pruebas de concepto hasta ensayos en una red de prueba.",
+    "source": "Universidad de Oulu · 6G Flagship",
+    "url": "https://www.6gflagship.com/news/6g-test-centre-route-to-field-trials/"
+  },
+  {
+    "id": "chennai",
+    "city": "Chennai",
+    "country": "India",
+    "coordinates": [
+      80.27,
+      13.08
+    ],
+    "category": "Investigación",
+    "date": "2023-10-28",
+    "headline": "Programa India 6G",
+    "summary": "Ericsson anunció un equipo de investigación en radio, redes, IA y nube en su centro de Chennai.",
+    "source": "Ericsson",
+    "url": "https://www.ericsson.com/en/press-releases/2/2023/10/ericsson-initiates-india-6g-program-in-india"
+  },
+  {
+    "id": "yokosuka",
+    "city": "Yokosuka",
+    "country": "Japón",
+    "coordinates": [
+      139.67,
+      35.28
+    ],
+    "category": "Ensayo en campo",
+    "date": "2025-11-17",
+    "headline": "Interfaz de radio asistida por IA",
+    "summary": "NTT DOCOMO y sus socios publicaron un ensayo exterior en tres lugares de Yokosuka.",
+    "source": "NTT DOCOMO",
+    "url": "https://www.docomo.ne.jp/english/info/media_center/pr/2025/1117_00.html"
+  }
+]

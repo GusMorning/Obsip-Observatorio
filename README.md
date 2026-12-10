@@ -1,6 +1,6 @@
-# Obsip Observatorio
+# OBSIP · Observatorio de conectividad rural y 6G
 
-Observatorio de Vigilancia Tecnológica y Prospectiva del curso Servicios e Innovación en Telecomunicaciones de la UNMSM. La portada supervisa nodos rurales de acceso fijo inalámbrico (FWA) y muestra los indicadores nacionales. La segunda pestaña reúne artículos, publicaciones de patentes, noticias, hitos de IMT‑2030 y contexto bursátil. El [dashboard original de la semana 12](public/semana-12.html) queda disponible como archivo.
+Observatorio de Vigilancia Tecnológica y Prospectiva del curso Servicios e Innovación en Telecomunicaciones de la UNMSM. Proyecto reúne el atlas departamental del Perú, la supervisión de nodos rurales FWA y una simulación de conectividad e incidencias hasta 2035. Observatorio presenta un globo interactivo con artículos, patentes, noticias, hitos de IMT‑2030 y contexto bursátil. El [dashboard original de la semana 12](public/semana-12.html) queda disponible como archivo.
 
 ## Desarrollo local
 
@@ -78,18 +78,37 @@ El atributo `content` del meta `obsip-telemetry` en `public/index.html` permite 
 
 La serie de INEI compara el segundo trimestre de cada año. ERESTEL se presenta con su propia definición y corte. El enlace de OSIPTEL abre el mapa oficial para consultar cobertura móvil por localidad. Las mediciones de campo del proyecto se consultan desde el origen de telemetría configurado.
 
-## Nodo rural simulado
+## Explorador departamental
 
-En la portada pulsa **Simular una incidencia FWA** o abre `/#nodo-simulado`. El simulador representa sensores RS485, el gateway RUT241, los canales principal y LTE, el receptor Mosquitto y el tablero del operador. Cada botón de avance produce un minuto de prueba. Los escenarios son repetibles.
+En Proyecto, selecciona un departamento en el mapa o pulsa **Explorar departamento**. En Observatorio, usa **Abrir mapa** para consultar el calor de proyectos e iniciativas. Las flechas del mapa señalan distritos identificados por las noticias. Las publicaciones con alcance regional aparecen junto al mapa.
 
-- **Contrato de datos.** Nueve campos JSON en `nodo/FWA-DEMO-01/telemetria`. El reloj de prueba comienza a las 12:00 UTC y cada muestra conserva su hora original.
-- **Corte de energía.** La tensión externa cae mientras el gateway opera con respaldo simulado. La prueba carece de un modelo de autonomía.
-- **Falla del enlace principal.** La prueba FWA pierde paquetes y la telemetría sigue por LTE.
-- **Temperatura y silencio.** La temperatura aumenta antes del silencio. Cuando faltan reportes, el operador conserva la última evidencia y la causa figura como indeterminada.
-- **Pérdida de canales.** El gateway sigue muestreando, escribe al búfer y recupera las lecturas cuando vuelve una ruta. La gráfica distingue muestras recuperadas de las recibidas a tiempo.
-- **Duplicados.** El botón de reenvío representa una posible repetición de QoS 1. El consumidor deduplica por nodo y hora de origen.
+- Las tendencias muestran la serie anual de hogares con acceso a internet del [INEI / ENAHO](https://www.inei.gob.pe/media/MenuRecursivo/indices_tematicos/c7_1_2.xlsx). La serie de Lima conserva por separado a Lima Metropolitana y Región Lima, tal como aparecen en la fuente.
+- La cartografía distrital proviene de [INEI / Peru-maps](https://github.com/Rodasluis/Peru-maps/tree/f2553240055092daa16ace1eb4ba614d09f1ca56). Para regenerar la cartografía y las series, usa `python scripts/build-territory.py distrito_simplificado.geojson c7_1_2.xlsx` con Shapely y OpenPyXL instalados.
+- El catálogo `public/data/actividad-territorial.json` enlaza cada noticia e iniciativa a su fuente y guarda los ubigeos confirmados. El calor del Observatorio representa cuántas iniciativas distintas están documentadas en cada distrito. La cartera regional de PRONATEL conserva su alcance indicado en la fuente.
+- El calor del Proyecto usa la fuente configurada en **Supervisión FWA** o una captura importada. Añade los campos opcionales `latitude` y `longitude` (grados decimales WGS84) a cada nodo y `connectedDevices` (entero no negativo) y/o `trafficMbps` (tasa de tráfico observada, no negativa, en Mbps) a sus lecturas. El mapa usa la última lectura de cada nodo dentro de tres intervalos de reporte y escala el brillo según el máximo departamental. Las capturas anteriores siguen siendo compatibles.
+- **Ver simulación** carga nodos y lecturas ficticios identificados como simulación. La fuente incluida `data/nodos.json` está vacía hasta que se conecte telemetría de campo.
 
-La demostración se ejecuta en el navegador. No inicia Mosquitto ni Grafana, ni establece una sesión MQTT o TLS. Los umbrales iniciales son supuestos de demostración.
+## Informe final del piloto
+
+En **Supervisión FWA**, cada nodo muestra lecturas, evidencia para las hipótesis operativas e indicadores observados de continuidad. **Descargar bitácora** exporta la captura de ese nodo, el diagnóstico y los indicadores en un JSON reutilizable. **Validación del piloto** indica el TRL 2 provisional y las metas de prueba propuestas. **Viabilidad económica** reproduce las tablas de escenarios y sensibilidad del VAN del informe final.
+
+Una captura contiene el inventario en `nodes` y las lecturas en `readings`. Además de los campos anteriores, una lectura admite `node_id`, `timestamp_utc` (ISO 8601 con zona), `temperature_c`, `humidity_pct`, `voltage_v`, `current_a`, `latency_ms`, `packet_loss_pct` y `sensor_status`. También admite `primary_link_up` y `backup_link_up` como booleanos explícitos. Se descartan retransmisiones con datos idénticos para el mismo nodo y marca temporal. Si cambian los valores para esa clave, se rechaza la captura. El umbral de tensión es opcional y se configura por nodo en `limits.voltageV`.
+
+La completitud se estima sobre intervalos únicos desde la primera lectura de la ventana observada de hasta 72 horas. La disponibilidad muestra la proporción de observaciones explícitas del enlace principal en el mes en curso. El tiempo medio de recuperación solo incluye secuencias subida–caída–recuperación observadas sin huecos mayores a 1,5 veces el intervalo. Un silencio de telemetría se presenta como falta de reporte. Los indicadores de simulación se identifican con su origen.
+
+## Simulador de incidencias
+
+**Simular una incidencia** reproduce el período 2026–2035 para los 25 departamentos. La referencia observada es ENAHO 2024. El escenario cierra cada año el 6 % de la brecha de acceso restante. Lima conserva las dos series de ENAHO.
+
+La línea de tiempo usa casos deterministas de caída del enlace, corte de energía, sobrecalentamiento y comunicación intermitente. La tensión, la temperatura, la latencia y la pérdida se alinean con el inicio del evento y con el estado de los canales principal y alterno. Los huecos indican periodos sin lectura. Se puede pausar, cambiar de año o inspeccionar un minuto con los controles. El boletín muestra los cambios de estado y puede narrar sus titulares si el navegador admite síntesis de voz. La simulación respeta la preferencia de movimiento reducido.
+
+El timelapse agrega enlaces esquemáticos al mapa y representa una comunidad que se construye por etapas. La obra avanza con el año aunque los canales se interrumpan. Las rutas, los edificios y los refuerzos son parte de la simulación.
+
+## Globo del Observatorio
+
+El Observatorio abre con un globo ortográfico. Arrastra o usa las flechas con el globo enfocado para girar. Usa los botones de zoom o pellizca en una pantalla táctil. El selector permite centrar cualquier ubicación documentada, aunque esté en el otro hemisferio.
+
+Las ubicaciones, notas y fuentes están en `public/data/globo-hitos.json`. Las coordenadas corresponden a las ciudades. La geometría simplificada viene de [Natural Earth](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/). El visor usa una compilación local de D3 Geo con licencia en `public/assets/vendor/globe-geo-LICENSE.txt`. Los conteos y la actividad mensual se calculan con los filtros del registro de evidencia.
 
 ## Fuentes
 
@@ -124,10 +143,10 @@ La copia pública del avance del 30 de noviembre omite los códigos de matrícul
 
 ## Firebase Hosting
 
-La configuración recuperada sirve `public/`. Con la CLI de Firebase y una sesión autorizada en el proyecto de destino, ejecuta desde la raíz:
+La configuración sirve `public/` en [ovtt-observatorio.web.app](https://ovtt-observatorio.web.app/). Con una sesión autorizada en Firebase, ejecuta desde la raíz:
 
 ```bash
-firebase deploy --only hosting --project ID_DEL_PROYECTO
+firebase deploy --only hosting --project ovtt-observatorio
 ```
 
 [Guía oficial de Firebase Hosting](https://firebase.google.com/docs/hosting/quickstart).

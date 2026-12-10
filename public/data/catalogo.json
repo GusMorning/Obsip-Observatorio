@@ -333,6 +333,18 @@
       "note": "WP 5D completó el borrador del informe de requisitos mínimos de desempeño."
     },
     {
+      "id": "itu-requirements-approved",
+      "title": "UIT-R · Requisitos y evaluación aprobados",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "precision": "mes",
+      "type": "documentado",
+      "topics": [],
+      "symbols": [],
+      "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/submission-eval.aspx",
+      "note": "El Grupo de Estudio 5 aprobó M.2576, M.2577 y M.2578. M.2576 define 20 requisitos mínimos de desempeño."
+    },
+    {
       "id": "mwc-proto",
       "title": "Ericsson / Qualcomm · prototipos",
       "start": "2026-02-27",

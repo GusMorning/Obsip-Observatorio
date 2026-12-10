@@ -1,69 +1,105 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Supervisión remota de nodos FWA en zonas rurales del Perú. Energía, ambiente, conectividad y evidencia para priorizar incidencias.">
   <meta name="obsip-telemetry" content="data/nodos.json">
-  <title>Obsip · Supervisión rural</title>
+  <title>OBSIP · Conectividad rural</title>
   <link rel="stylesheet" href="assets/observatorio.css">
   <link rel="stylesheet" href="assets/rural.css">
+  <link rel="stylesheet" href="assets/obsip.css">
   <link rel="stylesheet" href="assets/atlas.css">
-  <link rel="stylesheet" href="assets/nodo-simulado.css">
+  <link rel="stylesheet" href="assets/territory.css">
+  <link rel="stylesheet" href="assets/report.css">
+  <link rel="stylesheet" href="assets/simulation.css">
   <script type="module" src="assets/rural.mjs"></script>
-  <script type="module" src="assets/nodo-simulado.mjs"></script>
+  <script type="module" src="assets/pilot.mjs"></script>
   <script type="module" src="assets/atlas.mjs"></script>
+  <script type="module" src="assets/simulation.mjs"></script>
 </head>
 <body class="rural-atlas">
 <a class="skip" href="#principal">Ir al contenido</a>
-<header class="top">
-  <div class="top-inner">
-    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">◈</span><span>Obsip <small>OBSERVATORIO</small></span></a>
-    <nav class="workspace-tabs" aria-label="Paneles de Obsip">
-      <a href="./" aria-current="page">Supervisión rural</a><a href="observatorio.html">Observatorio mundial 6G</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="masthead-brand" href="./">OBSIP</a>
+    <nav aria-label="Secciones de OBSIP">
+      <a href="./" aria-current="page">Proyecto</a>
+      <a href="observatorio.html">Observatorio</a>
     </nav>
-    <a class="archive" href="semana-12.html">Archivo S12</a>
+    <a class="masthead-sources" href="#fuentes-atlas">Fuentes</a>
   </div>
 </header>
-
-<main id="principal" class="wrap">
-  <section class="atlas-intro" aria-labelledby="atlas-title">
-    <div><p class="eyebrow">OBSIP / VIGILANCIA TERRITORIAL</p><h1 id="atlas-title">Atlas de<br><span>conectividad rural</span></h1></div>
-    <div class="atlas-blurb">
-      <p>Explora la cobertura móvil y los proyectos de banda ancha para contextualizar el piloto de supervisión remota de nodos rurales.</p>
-      <a href="#nodo-simulado">Simular una incidencia FWA</a>
-    </div>
-  </section>
-
-  <section id="mapa" class="atlas-section" aria-labelledby="map-title">
-    <header class="atlas-section-title"><h2 id="map-title">Perú por departamento</h2><a href="#fuentes-atlas">Fuentes y método ↓</a></header>
-    <div class="atlas-grid">
-      <article class="atlas-map-card">
-        <div class="atlas-control-row">
-          <label>Departamento<select id="atlas-region"><option value="all">Todo el Perú</option></select></label>
-          <label>Capa<select id="atlas-layer"><option value="coverage">Cobertura móvil</option><option value="projects">Localidades de proyectos</option></select></label>
-          <label>Tecnología<select id="atlas-tech"></select></label>
-          <label>Tipo de cobertura<select id="atlas-coverage"><option value="total">Total · CG + CAR</option><option value="guaranteed">Garantizada · CG</option></select></label>
+<main id="principal">
+  <section id="mapa" class="atlas" aria-labelledby="atlas-title">
+    <div class="atlas-scene">
+      <canvas id="atlas-wave" aria-hidden="true"></canvas>
+      <div class="atlas-orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="atlas-intro">
+        <h1 id="atlas-title">Conectividad<br>rural</h1>
+        <p>Perú</p>
+        <button id="simulate-incident" class="sim-launch" type="button" aria-haspopup="dialog">
+          <span aria-hidden="true">▶</span> Simular una incidencia
+        </button>
+      </div>
+      <div class="atlas-territory">
+        <div id="atlas-map"></div>
+        <div role="group" class="atlas-zoom" aria-label="Zoom del mapa">
+          <button id="zoom-in" type="button" aria-label="Ampliar mapa">+</button>
+          <button id="zoom-out" type="button" aria-label="Alejar mapa">−</button>
+          <button id="zoom-reset" type="button" aria-label="Restablecer encuadre">⟲</button>
         </div>
-        <div class="atlas-map-panel">
-          <div class="atlas-map-coordinate" aria-hidden="true">PER / ADM1</div>
-          <div id="atlas-map" aria-label="Mapa interactivo de departamentos del Perú"></div>
-          <div role="group" class="atlas-zoom" aria-label="Zoom del mapa"><button id="zoom-in" type="button" aria-label="Ampliar mapa">+</button><button id="zoom-out" type="button" aria-label="Alejar mapa">−</button><button id="zoom-reset" type="button" aria-label="Restablecer encuadre">⟲</button></div>
-          <p id="atlas-hover" class="atlas-map-readout"></p>
+        <p id="atlas-hover" class="atlas-map-readout" hidden></p>
+      </div>
+      <label class="atlas-picker">
+        Departamento
+        <select id="atlas-region" disabled><option value="all">Todo el Perú</option></select>
+      </label>
+      <svg class="atlas-callout" aria-hidden="true">
+        <path fill="none" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="atlas-toolbar" aria-label="Filtros del mapa">
+        <div id="atlas-tech" class="atlas-tools" role="group" aria-label="Tecnología"></div>
+        <div id="atlas-layer" class="atlas-tools atlas-layers" role="group" aria-label="Capa">
+          <button type="button" value="coverage" aria-pressed="true" disabled>Cobertura</button>
+          <button type="button" value="projects" aria-pressed="false" disabled>Proyectos</button>
         </div>
-        <div class="atlas-key" id="atlas-legend"></div>
-      </article>
-      <aside class="atlas-region" aria-labelledby="atlas-region-title">
-        <div class="atlas-region-header"><p class="eyebrow" id="atlas-region-code">PERÚ</p><h3 id="atlas-region-title">Todo el Perú</h3></div>
-        <div id="atlas-detail" aria-live="polite"><p class="status">Cargando indicadores regionales…</p></div>
+        <span class="atlas-spectrum" aria-hidden="true"></span>
+        <a class="atlas-credit" href="#fuentes-atlas">OSIPTEL · MTC/PRONATEL</a>
+      </div>
+      <aside class="atlas-region" aria-labelledby="atlas-region-title" aria-live="polite" aria-atomic="true">
+        <h2 id="atlas-region-title">Cusco</h2>
+        <div id="atlas-detail"><p class="status">Cargando indicadores regionales…</p></div>
+        <button class="territory-trigger" id="atlas-explore" type="button" aria-haspopup="dialog" disabled>Explorar departamento <span aria-hidden="true">↗</span></button>
       </aside>
     </div>
-    <section class="atlas-ranking" aria-labelledby="rank-title">
-      <div class="atlas-section-title"><h3 id="rank-title">Comparación regional</h3><label>Orden<select id="atlas-order"><option value="high">Mayor a menor</option><option value="name">Alfabético</option></select></label></div>
-      <div id="atlas-rank"></div>
-    </section>
-    <details id="fuentes-atlas" class="atlas-sources"><summary>Fuentes, corte y método de cálculo</summary><div id="atlas-sources-list"></div></details>
   </section>
+
+  <div class="wrap atlas-content">
+    <nav class="section-links atlas-jump" aria-label="Explorar el proyecto">
+      <a href="#comparacion">Comparación regional</a>
+      <a href="#peru">Acceso en hogares</a>
+      <a href="#operacion">Supervisión FWA</a>
+      <a href="#piloto">Evaluación del piloto</a>
+      <a href="#viabilidad">Viabilidad económica</a>
+      <a href="semana-12.html">Archivo S12</a>
+    </nav>
+    <details id="comparacion" class="atlas-disclosure">
+      <summary>Comparación regional</summary>
+      <div class="atlas-ranking-controls">
+        <label id="atlas-coverage-label">Tipo de cobertura<select id="atlas-coverage"><option value="total">Total · CG + CAR</option><option value="guaranteed">Garantizada · CG</option></select></label>
+        <label>Orden<select id="atlas-order"><option value="high">Mayor a menor</option><option value="name">Alfabético</option></select></label>
+      </div>
+      <div id="atlas-rank"></div>
+    </details>
+    <details id="fuentes-atlas" class="atlas-disclosure">
+      <summary>Fuentes y metodología</summary>
+      <div id="atlas-sources-list">
+        <p><a href="https://www.datosabiertos.gob.pe/dataset/porcentaje-de-cobertura-m%C3%B3vil-por-centro-poblado-empresa-operadora-y-tecnolog%C3%ADa">OSIPTEL · Cobertura móvil</a></p>
+        <p><a href="https://www.gob.pe/institucion/mtc/informes-publicaciones/345167-estadistica-proyectos-e-intervenciones-en-telecomunicaciones-pronatel">MTC / PRONATEL · Proyectos de conectividad</a></p>
+        <p><a href="https://www.geoboundaries.org/api/current/gbOpen/PER/ADM1/">geoBoundaries · Límites departamentales</a></p>
+      </div>
+    </details>
 
   <section id="peru" class="section" aria-labelledby="peru-title">
     <div class="heading"><div><p class="eyebrow">PERÚ · CONTEXTO NACIONAL</p><h2 id="peru-title">Brecha de acceso en hogares</h2></div></div>
@@ -113,56 +149,10 @@
     <p class="source"><a href="https://www.gob.pe/institucion/mtc/noticias/1407476-proyectos-regionales-de-banda-ancha-amplian-el-acceso-a-internet-en-mas-de-1600-localidades-de-cuatro-regiones-del-pais" target="_blank" rel="noopener noreferrer">MTC · Proyectos regionales de banda ancha</a></p>
   </section>
 
-  <section class="section sim-node" id="nodo-simulado" aria-labelledby="sim-title">
-    <div class="sim-heading">
-      <div><p class="eyebrow">PROYECTO / SUPERVISIÓN FWA</p><h2 id="sim-title">Nodo simulado</h2></div>
-      <span>FWA-DEMO-01</span>
-    </div>
-    <p>Explora el recorrido de una muestra y qué puede inferir el operador cuando se interrumpe la telemetría. Cada paso equivale a un minuto simulado.</p>
-    <div class="sim-controls">
-      <label>Caso de prueba<select id="sim-scenario"></select></label>
-      <button id="sim-step" type="button" class="secondary">Avanzar 1 min</button>
-      <button id="sim-play" type="button" class="secondary" aria-pressed="false">Reproducir</button>
-      <button id="sim-reset" type="button" class="secondary">Reiniciar</button>
-      <output id="sim-clock" aria-label="Minuto simulado"></output>
-    </div>
-
-    <ol class="sim-flow" aria-label="Flujo de telemetría del nodo">
-      <li><span>Medición</span><strong>Sensores RS485</strong><small>Tensión, corriente, temperatura y humedad</small><output id="sim-sensors"></output></li>
-      <li><span>Adquisición</span><strong>Teltonika RUT241</strong><small>Gateway y búfer local</small><output id="sim-gateway"></output></li>
-      <li><span>Transporte</span><strong>Principal / LTE</strong><small>Modelo de conmutación y MQTT 5.0</small><output id="sim-path"></output></li>
-      <li><span>Recepción</span><strong>Mosquitto</strong><small>Broker y deduplicación en el consumidor</small><output id="sim-broker"></output></li>
-      <li><span>Decisión</span><strong>Grafana / operador</strong><small>Tablero y reglas de interpretación</small><output id="sim-operator"></output></li>
-    </ol>
-    <p class="sim-note">Componentes modelados en el navegador. La sonda de latencia y pérdida mide el enlace FWA aunque la telemetría viaje por LTE. MQTT 5.0, QoS 1 y TLS corresponden a la arquitectura propuesta.</p>
-
-    <div class="sim-inspection">
-      <article class="sim-block">
-        <h3>Lo que ve el operador</h3>
-        <div id="sim-diagnosis" class="sim-diagnosis" role="status"></div>
-        <p id="sim-delivery" class="sim-note"></p>
-        <label>Serie recibida<select id="sim-variable"></select></label>
-        <div class="chart" id="sim-chart"></div>
-        <p class="sim-note">Hora de la muestra en UTC. Los puntos con borde naranja se recibieron después, desde el búfer.</p>
-      </article>
-      <article class="sim-block">
-        <h3>Inspector de telemetría</h3>
-        <p class="sim-note"><code id="sim-topic"></code></p>
-        <p id="sim-payload-state"></p>
-        <pre id="sim-json" aria-label="Última muestra JSON generada"></pre>
-        <button id="sim-resend" type="button" class="secondary">Repetir último envío · QoS 1</button>
-        <details class="sim-log">
-          <summary>Bitácora de la prueba</summary>
-          <ol id="sim-events"></ol>
-        </details>
-      </article>
-    </div>
-  </section>
-
   <details class="section monitor-demo" id="operacion">
-    <summary>Demostración de supervisión FWA</summary>
+    <summary>Supervisión FWA</summary>
     <div class="heading">
-      <div><p class="eyebrow">CASOS SIMULADOS</p><h2 id="operation-title">Diagnóstico por nodo</h2></div>
+      <h2 id="operation-title">Diagnóstico por nodo</h2>
       <span id="mode-badge" class="mode-badge">Esperando datos</span>
     </div>
     <div class="panel controls">
@@ -195,32 +185,45 @@
         <div class="card-head"><div><h3 id="node-name">Detalle del nodo</h3><p id="node-location"></p></div><span id="node-status" class="mode-badge"></span></div>
         <div class="telemetry-grid" id="node-readings"></div>
         <div class="event" id="diagnostic"></div>
+        <section class="node-observations" aria-label="Indicadores de continuidad">
+          <div class="report-section-head">
+            <h3>Continuidad y calidad de los datos</h3>
+            <button class="secondary" id="export-node-log" type="button">Descargar bitácora</button>
+          </div>
+          <div id="node-continuity" class="report-measures"></div>
+        </section>
         <div class="history-head"><h3>Historial de mediciones</h3>
           <label>Variable<select id="variable">
             <option value="lossPct">Pérdida de paquetes · %</option>
             <option value="latencyMs">Latencia al destino · ms</option>
             <option value="batteryPct">Batería · %</option>
             <option value="temperatureC">Temperatura · °C</option>
+            <option value="humidityPct">Humedad · %</option>
+            <option value="voltageV">Tensión de alimentación · V</option>
+            <option value="currentA">Corriente · A</option>
           </select></label>
         </div>
         <div id="telemetry-chart" class="chart"></div>
         <p id="history-note" class="muted"></p>
-        <details class="data-details"><summary>Ver mediciones por hora</summary><div id="telemetry-table" class="table-scroll"></div></details>
+        <details class="data-details"><summary>Ver lecturas</summary><div id="telemetry-table" class="table-scroll"></div></details>
       </article>
     </div>
   </details>
 
-  <section class="section panel validation" aria-labelledby="validation-title">
-    <h2 id="validation-title">Qué se valida con el piloto</h2>
+  <section id="piloto" class="section panel validation report-section" aria-labelledby="validation-title">
+    <div class="report-section-head">
+      <h2 id="validation-title">Validación del piloto</h2>
+      <span class="report-state">TRL 2 provisional</span>
+    </div>
     <p>Si reunir las tres señales ayuda al operador a decidir antes y con mejor sustento qué revisar de forma remota o qué visita priorizar.</p>
     <figure class="pilot-flow">
       <figcaption>Flujo propuesto para diagnosticar un nodo</figcaption>
       <div class="pilot-flow-nodes">
-        <ul><li>Alimentación y batería</li><li>Temperatura de gabinete</li><li>Latencia y pérdida</li></ul>
+        <div><strong>Sensores del nodo</strong><small>Tensión, corriente, temperatura y humedad. El gateway mide latencia y pérdida.</small></div>
         <span aria-hidden="true">→</span>
-        <div><strong>Correlación temporal</strong><small>Señales alineadas por nodo y hora de reporte.</small></div>
+        <div><strong>Gateway y transporte</strong><small>Canal alterno celular, búfer local y MQTT 5.0 con QoS 1 y TLS.</small></div>
         <span aria-hidden="true">→</span>
-        <div><strong>Decisión operativa</strong><small>Revisar energía, ambiente, enlace o telemetría.</small></div>
+        <div><strong>Reglas de umbral y tablero</strong><small>El operador decide si corresponde revisar a distancia o priorizar una visita.</small></div>
       </div>
     </figure>
     <div class="checks">
@@ -228,9 +231,142 @@
       <div><strong>Prioridad de revisión</strong><p>Coincidencia con el criterio del operador en casos documentados.</p></div>
       <div><strong>Alertas descartadas</strong><p>Proporción de alertas que se descartan después de revisar el caso.</p></div>
     </div>
-    <a href="https://github.com/GusMorning/Obsip-Observatorio/blob/main/docs/semana-13/S13_Avance_1_Capstone_UNMSM.pdf">Informe del proyecto integrador · Semana 13</a>
+    <div class="report-stages">
+      <article><h3>TRL 3 · Prueba reproducible</h3><p>Simular eventos de energía, temperatura y conectividad. Registrar la detección y la latencia de alerta en una bitácora.</p></article>
+      <article><h3>TRL 4 · Integración en laboratorio</h3><p>Integrar sensores durante 72 horas. La meta propuesta es recibir al menos 95 % de los registros y medir la energía adicional en Wh/día.</p></article>
+    </div>
+    <div class="report-stages">
+      <article><h3>Viabilidad técnica</h3><p>Validar la compatibilidad RS485, la autonomía con la carga adicional y la cobertura del canal alterno en cada sitio.</p></article>
+      <article><h3>Registro de incidencias</h3><p>Conservar inicio, fin y evidencia para la revisión del operador y su flujo de reporte de interrupciones.</p></article>
+      <article><h3>Sostenibilidad · ODS 9 y 12</h3><p>Comparar kWh por sitio, Wh/GB, kilómetros recorridos y reposición de equipos bajo condiciones equivalentes de servicio.</p></article>
+    </div>
+    <p class="source"><a href="?modo=demo#operacion">Abrir casos simulados de diagnóstico ↗</a></p>
   </section>
+
+  <section id="viabilidad" class="section report-section" aria-labelledby="viabilidad-title">
+    <div class="report-section-head">
+      <h2 id="viabilidad-title">Viabilidad económica</h2>
+      <span class="report-state">Escenarios del informe final</span>
+    </div>
+    <p class="report-copy">Piloto de 30 nodos, horizonte de 3 años y tasa de descuento real del 8 %. Inversión inicial de S/ 74 528 y costo operativo anual de S/ 11 622.</p>
+    <div class="report-economics">
+      <div class="report-sensitivity">
+        <h3>Sensibilidad del VAN</h3>
+        <p class="report-copy">Elige una combinación de incidencias por nodo y proporción de visitas evitables.</p>
+        <div id="pilot-matrix" class="table-scroll"></div>
+      </div>
+      <div class="report-result">
+        <div id="pilot-presets" class="report-presets" role="group" aria-label="Escenarios del informe"></div>
+        <div id="pilot-result" class="report-measures" aria-live="polite"></div>
+      </div>
+    </div>
+    <p class="report-copy">El punto de equilibrio ronda las 31 visitas evitadas al año. La frecuencia de incidencias y la proporción evitable deben contrastarse con los registros del operador.</p>
+    <details class="atlas-disclosure"><summary>Supuestos, costos y sostenibilidad</summary>
+      <p class="report-copy">Monto estimado sin IGV. El costo de referencia por visita es S/ 1 305 para una ruta de 300 km, con combustible, viáticos y mano de obra.</p>
+      <div class="report-stages">
+        <article><h3>Inversión inicial</h3><p>Equipos, S/ 45 611. Desarrollo, S/ 15 870. Instalación, S/ 13 047.</p></article>
+        <article><h3>Operación anual</h3><p>Servidor, S/ 287. Canal alterno, S/ 3 600. Soporte, S/ 3 174. Repuestos y reposición, S/ 4 561.</p></article>
+        <article><h3>Estimación ambiental del escenario base</h3><p>45 visitas evitadas equivaldrían a 900 galones y unas 9,2 t de CO₂ al año con los supuestos y el factor de emisiones del informe.</p></article>
+      </div>
+    </details>
+  </section>
+  </div>
 </main>
+<dialog id="simulation" class="simulation" aria-labelledby="sim-title">
+  <header class="sim-header">
+    <div>
+      <p class="sim-overline">Proyecto · Ensayo operativo</p>
+      <h2 id="sim-title">Simular una incidencia</h2>
+      <p class="sim-description">Escenario ilustrativo de acceso y fallas FWA · 2026–2035</p>
+    </div>
+    <form method="dialog"><button class="sim-button" autofocus aria-label="Cerrar simulación">Cerrar <span aria-hidden="true">×</span></button></form>
+  </header>
+  <p id="sim-load" class="status" role="status">Cargando escenario…</p>
+  <div id="sim-content" hidden>
+    <div class="sim-year-controls">
+      <div class="sim-year-top">
+        <output id="sim-year-value" for="sim-year" class="sim-year-value">2026</output>
+        <div class="sim-year-actions">
+          <button id="sim-year-prev" type="button" class="sim-button" aria-label="Año anterior">←</button>
+          <button id="sim-play" type="button" class="sim-button sim-accent">Reproducir años</button>
+          <button id="sim-year-next" type="button" class="sim-button" aria-label="Año siguiente">→</button>
+        </div>
+        <label class="sim-follow"><input id="sim-follow" type="checkbox" checked> Seguir incidencias</label>
+      </div>
+      <label class="sim-sr" for="sim-year">Año del escenario</label>
+      <input id="sim-year" type="range" min="2024" max="2035" value="2026">
+      <div id="sim-year-labels" class="sim-year-labels" aria-hidden="true"></div>
+    </div>
+    <div class="sim-layout">
+      <aside class="sim-bulletin" id="sim-bulletin" data-phase="watch" aria-labelledby="sim-bulletin-title">
+        <div class="sim-bulletin-top">
+          <h3 id="sim-bulletin-title"><span class="sim-broadcast-dot" aria-hidden="true"></span> Boletín de red</h3>
+          <button type="button" id="sim-voice" class="sim-button sim-voice" aria-pressed="false" hidden>Voz del boletín</button>
+        </div>
+        <div class="sim-bulletin-story" id="sim-bulletin-story" aria-live="polite" aria-atomic="true">
+          <p class="sim-bulletin-location" id="sim-bulletin-location"></p>
+          <h4 id="sim-bulletin-headline"></h4>
+          <p id="sim-bulletin-copy"></p>
+        </div>
+        <div class="sim-bulletin-signal" aria-hidden="true"></div>
+      </aside>
+      <section class="sim-map-panel" aria-labelledby="sim-map-title">
+        <div class="sim-map-stage">
+          <div id="sim-map" class="sim-map"></div>
+          <div class="sim-map-context">
+            <h3 id="sim-map-title">Hogares con internet</h3>
+            <div id="sim-access"></div>
+          </div>
+          <label class="sim-map-picker">Departamento<select id="sim-region"></select></label>
+          <div class="sim-map-key">
+            <span class="sim-scale"></span><span>15 % – 100 %</span>
+            <span class="sim-key-dot" aria-hidden="true"></span><span>Incidencia simulada</span>
+          </div>
+        </div>
+        <div id="sim-year-events" class="sim-year-events" aria-label="Incidencias del año"></div>
+        <details class="sim-method">
+          <summary>Datos y supuestos</summary>
+          <p>Base 2024 de <a href="https://www.inei.gob.pe/media/MenuRecursivo/indices_tematicos/c7_1_2.xlsx" target="_blank" rel="noopener noreferrer">INEI / ENAHO ↗</a>. El ejercicio cierra cada año el 6 % de la brecha de acceso restante. Lima conserva las dos series de la fuente y se muestra sin color agregado en el mapa.</p>
+          <p>Los trazos y las construcciones son esquemáticos. Los años de falla, los nodos y las mediciones se simulan. Una caída del enlace de ejemplo no modifica el porcentaje de hogares con acceso del departamento.</p>
+        </details>
+      </section>
+      <figure class="sim-buildout" aria-labelledby="sim-buildout-title">
+        <figcaption class="sim-buildout-heading">
+          <div><h3 id="sim-buildout-title">La red en construcción</h3><p id="sim-buildout-place">Escena esquemática</p></div>
+          <p id="sim-buildout-status"></p>
+        </figcaption>
+        <div id="sim-buildout-scene" class="sim-buildout-scene"></div>
+        <div class="sim-buildout-key"><span><i aria-hidden="true"></i> En servicio</span><span><i aria-hidden="true"></i> Obra en curso</span><span><i aria-hidden="true"></i> Corte de enlace</span></div>
+      </figure>
+      <section class="sim-incident" aria-label="Línea de tiempo de la incidencia">
+        <div class="sim-panel-head sim-telemetry-head">
+          <div><h3 id="sim-incident-title">Línea de tiempo de la incidencia</h3><p id="sim-incident-place"></p></div>
+          <button id="sim-replay" type="button" class="sim-button sim-accent">Reproducir incidencia</button>
+        </div>
+        <div id="sim-no-incident" class="sim-no-incident" hidden>
+          <p id="sim-no-note"></p>
+          <button id="sim-next-incident" type="button" class="sim-button">Ir a una incidencia</button>
+        </div>
+        <div id="sim-case">
+          <p id="sim-before" class="sim-evidence"></p>
+          <div class="sim-links" aria-label="Estado de la comunicación">
+            <div class="sim-route" id="sim-primary" data-state="up"><span>Enlace principal</span><span class="sim-route-line" aria-hidden="true"></span><strong></strong></div>
+            <div class="sim-route" id="sim-backup" data-state="standby"><span>Canal alterno</span><span class="sim-route-line" aria-hidden="true"></span><strong></strong></div>
+          </div>
+          <p id="sim-report-status" class="sim-report-status"></p>
+          <div id="sim-signals" class="sim-signals"></div>
+          <div class="sim-minute">
+            <label for="sim-minute">Minuto de la incidencia</label>
+            <output id="sim-minute-value" for="sim-minute">−6 min</output>
+            <input id="sim-minute" type="range" min="-6" max="10" value="-6">
+          </div>
+          <div id="sim-readings" class="sim-readings" aria-label="Lecturas en el minuto seleccionado"></div>
+          <p id="sim-during" class="sim-evidence"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+</dialog>
 <footer class="wrap footer"><span>Obsip · UNMSM</span><a href="observatorio.html">Observatorio mundial 6G →</a></footer>
 <noscript>Activa JavaScript para consultar la telemetría y los gráficos.</noscript>
 </body>

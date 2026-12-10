@@ -15,11 +15,11 @@
 .empty-fleet { display: grid; gap: .45rem; justify-items: start; }
 .empty-fleet p { color: var(--muted); line-height: 1.55; max-width: 74ch; }
 .mode-badge { display: inline-block; align-self: start; border-radius: 100px; color: #225348; background: #e3f5ee; font-weight: 760; font-size: .74rem; padding: .4rem .65rem; white-space: nowrap; }
-.mode-badge.demo { background: #fff0d6; color: #754604; }
+.mode-badge.demo { background: #c9ebff; color: #214c6e; }
 .state-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--roadmap); }
 .state-dot.stable { background: var(--paper); }
 .state-dot.attention { background: var(--news); }
-.state-dot.silent { background: #a43a53; }
+.state-dot.silent { background: #3a67a4; }
 .rural-metrics { margin-bottom: .85rem; }
 .operations { display: grid; grid-template-columns: minmax(220px,.8fr) minmax(0,1.8fr); gap: .9rem; align-items: start; }
 .inventory-item { display: grid; width: 100%; background: #fafdfb; border: 1px solid var(--line); border-radius: 9px; padding: .65rem .7rem; margin-bottom: .45rem; gap: .23rem; text-align: left; color: var(--ink); }
@@ -61,8 +61,8 @@
   .telemetry-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .history-head { align-items: start; flex-direction: column; }
 }
-.mode-badge.node-attention { color: #754604; background: #fff0d6; }
-.mode-badge.node-silent { color: #80334a; background: #f9e5eb; }
+.mode-badge.node-attention { color: #214c6e; background: #c9ebff; }
+.mode-badge.node-silent { color: #335580; background: #e5f0f9; }
 
 .public-summary { margin: 0 0 .85rem; }
 .monitor-demo { border: 1px solid var(--line); background: #f8fbf9; padding: .85rem 1rem; border-radius: 14px; }

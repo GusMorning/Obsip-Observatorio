@@ -1,38 +1,105 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Observatorio de vigilancia tecnológica en telecomunicaciones. Evidencia 6G, hoja de ruta IMT-2030 y mercado.">
   <title>Obsip · Observatorio 6G</title>
   <link rel="stylesheet" href="assets/observatorio.css">
+  <link rel="stylesheet" href="assets/obsip.css">
+  <link rel="stylesheet" href="assets/territory.css">
+  <link rel="stylesheet" href="assets/report.css">
+  <link rel="stylesheet" href="assets/globe.css">
+  <script type="module" src="assets/territory.mjs"></script>
   <script type="module" src="assets/observatorio.mjs"></script>
 </head>
-<body>
+<body class="world">
 <a class="skip" href="#principal">Ir al contenido</a>
-<header class="top">
-  <div class="top-inner">
-    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">◈</span><span>Obsip <small>OBSERVATORIO</small></span></a>
-    <nav class="workspace-tabs" aria-label="Paneles de Obsip">
-      <a href="./">Supervisión rural</a><a href="observatorio.html" aria-current="page">Observatorio mundial 6G</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="masthead-brand" href="./">OBSIP</a>
+    <nav aria-label="Secciones de OBSIP">
+      <a href="./">Proyecto</a>
+      <a href="observatorio.html" aria-current="page">Observatorio</a>
     </nav>
-    <a class="archive" href="semana-12.html">Archivo S12</a>
+    <a class="masthead-sources" href="#fuentes-6g">Fuentes</a>
   </div>
 </header>
 
 <main class="wrap world-page" id="principal">
   <nav class="section-links" aria-label="Secciones del observatorio mundial">
-    <a href="#tendencias">Tendencias</a><a href="#evidencia">Evidencia</a><a href="#hoja-ruta">Hoja de ruta</a><a href="#mercado">Mercado</a>
+    <a href="#informe-ovtt">Hallazgos del informe</a><a href="#tendencias">Tendencias</a><a href="#evidencia">Evidencia</a><a href="#hoja-ruta">Hoja de ruta</a><a href="#mercado">Mercado</a>
   </nav>
-  <section class="hero" aria-labelledby="title">
-    <div>
-      <p class="eyebrow">VIGILANCIA TECNOLÓGICA / TELECOMUNICACIONES</p>
-      <h1 id="title">El pulso del <span>6G</span></h1>
-      <p>De la investigación al estándar. Cruza publicaciones, patentes, ensayos y mercado para seguir la evolución hacia IMT-2030.</p>
+  <section class="globe-console" aria-labelledby="title">
+    <div class="globe-overview">
+      <div class="globe-intro">
+        <p class="eyebrow">OBSERVATORIO MUNDIAL</p>
+        <h1 id="title">El pulso<br> del <em>6G</em></h1>
+        <p>Ensayos, investigación y estándares de IMT-2030.</p>
+      </div>
     </div>
-    <div class="hero-actions">
-      <button id="refresh" type="button" class="primary">↻ Actualizar fuentes</button>
-      <a href="#metodo">Ver metodología</a>
+    <figure id="world-globe" class="world-globe" aria-label="Globo interactivo de vigilancia tecnológica">
+      <div id="globe-scene" class="globe-scene">
+        <canvas id="globe-canvas" tabindex="0" aria-label="Girar el mundo con las flechas y ajustar el zoom con más y menos" aria-describedby="globe-help"></canvas>
+        <div id="globe-markers" class="globe-markers"></div>
+      </div>
+      <figcaption class="globe-toolbar">
+        <div id="globe-controls" class="globe-controls" role="group" aria-label="Controles del globo">
+          <button id="globe-out" type="button" aria-label="Alejar globo">−</button>
+          <button id="globe-in" type="button" aria-label="Acercar globo">+</button>
+          <button id="globe-reset" type="button" aria-label="Restablecer globo">⟲</button>
+          <button id="globe-spin" type="button" aria-pressed="false">Giro automático</button>
+        </div>
+        <p id="globe-help">Arrastra para girar · Pellizca o usa + y − para acercar</p>
+        <p id="globe-status" class="status" role="status">Cargando cartografía…</p>
+      </figcaption>
+    </figure>
+    <aside class="globe-briefing" aria-label="Lugar seleccionado">
+      <section class="globe-dispatch" aria-labelledby="globe-dispatch-title">
+        <h2 id="globe-dispatch-title">En el mapa</h2>
+        <div id="globe-detail" aria-live="polite">
+          <p class="status">Cargando lugares documentados…</p>
+        </div>
+        <label>Ubicación<select id="globe-site" disabled><option>Cargando ubicaciones…</option></select></label>
+      </section>
+      <button id="refresh" type="button" class="secondary globe-refresh">↻ Actualizar fuentes</button>
+    </aside>
+    <section class="globe-activity" aria-labelledby="globe-activity-title">
+      <h2 id="globe-activity-title">Actividad documental</h2>
+      <dl id="globe-counts">
+        <div><dt>Publicaciones</dt><dd>—</dd></div>
+        <div><dt>Patentes</dt><dd>—</dd></div>
+        <div><dt>Noticias</dt><dd>—</dd></div>
+      </dl>
+      <div id="globe-activity" class="globe-sparkline"></div>
+      <a href="#tendencias">Ver tendencias <span aria-hidden="true">↗</span></a>
+    </section>
+  </section>
+  <section id="atlas-peru" class="territory-entry" aria-labelledby="territory-entry-title">
+    <div>
+      <h2 id="territory-entry-title">Conectividad por departamento</h2>
+      <p>Explora la concentración de proyectos e iniciativas, las noticias distritales y la evolución del acceso a internet.</p>
+    </div>
+    <button class="territory-trigger" data-open-territory="observatory" type="button" aria-haspopup="dialog">Abrir mapa <span aria-hidden="true">↗</span></button>
+  </section>
+  <section id="informe-ovtt" class="report-section" aria-labelledby="informe-title">
+    <div class="report-section-head">
+      <h2 id="informe-title">Hallazgos del informe final</h2>
+      <a href="./#piloto">Diseño y validación del piloto ↗</a>
+    </div>
+    <div class="report-measures report-ovtt-measures">
+      <article><h3>Acceso rural fijo o móvil</h3><strong>41,5 % → 85,8 %</strong><p>ERESTEL, 2019–2025 · +44,3 puntos porcentuales.</p></article>
+      <article><h3>Acceso nacional fijo o móvil</h3><strong>96,0 %</strong><p>ERESTEL 2025 · brecha rural de 10,2 puntos porcentuales.</p></article>
+      <article><h3>IMT-2030</h3><strong>20 requisitos</strong><p>M.2576 aprobado por el Grupo de Estudio 5 en noviembre de 2026.</p></article>
+    </div>
+    <p class="report-copy">Los datos de hogares describen el acceso. El piloto evalúa la continuidad de la red actual mediante disponibilidad, recuperación y energía por nodo.</p>
+    <p class="report-links"><a href="https://www.osiptel.gob.pe/portal-del-usuario/noticias/erestel-2025-aumenta-a-96-los-hogares-peruanos-que-tienen-acceso-a-internet-fijo-o-movil/">OSIPTEL · ERESTEL ↗</a> <a href="https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/submission-eval.aspx">UIT · requisitos y evaluación ↗</a></p>
+    <div class="report-radar">
+      <h3>Evidencia 6G y posibles pruebas en Perú</h3>
+      <details open><summary>Sub-THz y enlaces sobre 100 GHz</summary><p><a href="https://www.itu.int/pub/R-REP-M.2541-2024">Factibilidad técnica · UIT-R M.2541 ↗</a>. Ensayar un enlace corto en un campus o recinto industrial. Medir caudal, margen del enlace y disponibilidad con y sin obstrucción.</p></details>
+      <details><summary>Superficies inteligentes reconfigurables (RIS)</summary><p><a href="https://zenodo.org/records/19686841">Prototipo estático a 140 GHz · Phan et al. ↗</a>. El prototipo superó 82 % de eficiencia de reflexión. Para evaluar un punto ciego, medir SINR, área sobre el umbral de servicio y consumo del controlador.</p></details>
+      <details><summary>Sensado y comunicaciones integradas (ISAC)</summary><p><a href="https://cordis.europa.eu/project/id/101139130/reporting">Investigación en curso · 6G-DISAC ↗</a>. Evaluar detección de presencia con autorización en un entorno industrial controlado. Medir error de localización, falsas alarmas y caudal durante el sensado.</p></details>
+      <details><summary>Comunicaciones cuánticas</summary><p><a href="https://www.itu.int/rec/T-REC-Y.3800">Marco técnico para distribución cuántica de claves · UIT-T Y.3800 ↗</a>. Evaluar un enlace fijo de infraestructura crítica según tasa de claves secretas, disponibilidad y costo.</p></details>
     </div>
   </section>
   <p id="feed-status" class="status" role="status">Cargando el catálogo de evidencia…</p>
@@ -109,7 +176,8 @@
   </section>
   <details class="panel method section" id="metodo">
     <summary>Fuentes y metodología</summary>
-    <ul>
+    <ul id="fuentes-6g">
+      <li><strong>Globo.</strong> Cartografía simplificada de <a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth</a>. Los puntos identifican ciudades citadas en las fuentes de cada ficha. Los recuentos laterales corresponden al catálogo filtrado del observatorio.</li>
       <li><strong>Cobertura.</strong> El portal combina un catálogo inicial verificado con búsquedas limitadas de <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/" target="_blank" rel="noopener noreferrer">Crossref</a>, noticias de fuentes configuradas y, tras conectar credenciales en el repositorio, publicaciones de <a href="https://www.epo.org/en/searching-for-patents/data/web-services/ops" target="_blank" rel="noopener noreferrer">EPO OPS</a>. Los conteos describen la muestra y dependen de la consulta, del corte y de la cobertura de cada fuente.</li>
       <li><strong>Patentes.</strong> Se deduplica por identificador de publicación. Una familia puede aparecer en varias jurisdicciones. Se grafican fechas de publicación, sujetas al rezago entre prioridad y divulgación. El estado legal y la esencialidad deben comprobarse por separado.</li>
       <li><strong>Noticias.</strong> Las fichas revisadas distinguen el hecho, el tipo de fuente y su límite. Las entradas automáticas quedan por revisar. Las decisiones tomadas aquí se guardan localmente y acompañan el CSV de evidencia.</li>
@@ -119,7 +187,7 @@
     <p>Observatorio OVTT · Servicios e Innovación en Telecomunicaciones · UNMSM</p>
   </details>
 </main>
-<footer class="wrap footer"><span>Obsip Observatorio</span><a href="https://github.com/GusMorning/Obsip-Observatorio">Código y entregables ↗</a></footer>
+<footer class="wrap footer"><span>Obsip · UNMSM</span><a href="semana-12.html">Archivo S12</a><a href="https://github.com/GusMorning/Obsip-Observatorio">Código y entregables ↗</a></footer>
 <noscript>Activa JavaScript para usar los filtros, gráficos y fuentes.</noscript>
 </body>
 </html>

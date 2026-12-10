@@ -1,7 +1,7 @@
 const day = 86_400_000;
 export const kinds = ['paper', 'patent', 'news'];
 export const kindNames = { paper: 'Artículo', patent: 'Patente', news: 'Noticia' };
-export const palette = { paper: '#007962', patent: '#6144ad', news: '#ae5418', stock: '#007962', reference: '#6144ad' };
+export const palette = { paper: '#007962', patent: '#6144ad', news: '#317eb0', stock: '#007962', reference: '#6144ad' };
 export const iso = date => new Date(date).toISOString().slice(0, 10);
 export const addDays = (date, count) => iso(Date.parse(date) + count * day);
 export const isDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)

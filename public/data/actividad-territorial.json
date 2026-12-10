@@ -1,0 +1,331 @@
+{
+  "boundarySource": "https://github.com/Rodasluis/Peru-maps/tree/f2553240055092daa16ace1eb4ba614d09f1ca56",
+  "news": [
+    {
+      "title": "Maras recibe una mejora de velocidad",
+      "date": "2026-05-11",
+      "source": "PRONATEL",
+      "regions": [
+        "cusco"
+      ],
+      "districts": [
+        "081305"
+      ],
+      "summary": "La visita técnica a Maras verificó la mejora de conectividad del Proyecto Banda Ancha Cusco.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1389713-pronatel-impulsa-conectividad-de-alta-velocidad-en-69-localidades-beneficiarias-del-proyecto-banda-ancha-cusco"
+    },
+    {
+      "title": "Convenio para distribuir 4 088 tabletas",
+      "date": "2026-07-22",
+      "source": "PRONATEL",
+      "regions": [
+        "cusco"
+      ],
+      "districts": [],
+      "summary": "El convenio comprende a estudiantes y docentes de centros educativos beneficiarios del proyecto regional.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1422441-pronatel-suscribe-convenio-con-gobierno-regional-de-cusco-para-transferencia-de-tabletas-del-proyecto-de-banda-ancha"
+    },
+    {
+      "title": "Demostración de banda ancha en Shapaja",
+      "date": "2026-03-11",
+      "source": "MTC",
+      "regions": [
+        "san martin"
+      ],
+      "districts": [
+        "220914"
+      ],
+      "summary": "El MTC presentó el servicio en la Institución Educativa San Juan Bautista de Shapaja.",
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1364499-proyecto-del-mtc-conecta-con-internet-a-371-instituciones-publicas-en-san-martin"
+    },
+    {
+      "title": "Anuncian cobertura 4G para localidades de Río Tambo",
+      "date": "2026-02-05",
+      "source": "MTC",
+      "regions": [
+        "junin"
+      ],
+      "districts": [
+        "120608"
+      ],
+      "summary": "El anuncio prevé servicio móvil en tres localidades del distrito durante 2026.",
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1348061-mtc-impulsa-proyectos-de-conectividad-para-satipo-y-rio-tambo"
+    },
+    {
+      "title": "Comunidades de San Pedro de Cajas plantean necesidades de acceso",
+      "date": "2026-05-20",
+      "source": "PRONATEL",
+      "regions": [
+        "junin"
+      ],
+      "districts": [
+        "120708"
+      ],
+      "summary": "PRONATEL recibió a representantes de Acancocha, Chupán y Yanec.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1394890-pronatel-sostuvo-reunion-con-representantes-de-comunidades-de-junin-para-abordar-conectividad-rural"
+    },
+    {
+      "title": "Manseriche figura en la cartera amazónica",
+      "date": "2026-04",
+      "source": "PRONATEL",
+      "regions": [
+        "loreto"
+      ],
+      "districts": [
+        "160703"
+      ],
+      "summary": "La cartera priorizada incluye un proyecto de internet fijo para el distrito.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1374669-pronatel-identifica-y-prioriza-tres-megaproyectos-para-conectar-digitalmente-a-la-amazonia"
+    },
+    {
+      "title": "PRONATEL prioriza una intervención de internet fijo",
+      "date": "2026-04",
+      "source": "PRONATEL",
+      "regions": [
+        "madre de dios"
+      ],
+      "districts": [],
+      "summary": "La intervención propuesta considera centros poblados de Madre de Dios.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1374669-pronatel-identifica-y-prioriza-tres-megaproyectos-para-conectar-digitalmente-a-la-amazonia"
+    },
+    {
+      "title": "Cuatro regiones amplían el acceso con banda ancha",
+      "date": "2026-06-17",
+      "source": "MTC",
+      "regions": [
+        "ancash",
+        "arequipa",
+        "la libertad",
+        "san martin"
+      ],
+      "districts": [],
+      "summary": "El balance del MTC reúne más de 1 600 localidades de los cuatro proyectos regionales.",
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1407476-proyectos-regionales-de-banda-ancha-amplian-el-acceso-a-internet-en-mas-de-1600-localidades-de-cuatro-regiones-del-pais"
+    },
+    {
+      "title": "Balance del proyecto regional de banda ancha",
+      "date": "2026-03-30",
+      "source": "PRONATEL",
+      "regions": [
+        "ayacucho"
+      ],
+      "districts": [],
+      "summary": "El informe registra 731 instituciones públicas con acceso por el proyecto regional.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1372840-pronatel-sostuvo-reunion-sobre-estado-situacional-del-proyecto-banda-ancha-en-la-region-ayacucho"
+    },
+    {
+      "title": "Wi-Fi público al inicio del año escolar",
+      "date": "2026-03-19",
+      "source": "DRTC Cajamarca",
+      "regions": [
+        "cajamarca"
+      ],
+      "districts": [],
+      "summary": "La DRTC informó sobre 88 espacios públicos de acceso digital en la región.",
+      "url": "https://www.drtccajamarca.gob.pe/portal/noticias/det/11734"
+    },
+    {
+      "title": "PRONATEL publica el balance semestral de Wi-Fi público",
+      "date": "2026-07",
+      "source": "PRONATEL",
+      "regions": [
+        "apurimac",
+        "ayacucho",
+        "cajamarca",
+        "cusco",
+        "huancavelica",
+        "piura",
+        "tumbes"
+      ],
+      "districts": [],
+      "summary": "El reporte de enero a junio de 2026 detalla usuarios, accesos y consumo de datos de los EPAD.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1420851-conexiones-a-internet-wifi-de-pronatel-permitieron-a-mas-de-264-mil-ciudadanos-realizar-actividades-academicas-recreativas-y-economicas"
+    },
+    {
+      "title": "Entra en marcha la red de acceso del proyecto regional",
+      "date": "2025-05",
+      "source": "PRONATEL",
+      "regions": [
+        "amazonas"
+      ],
+      "districts": [],
+      "summary": "PRONATEL informó la conformidad de la instalación de la red de acceso del proyecto y su ampliación.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1175960-pronatel-inicia-puesta-en-marcha-de-proyecto-de-banda-ancha-que-permitira-el-acceso-a-internet-a-pobladores-de-la-region-amazonas"
+    },
+    {
+      "title": "OSIPTEL reporta más conexiones fijas en Lima y Callao",
+      "date": "2026-06-04",
+      "source": "OSIPTEL",
+      "regions": [
+        "lima",
+        "callao",
+        "puno"
+      ],
+      "districts": [],
+      "summary": "Lima y Callao crecieron 3,02 % en conjunto. En Puno, las conexiones aumentaron 11,87 % respecto al primer trimestre de 2025.",
+      "url": "https://www.gob.pe/institucion/osiptel/noticias/1401563-numero-de-conexiones-de-internet-fijo-en-lima-y-callao-crece-3-02-respecto-al-primer-trimestre-de-2025"
+    },
+    {
+      "title": "OSIPTEL publica el balance regional de fibra óptica",
+      "date": "2026-03-10",
+      "source": "OSIPTEL",
+      "regions": [
+        "huanuco",
+        "ica",
+        "lambayeque",
+        "moquegua",
+        "tacna",
+        "ucayali"
+      ],
+      "districts": [],
+      "summary": "La nota compara el crecimiento y la participación de operadores por departamento al cierre de 2025.",
+      "url": "https://www.gob.pe/institucion/osiptel/noticias/1363449-osiptel-numero-de-conexiones-de-fibra-optica-fuera-de-lima-crece-mas-de-26-al-cierre-de-2025"
+    },
+    {
+      "title": "Supervisan la red de acceso en Ninacaca",
+      "date": "2026-07-02",
+      "source": "PRONATEL",
+      "regions": [
+        "pasco"
+      ],
+      "districts": [
+        "190105"
+      ],
+      "summary": "La inspección del proyecto de banda ancha incluyó la posta y la escuela de San Pedro de Carhuac.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1414904-pronatel-verifica-avances-en-la-implementacion-del-proyecto-banda-ancha-pasco-que-amplia-la-conectividad"
+    },
+    {
+      "title": "MTC anuncia un proyecto de banda ancha en Sepahua",
+      "date": "2026-05",
+      "source": "MTC",
+      "regions": [
+        "ucayali"
+      ],
+      "districts": [
+        "250202"
+      ],
+      "summary": "El proyecto en formulación incluye acceso fijo para escuelas y centros de salud, además de Wi-Fi en plazas.",
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1395451-mtc-anuncia-inversion-vial-y-digital-para-el-desarrollo-de-megantoni-y-sepahua"
+    },
+    {
+      "title": "El MTC presenta el Índice de Conectividad Distrital",
+      "date": "2026-07-24",
+      "source": "MTC",
+      "regions": [
+        "lima"
+      ],
+      "districts": [
+        "150101"
+      ],
+      "summary": "Lima Cercado registra el nivel más alto en el índice presentado por el ministerio.",
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1424035-mtc-presenta-el-primer-indice-de-conectividad-distrital-para-la-priorizacion-territorial-del-peru"
+    },
+    {
+      "title": "Despliegue de fibra por el Titicaca hacia Anapia",
+      "date": "2020-08-06",
+      "source": "PRONATEL",
+      "regions": [
+        "puno"
+      ],
+      "districts": [
+        "211302"
+      ],
+      "summary": "El anuncio de inicio de obras identifica dos escuelas y un establecimiento de salud beneficiarios en Anapia.",
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/286620-arranca-el-despliegue-de-fibra-optica-en-el-lago-titicaca-que-beneficiara-a-ciudadanos-en-puno-con-internet-de-alta-velocidad"
+    }
+  ],
+  "initiatives": [
+    {
+      "title": "Centros de Acceso Digital (CAD)",
+      "districts": [
+        "080202",
+        "080205",
+        "080302",
+        "080305",
+        "080402",
+        "080408",
+        "080503",
+        "080505",
+        "080603",
+        "080703",
+        "080705",
+        "080708",
+        "080802",
+        "080906",
+        "080912",
+        "081002",
+        "081007",
+        "081104",
+        "081207",
+        "081208",
+        "081210",
+        "081305"
+      ],
+      "url": "https://www.congreso.gob.pe/Docs/comisiones2024/Transportes/files/presentaciones/15_se_cusco_pronatel.pdf#page=7"
+    },
+    {
+      "title": "Banda ancha regional de Cusco",
+      "districts": [
+        "081305",
+        "081106"
+      ],
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1389713-pronatel-impulsa-conectividad-de-alta-velocidad-en-69-localidades-beneficiarias-del-proyecto-banda-ancha-cusco"
+    },
+    {
+      "title": "Espacio Público de Acceso Digital (EPAD)",
+      "districts": [
+        "081106"
+      ],
+      "url": "https://www.congreso.gob.pe/Docs/comisiones2024/Transportes/files/presentaciones/15_se_cusco_pronatel.pdf#page=10"
+    },
+    {
+      "title": "Banda ancha regional de San Martín",
+      "districts": [
+        "220914"
+      ],
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1364499-proyecto-del-mtc-conecta-con-internet-a-371-instituciones-publicas-en-san-martin"
+    },
+    {
+      "title": "Telefonía móvil 4G anunciada",
+      "districts": [
+        "120608"
+      ],
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1348061-mtc-impulsa-proyectos-de-conectividad-para-satipo-y-rio-tambo"
+    },
+    {
+      "title": "Proyecto de internet fijo de Manseriche",
+      "districts": [
+        "160703"
+      ],
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1374669-pronatel-identifica-y-prioriza-tres-megaproyectos-para-conectar-digitalmente-a-la-amazonia"
+    },
+    {
+      "title": "Banda ancha regional de Pasco",
+      "districts": [
+        "190105"
+      ],
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/1414904-pronatel-verifica-avances-en-la-implementacion-del-proyecto-banda-ancha-pasco-que-amplia-la-conectividad"
+    },
+    {
+      "title": "Proyecto de banda ancha para la cuenca del río Ucayali",
+      "districts": [
+        "250202"
+      ],
+      "url": "https://www.gob.pe/institucion/mtc/noticias/1395451-mtc-anuncia-inversion-vial-y-digital-para-el-desarrollo-de-megantoni-y-sepahua"
+    },
+    {
+      "title": "Banda ancha regional de Puno",
+      "districts": [
+        "211302"
+      ],
+      "url": "https://www.gob.pe/institucion/pronatel/noticias/286620-arranca-el-despliegue-de-fibra-optica-en-el-lago-titicaca-que-beneficiara-a-ciudadanos-en-puno-con-internet-de-alta-velocidad"
+    },
+    {
+      "title": "Red de transporte de banda ancha regional de Tacna",
+      "districts": [
+        "230302"
+      ],
+      "url": "https://www.gob.pe/institucion/pronatel/normas-legales/6171908-i000015-2024-mtc-24-de"
+    }
+  ]
+}

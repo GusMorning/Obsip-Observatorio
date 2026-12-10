@@ -4,6 +4,7 @@ import {
 } from './analytics.mjs';
 import { plot, formatNumber } from './charts.mjs';
 import { liveTasks, runTasks, webJSON } from './feeds.mjs';
+import { startGlobe, updateGlobeActivity } from './globe.mjs';
 
 const $ = id => document.getElementById(id);
 const today = iso(Date.now());
@@ -83,7 +84,9 @@ function currentResults() {
 function renderTrends() {
   const records = filtered().filter(record => record.kind !== 'news' || reviewFor(record).status !== 'Descartada');
   const bins = monthly(records, today, Number($('period').value));
-  for (const kind of kinds) $('count-' + kind).textContent = records.filter(record => record.kind === kind).length;
+  const counts = Object.fromEntries(kinds.map(kind => [kind, records.filter(record => record.kind === kind).length]));
+  for (const kind of kinds) $('count-' + kind).textContent = counts[kind];
+  updateGlobeActivity(counts, bins);
   plot($('trend-chart'), {
     values: bins.map(row => ({ ...row, label: monthLabel.format(new Date(row.month + '-01')) })),
     label: 'Conteos por mes de artículos, patentes y noticias. Los valores exactos están en la tabla.',
@@ -477,6 +480,17 @@ async function start() {
   reportStatus();
   renderAll();
 }
+startGlobe(id => {
+  const event = state.catalog?.milestones.find(item => item.id === id);
+  if (!event) return;
+  if (!state.events.includes(event)) $('topic').value = 'all';
+  state.milestone = id;
+  if (event.symbols.length && !event.symbols.includes($('symbol').value)) $('symbol').value = event.symbols[0];
+  renderAll();
+  $('hoja-ruta').scrollIntoView();
+  [...$('gantt').querySelectorAll('button')].find(button => button.dataset.eventId === id)?.focus({ preventScroll: true });
+});
+
 start().catch(error => {
   $('feed-status').textContent = 'No pudimos cargar el catálogo. Sirve la carpeta public por HTTP y vuelve a intentarlo.';
   console.error(error);

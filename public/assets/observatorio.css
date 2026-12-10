@@ -2,7 +2,7 @@
   color-scheme: light;
   --bg: #eff3f2; --panel: #fff; --ink: #142b29; --muted: #48615d; --line: #d9e4e0;
   --accent: #006653; --accent-light: #dff3e9; --paper: #007962; --patent: #6144ad;
-  --news: #ae5418; --roadmap: #27678a; --shadow: 0 10px 32px #193b2f09;
+  --news: #317eb0; --roadmap: #27678a; --shadow: 0 10px 32px #193b2f09;
   font-family: "DM Sans", Aptos, system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
