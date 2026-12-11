@@ -363,11 +363,24 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:46:34.808Z",
+      "checked": "2026-12-11T05:56:34.051Z",
       "error": ""
     },
     "crossref:ris": {
       "records": [
+        {
+          "id": "10.12928/telkomnika.v24i6.26995",
+          "kind": "paper",
+          "title": "Reconfigurable intelligent surface-aided double-hop optical links in fading channels for future 6G IoT applications",
+          "date": "2026-12-01",
+          "url": "https://doi.org/10.12928/telkomnika.v24i6.26995",
+          "source": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+          "organization": "Universitas Ahmad Dahlan",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
         {
           "id": "10.3390/telecom7060141",
           "kind": "paper",
@@ -589,11 +602,23 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:46:36.643Z",
+      "checked": "2026-12-11T05:56:35.449Z",
       "error": ""
     },
     "crossref:radio": {
       "records": [
+        {
+          "id": "10.70267/cai.v3n8.145164",
+          "kind": "paper",
+          "title": "A Review of Radio-over-Fiber Fronthaul and Access Networks for 5G/6G",
+          "date": "2026-12-10",
+          "url": "https://doi.org/10.70267/cai.v3n8.145164",
+          "source": "Computers and Artificial Intelligence",
+          "organization": "Zeus Press",
+          "topics": [
+            "radio"
+          ]
+        },
         {
           "id": "10.11591/ijict.v15i4.pp1816-1828",
           "kind": "paper",
@@ -933,7 +958,7 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:46:34.840Z",
+      "checked": "2026-12-11T05:56:34.045Z",
       "error": ""
     },
     "crossref:isac": {
@@ -1147,7 +1172,7 @@
         }
       ],
       "checked": "2026-12-09T03:46:43.010Z",
-      "error": ""
+      "error": "HTTP 429"
     },
     "crossref:quantum": {
       "records": [
@@ -1608,7 +1633,7 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:46:39.919Z",
+      "checked": "2026-12-11T05:56:37.025Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1960,10 +1985,22 @@
         }
       ],
       "checked": "2026-12-09T03:46:44.432Z",
-      "error": ""
+      "error": "HTTP 403"
     },
     "news:6G Flagship · Oulu": {
       "records": [
+        {
+          "id": "https://www.6gflagship.com/news/kordelin-grant-high-altitude-6g-networks/",
+          "kind": "news",
+          "title": "Kordelin Foundation grant backs research on high-altitude 6G networks",
+          "date": "2026-12-09",
+          "source": "6G Flagship · Oulu",
+          "url": "https://www.6gflagship.com/news/kordelin-grant-high-altitude-6g-networks/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
         {
           "id": "https://www.6gflagship.com/news/cinet-flagship-6g-research-next-phase/",
           "kind": "news",
@@ -2171,7 +2208,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-09T03:46:46.332Z",
+      "checked": "2026-12-11T05:56:37.462Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
@@ -2441,7 +2478,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-09T03:46:50.468Z",
+      "checked": "2026-12-11T05:56:39.151Z",
       "error": ""
     },
     "crossref-history:radio:1": {
