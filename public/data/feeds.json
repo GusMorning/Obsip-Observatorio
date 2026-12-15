@@ -363,7 +363,7 @@
           ]
         }
       ],
-      "checked": "2026-12-11T05:56:34.051Z",
+      "checked": "2026-12-15T10:08:33.550Z",
       "error": ""
     },
     "crossref:ris": {
@@ -576,6 +576,19 @@
           ]
         },
         {
+          "id": "10.54554/jtec.2026.18.02.002",
+          "kind": "paper",
+          "title": "Performance Optimization of OFDM-Based Data Transmission in 6G Networks Using Intelligent Reflecting Surfaces",
+          "date": "2026-06-30",
+          "url": "https://doi.org/10.54554/jtec.2026.18.02.002",
+          "source": "Journal of Telecommunication, Electronic and Computer Engineering (JTEC)",
+          "organization": "Penerbit Universiti Teknikal Malaysia Melaka Press",
+          "topics": [
+            "radio",
+            "ris"
+          ]
+        },
+        {
           "id": "10.1109/jiot.2026.3674837",
           "kind": "paper",
           "title": "Beyond Diagonal Reconfigurable Intelligent Surfaces Enable Near-Field ISAC Systems",
@@ -602,7 +615,7 @@
           ]
         }
       ],
-      "checked": "2026-12-11T05:56:35.449Z",
+      "checked": "2026-12-15T10:08:36.340Z",
       "error": ""
     },
     "crossref:radio": {
@@ -958,7 +971,7 @@
           ]
         }
       ],
-      "checked": "2026-12-11T05:56:34.045Z",
+      "checked": "2026-12-15T10:08:34.389Z",
       "error": ""
     },
     "crossref:isac": {
@@ -973,6 +986,18 @@
           "organization": "Zeus Press",
           "topics": [
             "radio",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.34832/niir.2026.20.3.006",
+          "kind": "paper",
+          "title": "ISAC (INTEGRATED SENSING AND COMMUNICATION) – КОНЦЕПЦИЯ КОНВЕРГЕНЦИИ РАДИОСВЯЗИ И РАДИОЛОКАЦИИ В РАМКАХ ЕДИНОЙ ИНФРАСТРУКТУРЫ, СПЕКТРА И АППАРАТНЫХ СРЕДСТВ",
+          "date": "2026-11-30",
+          "url": "https://doi.org/10.34832/niir.2026.20.3.006",
+          "source": "Труды НИИР",
+          "organization": "LLC &quot;INFO-ELECTROSVYAZ&quot;",
+          "topics": [
             "isac"
           ]
         },
@@ -1171,8 +1196,8 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:46:43.010Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-15T10:08:37.644Z",
+      "error": ""
     },
     "crossref:quantum": {
       "records": [
@@ -1585,6 +1610,18 @@
           ]
         },
         {
+          "id": "10.1063/5.0318676",
+          "kind": "paper",
+          "title": "Enhanced selection schedule for combined quantum key distribution protocol",
+          "date": "2026-07-01",
+          "url": "https://doi.org/10.1063/5.0318676",
+          "source": "APL Quantum",
+          "organization": "AIP Publishing",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
           "id": "10.24818/issn14531305/30.2.2026.03",
           "kind": "paper",
           "title": "Quantum Key Distribution with Enhanced PQC Validation",
@@ -1633,7 +1670,7 @@
           ]
         }
       ],
-      "checked": "2026-12-11T05:56:37.025Z",
+      "checked": "2026-12-15T10:08:38.071Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1832,8 +1869,8 @@
           ]
         }
       ],
-      "checked": "2026-12-09T03:45:38.679Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-15T10:08:36.197Z",
+      "error": ""
     },
     "news:RCR Wireless News": {
       "records": [
@@ -2208,7 +2245,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-11T05:56:37.462Z",
+      "checked": "2026-12-15T10:08:38.834Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
@@ -2478,7 +2515,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-11T05:56:39.151Z",
+      "checked": "2026-12-15T10:08:40.084Z",
       "error": ""
     },
     "crossref-history:radio:1": {
