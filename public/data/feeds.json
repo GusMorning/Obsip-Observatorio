@@ -3,6 +3,19 @@
     "crossref:thz": {
       "records": [
         {
+          "id": "10.68092/ijbict.01.01.29",
+          "kind": "paper",
+          "title": "Fast Beam Tracking in 6G Sub-THz Non-Stationary Channels: A Deep Learning-Inspired Variable Step-Size Algorithm",
+          "date": "2026-12-15",
+          "url": "https://doi.org/10.68092/ijbict.01.01.29",
+          "source": "International Journal of Business and Information Communication Technologies",
+          "organization": "Leza Solutions",
+          "topics": [
+            "radio",
+            "thz"
+          ]
+        },
+        {
           "id": "10.48175/ijarsct-41518",
           "kind": "paper",
           "title": "Terahertz Communication in 6G Network",
@@ -363,7 +376,7 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:33.550Z",
+      "checked": "2026-12-17T17:57:07.202Z",
       "error": ""
     },
     "crossref:ris": {
@@ -615,7 +628,7 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:36.340Z",
+      "checked": "2026-12-17T17:57:08.252Z",
       "error": ""
     },
     "crossref:radio": {
@@ -972,7 +985,7 @@
         }
       ],
       "checked": "2026-12-15T10:08:34.389Z",
-      "error": ""
+      "error": "HTTP 429"
     },
     "crossref:isac": {
       "records": [
@@ -1197,7 +1210,7 @@
         }
       ],
       "checked": "2026-12-15T10:08:37.644Z",
-      "error": ""
+      "error": "HTTP 429"
     },
     "crossref:quantum": {
       "records": [
@@ -1269,6 +1282,18 @@
           "url": "https://doi.org/10.1142/s0218863526400199",
           "source": "Journal of Nonlinear Optical Physics &amp; Materials",
           "organization": "World Scientific Pub Co Pte Ltd",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.18522/2311-3103-2026-5-203-218",
+          "kind": "paper",
+          "title": "REVIEW AND ANALYSIS OF OPTICAL SYNCHRONIZATION PROTOCOLS AND ALGORITHMS IN QUANTUM KEY DISTRIBUTION SYSTEMS",
+          "date": "2026-10-30",
+          "url": "https://doi.org/10.18522/2311-3103-2026-5-203-218",
+          "source": "IZVESTIYA SFedU. ENGINEERING SCIENCES",
+          "organization": "Southern Federal University",
           "topics": [
             "quantum"
           ]
@@ -1412,6 +1437,18 @@
           "date": "2026-09-15",
           "url": "https://doi.org/10.1038/s42005-026-02859-2",
           "source": "Communications Physics",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1007/s11432-025-4932-x",
+          "kind": "paper",
+          "title": "Practical phase-coding side-channel-secure quantum key distribution",
+          "date": "2026-09-10",
+          "url": "https://doi.org/10.1007/s11432-025-4932-x",
+          "source": "Science China Information Sciences",
           "organization": "Springer Science and Business Media LLC",
           "topics": [
             "quantum"
@@ -1670,7 +1707,7 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:38.071Z",
+      "checked": "2026-12-17T17:57:10.462Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1869,7 +1906,7 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:36.197Z",
+      "checked": "2026-12-17T17:57:08.992Z",
       "error": ""
     },
     "news:RCR Wireless News": {
@@ -2245,11 +2282,35 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-15T10:08:38.834Z",
+      "checked": "2026-12-17T17:57:10.606Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
       "records": [
+        {
+          "id": "https://smart-networks.europa.eu/safe-6g-in-action-live-demonstration-and-partner-testimonials-at-eucnc-6g-summit-2026/",
+          "kind": "news",
+          "title": "SAFE-6G in Action: Live Demonstration and Partner Testimonials at EuCNC & 6G Summit 2026",
+          "date": "2026-12-17",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/safe-6g-in-action-live-demonstration-and-partner-testimonials-at-eucnc-6g-summit-2026/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
+        {
+          "id": "https://smart-networks.europa.eu/europe-puts-e225-million-behind-6g-in-push-from-research-alone-to-deployment-and-resilience/",
+          "kind": "news",
+          "title": "EUROPE PUTS €225 MILLION BEHIND 6G IN PUSH FROM RESEARCH ALONE TO DEPLOYMENT AND RESILIENCE",
+          "date": "2026-12-16",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/europe-puts-e225-million-behind-6g-in-push-from-research-alone-to-deployment-and-resilience/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
         {
           "id": "https://smart-networks.europa.eu/opti-6g-final-event-1-december-2026-brunel-university-london-uxbridge-uk-online/",
           "kind": "news",
@@ -2515,7 +2576,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-15T10:08:40.084Z",
+      "checked": "2026-12-17T17:57:12.887Z",
       "error": ""
     },
     "crossref-history:radio:1": {
