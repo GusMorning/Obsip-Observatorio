@@ -376,7 +376,7 @@
           ]
         }
       ],
-      "checked": "2026-12-17T17:57:07.202Z",
+      "checked": "2026-12-21T21:07:57.630Z",
       "error": ""
     },
     "crossref:ris": {
@@ -628,7 +628,7 @@
           ]
         }
       ],
-      "checked": "2026-12-17T17:57:08.252Z",
+      "checked": "2026-12-21T21:07:59.689Z",
       "error": ""
     },
     "crossref:radio": {
@@ -984,11 +984,24 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:34.389Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-21T21:07:57.493Z",
+      "error": ""
     },
     "crossref:isac": {
       "records": [
+        {
+          "id": "10.3390/s26248043",
+          "kind": "paper",
+          "title": "Code-Domain Integrated Sensing and Communication (ISAC) over a Quaternionic Dual-Polarized Channel for the 6G Uplink",
+          "date": "2026-12-19",
+          "url": "https://doi.org/10.3390/s26248043",
+          "source": "Sensors",
+          "organization": "MDPI AG",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
         {
           "id": "10.70267/cai.v3n8.109121",
           "kind": "paper",
@@ -1025,6 +1038,19 @@
           "topics": [
             "radio",
             "ai",
+            "isac"
+          ]
+        },
+        {
+          "id": "10.59746/t91qtv51",
+          "kind": "paper",
+          "title": "SAGE-6G: Semantic-Aware Adaptive Edge Intelligence for Low-Latency Integrated Sensing and Communication Networks",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.59746/t91qtv51",
+          "source": "Journal of Al-Farabi for Engineering Sciences",
+          "organization": "Al-Farabi University College",
+          "topics": [
+            "radio",
             "isac"
           ]
         },
@@ -1209,11 +1235,35 @@
           ]
         }
       ],
-      "checked": "2026-12-15T10:08:37.644Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-21T21:08:01.272Z",
+      "error": ""
     },
     "crossref:quantum": {
       "records": [
+        {
+          "id": "10.1140/epjqt/s40507-026-00615-7",
+          "kind": "paper",
+          "title": "Correction: Optical ground station diversity for satellite quantum key distribution in Ireland",
+          "date": "2026-12-21",
+          "url": "https://doi.org/10.1140/epjqt/s40507-026-00615-7",
+          "source": "EPJ Quantum Technology",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1364/jocn.608509",
+          "kind": "paper",
+          "title": "Flexible and dynamic secure-key allocation in a programmable quantum key distribution network [Invited]",
+          "date": "2026-12-09",
+          "url": "https://doi.org/10.1364/jocn.608509",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
         {
           "id": "10.1364/opticaq.616175",
           "kind": "paper",
@@ -1366,18 +1416,6 @@
           "url": "https://doi.org/10.1007/s11128-026-05364-1",
           "source": "Quantum Information Processing",
           "organization": "Springer Science and Business Media LLC",
-          "topics": [
-            "quantum"
-          ]
-        },
-        {
-          "id": "10.1364/jocn.608509",
-          "kind": "paper",
-          "title": "(OFC 2026) Flexible and Dynamic Secure Key Allocation in a Programmable Quantum Key Distribution Network",
-          "date": "2026-09-29",
-          "url": "https://doi.org/10.1364/jocn.608509",
-          "source": "Journal of Optical Communications and Networking",
-          "organization": "Optica Publishing Group",
           "topics": [
             "quantum"
           ]
@@ -1707,7 +1745,7 @@
           ]
         }
       ],
-      "checked": "2026-12-17T17:57:10.462Z",
+      "checked": "2026-12-21T21:08:02.701Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1907,7 +1945,7 @@
         }
       ],
       "checked": "2026-12-17T17:57:08.992Z",
-      "error": ""
+      "error": "HTTP 429"
     },
     "news:RCR Wireless News": {
       "records": [
@@ -2282,7 +2320,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-17T17:57:10.606Z",
+      "checked": "2026-12-21T21:08:02.489Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
@@ -2576,7 +2614,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-17T17:57:12.887Z",
+      "checked": "2026-12-21T21:08:04.525Z",
       "error": ""
     },
     "crossref-history:radio:1": {
