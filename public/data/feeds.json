@@ -377,7 +377,7 @@
         }
       ],
       "checked": "2026-12-21T21:07:57.630Z",
-      "error": ""
+      "error": "HTTP 429"
     },
     "crossref:ris": {
       "records": [
@@ -628,11 +628,23 @@
           ]
         }
       ],
-      "checked": "2026-12-21T21:07:59.689Z",
+      "checked": "2026-12-24T18:51:45.529Z",
       "error": ""
     },
     "crossref:radio": {
       "records": [
+        {
+          "id": "10.54691/zvcf8546",
+          "kind": "paper",
+          "title": "Radio-Frequency Power Amplifier Technologies for 5G/6G Wireless Communications: A Review",
+          "date": "2026-12-21",
+          "url": "https://doi.org/10.54691/zvcf8546",
+          "source": "Frontiers in Science and Engineering",
+          "organization": "Boya Century Publishing",
+          "topics": [
+            "radio"
+          ]
+        },
         {
           "id": "10.70267/cai.v3n8.145164",
           "kind": "paper",
@@ -706,13 +718,25 @@
           ]
         },
         {
+          "id": "10.53297/0002306x-2026.v79.1-25",
+          "kind": "paper",
+          "title": "RADIO CONTROLLING, DYNAMIC MANAGEMENT AND RECONFIGURATION IN NGN FOR 6G AND ABOVE CASE",
+          "date": "2026-10-26",
+          "url": "https://doi.org/10.53297/0002306x-2026.v79.1-25",
+          "source": "PROCEEDINGS OF THE REPUBLIC OF ARMENIA NATIONAL ACADEMY OF SCIENCES AND NATIONAL POLYTECHNIC UNIVERSITY OF  ARMENIA  SERIES OF TECHNICAL SCIENCES",
+          "organization": "National Polytechnic University of Armenia",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
           "id": "10.1007/s11432-025-4949-3",
           "kind": "paper",
           "title": "Wireless large AI model: shaping the AI-empowered future of 6G and beyond",
           "date": "2026-10-26",
           "url": "https://doi.org/10.1007/s11432-025-4949-3",
           "source": "Science China Information Sciences",
-          "organization": "Springer Science and Business Media LLC",
+          "organization": "Science China Press., Co. Ltd.",
           "topics": [
             "radio"
           ]
@@ -984,7 +1008,7 @@
           ]
         }
       ],
-      "checked": "2026-12-21T21:07:57.493Z",
+      "checked": "2026-12-24T18:51:43.811Z",
       "error": ""
     },
     "crossref:isac": {
@@ -1235,11 +1259,23 @@
           ]
         }
       ],
-      "checked": "2026-12-21T21:08:01.272Z",
+      "checked": "2026-12-24T18:51:49.573Z",
       "error": ""
     },
     "crossref:quantum": {
       "records": [
+        {
+          "id": "10.3390/e0004742677",
+          "kind": "paper",
+          "title": "Advantage Distillation in Paired-State Quantum Key Distribution",
+          "date": "2026-12-23",
+          "url": "https://doi.org/10.3390/e0004742677",
+          "source": "Entropy",
+          "organization": "MDPI AG",
+          "topics": [
+            "quantum"
+          ]
+        },
         {
           "id": "10.1140/epjqt/s40507-026-00615-7",
           "kind": "paper",
@@ -1559,7 +1595,7 @@
           "date": "2026-08-13",
           "url": "https://doi.org/10.1007/s11432-025-4878-3",
           "source": "Science China Information Sciences",
-          "organization": "Springer Science and Business Media LLC",
+          "organization": "Science China Press., Co. Ltd.",
           "topics": [
             "quantum"
           ]
@@ -1571,7 +1607,7 @@
           "date": "2026-08-13",
           "url": "https://doi.org/10.1007/s11432-025-4828-x",
           "source": "Science China Information Sciences",
-          "organization": "Springer Science and Business Media LLC",
+          "organization": "Science China Press., Co. Ltd.",
           "topics": [
             "quantum"
           ]
@@ -1745,7 +1781,7 @@
           ]
         }
       ],
-      "checked": "2026-12-21T21:08:02.701Z",
+      "checked": "2026-12-24T18:51:53.178Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1944,8 +1980,8 @@
           ]
         }
       ],
-      "checked": "2026-12-17T17:57:08.992Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-24T18:51:48.931Z",
+      "error": ""
     },
     "news:RCR Wireless News": {
       "records": [
@@ -2320,11 +2356,23 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-21T21:08:02.489Z",
+      "checked": "2026-12-24T18:51:50.578Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
       "records": [
+        {
+          "id": "https://smart-networks.europa.eu/france-6g-annual-conference-2026-connecting-national-ambitions-with-europes-6g-future/",
+          "kind": "news",
+          "title": "France 6G Annual Conference 2026: Connecting National Ambitions with Europe’s 6G Future",
+          "date": "2026-12-22",
+          "source": "SNS JU · Unión Europea",
+          "url": "https://smart-networks.europa.eu/france-6g-annual-conference-2026-connecting-national-ambitions-with-europes-6g-future/",
+          "topics": [
+            "radio"
+          ],
+          "review": "Por revisar"
+        },
         {
           "id": "https://smart-networks.europa.eu/safe-6g-in-action-live-demonstration-and-partner-testimonials-at-eucnc-6g-summit-2026/",
           "kind": "news",
@@ -2614,7 +2662,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-21T21:08:04.525Z",
+      "checked": "2026-12-24T18:51:53.105Z",
       "error": ""
     },
     "crossref-history:radio:1": {
