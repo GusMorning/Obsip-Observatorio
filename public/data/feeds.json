@@ -132,6 +132,18 @@
           ]
         },
         {
+          "id": "10.66224/jist.49037.14.54.170",
+          "kind": "paper",
+          "title": "A Spectral-Domain Approach for Early Blockage Detection in Sub-Terahertz\n                        Wireless Networks",
+          "date": "2026-09-09",
+          "url": "https://doi.org/10.66224/jist.49037.14.54.170",
+          "source": "Journal of Information Systems and Telecommunication (JIST)",
+          "organization": "InkVista Publishing House",
+          "topics": [
+            "thz"
+          ]
+        },
+        {
           "id": "10.1007/s11276-026-04204-5",
           "kind": "paper",
           "title": "Performance enhancement of discontinuous sleeping modes based on beam aware technique in 5G mmWave and 6G Sub-THz communication systems",
@@ -376,8 +388,8 @@
           ]
         }
       ],
-      "checked": "2026-12-21T21:07:57.630Z",
-      "error": "HTTP 429"
+      "checked": "2026-12-28T22:36:06.999Z",
+      "error": ""
     },
     "crossref:ris": {
       "records": [
@@ -441,6 +453,19 @@
           "organization": "Springer Science and Business Media LLC",
           "topics": [
             "radio",
+            "ris"
+          ]
+        },
+        {
+          "id": "10.1007/s11277-026-12203-0",
+          "kind": "paper",
+          "title": "Reconfigurable Intelligent Surface (RIS) -Aided MIMO for Power and Spectral Efficiency Optimization at Millimeter and THz Bands",
+          "date": "2026-09-15",
+          "url": "https://doi.org/10.1007/s11277-026-12203-0",
+          "source": "Wireless Personal Communications",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "thz",
             "ris"
           ]
         },
@@ -628,7 +653,7 @@
           ]
         }
       ],
-      "checked": "2026-12-24T18:51:45.529Z",
+      "checked": "2026-12-28T22:36:09.541Z",
       "error": ""
     },
     "crossref:radio": {
@@ -1008,11 +1033,23 @@
           ]
         }
       ],
-      "checked": "2026-12-24T18:51:43.811Z",
+      "checked": "2026-12-28T22:36:07.487Z",
       "error": ""
     },
     "crossref:isac": {
       "records": [
+        {
+          "id": "10.3791/73782",
+          "kind": "paper",
+          "title": "A Cloud-Edge-End Collaborative Integrated Sensing, Communication, and Computation Framework for ISAC Energy Power Station Monitoring",
+          "date": "2026-12-24",
+          "url": "https://doi.org/10.3791/73782",
+          "source": "Journal of Visualized Experiments",
+          "organization": "MyJove Corporation",
+          "topics": [
+            "isac"
+          ]
+        },
         {
           "id": "10.3390/s26248043",
           "kind": "paper",
@@ -1259,11 +1296,23 @@
           ]
         }
       ],
-      "checked": "2026-12-24T18:51:49.573Z",
+      "checked": "2026-12-28T22:36:11.993Z",
       "error": ""
     },
     "crossref:quantum": {
       "records": [
+        {
+          "id": "10.1364/jocn.604584",
+          "kind": "paper",
+          "title": "RAAN-optimized quantum satellite constellation planning for end-to-end key establishment via satellite-ground QKD links",
+          "date": "2026-12-24",
+          "url": "https://doi.org/10.1364/jocn.604584",
+          "source": "Journal of Optical Communications and Networking",
+          "organization": "Optica Publishing Group",
+          "topics": [
+            "quantum"
+          ]
+        },
         {
           "id": "10.3390/e0004742677",
           "kind": "paper",
@@ -1284,6 +1333,18 @@
           "url": "https://doi.org/10.1140/epjqt/s40507-026-00615-7",
           "source": "EPJ Quantum Technology",
           "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
+        {
+          "id": "10.1103/6g36-y7d5",
+          "kind": "paper",
+          "title": "Versatile security analysis for twin-field quantum key distribution",
+          "date": "2026-12-11",
+          "url": "https://doi.org/10.1103/6g36-y7d5",
+          "source": "Physical Review A",
+          "organization": "American Physical Society (APS)",
           "topics": [
             "quantum"
           ]
@@ -1433,13 +1494,13 @@
           ]
         },
         {
-          "id": "10.1364/jocn.604584",
+          "id": "10.1126/sciadv.aed4162",
           "kind": "paper",
-          "title": "RAAN-Optimized Quantum Satellite Constellation Planning for End-to-End Key Establishment via Satellite-Ground QKD Links",
-          "date": "2026-10-19",
-          "url": "https://doi.org/10.1364/jocn.604584",
-          "source": "Journal of Optical Communications and Networking",
-          "organization": "Optica Publishing Group",
+          "title": "Practical continuous-variable quantum key distribution with squeezed light",
+          "date": "2026-10-16",
+          "url": "https://doi.org/10.1126/sciadv.aed4162",
+          "source": "Science Advances",
+          "organization": "American Association for the Advancement of Science (AAAS)",
           "topics": [
             "quantum"
           ]
@@ -1781,7 +1842,7 @@
           ]
         }
       ],
-      "checked": "2026-12-24T18:51:53.178Z",
+      "checked": "2026-12-28T22:36:12.718Z",
       "error": ""
     },
     "crossref:ai": {
@@ -1980,7 +2041,7 @@
           ]
         }
       ],
-      "checked": "2026-12-24T18:51:48.931Z",
+      "checked": "2026-12-28T22:36:10.044Z",
       "error": ""
     },
     "news:RCR Wireless News": {
@@ -2356,7 +2417,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-24T18:51:50.578Z",
+      "checked": "2026-12-28T22:36:12.913Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
@@ -2662,7 +2723,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-24T18:51:53.105Z",
+      "checked": "2026-12-28T22:36:14.552Z",
       "error": ""
     },
     "crossref-history:radio:1": {
