@@ -388,7 +388,7 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:06.999Z",
+      "checked": "2026-12-31T19:56:26.430Z",
       "error": ""
     },
     "crossref:ris": {
@@ -653,11 +653,35 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:09.541Z",
+      "checked": "2026-12-31T19:56:27.373Z",
       "error": ""
     },
     "crossref:radio": {
       "records": [
+        {
+          "id": "10.21474/ijar01/24701",
+          "kind": "paper",
+          "title": "CROSS-SLICE SHARED MULTICAST WITH LAGRANGIAN URLLC RESERVATION IN 5G/6G RADIO ACCESS NETWORKS",
+          "date": "2026-12-31",
+          "url": "https://doi.org/10.21474/ijar01/24701",
+          "source": "International Journal of Advanced Research",
+          "organization": "Jana Publication and Research LLP",
+          "topics": [
+            "radio"
+          ]
+        },
+        {
+          "id": "10.58346/jowua.2026.i4.082",
+          "kind": "paper",
+          "title": "Adaptive Digital Twin-Driven Network Slice Orchestration for Autonomous 6G Wireless Mobile Networks",
+          "date": "2026-12-30",
+          "url": "https://doi.org/10.58346/jowua.2026.i4.082",
+          "source": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+          "organization": "SASA Publications",
+          "topics": [
+            "radio"
+          ]
+        },
         {
           "id": "10.54691/zvcf8546",
           "kind": "paper",
@@ -1033,11 +1057,24 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:07.487Z",
+      "checked": "2026-12-31T19:56:26.507Z",
       "error": ""
     },
     "crossref:isac": {
       "records": [
+        {
+          "id": "10.22214/ijraset.2026.86373",
+          "kind": "paper",
+          "title": "6G Integrated Sensing and Communication (ISAC)",
+          "date": "2026-12-31",
+          "url": "https://doi.org/10.22214/ijraset.2026.86373",
+          "source": "International Journal for Research in Applied Science and Engineering Technology",
+          "organization": "International Journal for Research in Applied Science and Engineering Technology",
+          "topics": [
+            "radio",
+            "isac"
+          ]
+        },
         {
           "id": "10.3791/73782",
           "kind": "paper",
@@ -1296,11 +1333,23 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:11.993Z",
+      "checked": "2026-12-31T19:56:29.952Z",
       "error": ""
     },
     "crossref:quantum": {
       "records": [
+        {
+          "id": "10.1038/s41534-026-01377-x",
+          "kind": "paper",
+          "title": "Fully modulator-free architecture for quantum key distribution in scalable quantum networks",
+          "date": "2026-12-30",
+          "url": "https://doi.org/10.1038/s41534-026-01377-x",
+          "source": "npj Quantum Information",
+          "organization": "Springer Science and Business Media LLC",
+          "topics": [
+            "quantum"
+          ]
+        },
         {
           "id": "10.1364/jocn.604584",
           "kind": "paper",
@@ -1542,18 +1591,6 @@
           ]
         },
         {
-          "id": "10.1038/s41534-026-01377-x",
-          "kind": "paper",
-          "title": "Fully modulator-free architecture for quantum key distribution in scalable quantum networks",
-          "date": "2026-09-24",
-          "url": "https://doi.org/10.1038/s41534-026-01377-x",
-          "source": "npj Quantum Information",
-          "organization": "Springer Science and Business Media LLC",
-          "topics": [
-            "quantum"
-          ]
-        },
-        {
           "id": "10.29194/njes.29030515",
           "kind": "paper",
           "title": "Performance Analysis of Continuous Variable Quantum Key Distribution Over Free Space Optical Channel under Fog Conditions",
@@ -1584,7 +1621,7 @@
           "date": "2026-09-10",
           "url": "https://doi.org/10.1007/s11432-025-4932-x",
           "source": "Science China Information Sciences",
-          "organization": "Springer Science and Business Media LLC",
+          "organization": "Science China Press., Co. Ltd.",
           "topics": [
             "quantum"
           ]
@@ -1842,7 +1879,7 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:12.718Z",
+      "checked": "2026-12-31T19:56:30.104Z",
       "error": ""
     },
     "crossref:ai": {
@@ -2041,7 +2078,7 @@
           ]
         }
       ],
-      "checked": "2026-12-28T22:36:10.044Z",
+      "checked": "2026-12-31T19:56:27.445Z",
       "error": ""
     },
     "news:RCR Wireless News": {
@@ -2417,7 +2454,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-28T22:36:12.913Z",
+      "checked": "2026-12-31T19:56:31.018Z",
       "error": ""
     },
     "news:SNS JU · Unión Europea": {
@@ -2723,7 +2760,7 @@
           "review": "Por revisar"
         }
       ],
-      "checked": "2026-12-28T22:36:14.552Z",
+      "checked": "2026-12-31T19:56:32.179Z",
       "error": ""
     },
     "crossref-history:radio:1": {
